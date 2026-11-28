@@ -1,0 +1,6 @@
+# só para REGERAR o dataset e retreinar o detector (opcional; o modelo já vem pronto em models/)
+-r requirements.txt
+scikit-learn>=1.4
+pyworld>=0.3.4
+setuptools<81
+espeakng-loader>=0.2

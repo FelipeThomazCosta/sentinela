@@ -1,0 +1,158 @@
+% =============================================================================
+%  Relatório — Entrega 1 — Computação Distribuída (PUC Minas, 2026.2)
+%  Modelo: "SBC Conferences Template" (Overleaf). Limite: 4 páginas.
+%
+%  COMO USAR NO OVERLEAF
+%   1. Abra o template oficial da SBC no Overleaf ("Open as Template").
+%   2. Substitua o main.tex por ESTE arquivo (o sbc-template.sty e o sbc.bst do
+%      template oficial ficam como estão).
+%   3. Envie a pasta figs/ e o arquivo referencias.bib.
+%
+%  REGRA DO PROFESSOR: texto gerado por IA é desconsiderado. Os blocos amarelos
+%  \escrever{...} dizem O QUE cada parágrafo precisa conter e quantas palavras
+%  cabem — a redação é do grupo. Figuras, tabelas e números já são reais
+%  (saem dos experimentos em ../experimentos). Ao terminar, troque
+%  \mostrarinstrucoestrue por \mostrarinstrucoesfalse para sumir com os blocos.
+% =============================================================================
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{booktabs,amsmath}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,calc}
+
+\newif\ifmostrarinstrucoes
+\mostrarinstrucoestrue
+\newcommand{\escrever}[1]{\ifmostrarinstrucoes\par\noindent
+  \fcolorbox{orange}{yellow!15}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{%
+  \footnotesize\sffamily\textbf{ESCREVER:} #1}}\par\fi}
+
+\sloppy
+
+\title{Sentinela: detecção distribuída de voz sintética\\em chamadas telefônicas em tempo real}
+
+\author{Felipe Thomaz\inst{1}, Integrante 2\inst{1}, Integrante 3\inst{1}, Integrante 4\inst{1}}
+
+\address{Instituto de Ciências Exatas e Informática -- Pontifícia Universidade Católica de Minas Gerais\\
+  Belo Horizonte -- MG -- Brasil
+  \email{\{email1,email2,email3,email4\}@sga.pucminas.br}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{resumo}
+\escrever{60--70 palavras, escrito por ÚLTIMO. Uma frase para cada: (1) o problema (golpes com voz clonada exigem decisão durante a ligação); (2) o que o sistema faz (cluster que divide o áudio em janelas de 1\,s e as analisa em paralelo); (3) os quatro mecanismos (gRPC, Bully, Berkeley, Lamport); (4) dois números: dispersão dos relógios de 42,6\,s para $\approx$14\,ms e 0 violações causais com Lamport contra 24\% com relógio físico.}
+\end{resumo}
+
+% -----------------------------------------------------------------------------
+\section{Introdução e problema}
+\escrever{$\sim$130 palavras, 2 parágrafos.
+\textbf{§1 — contexto (ligue com o TCC):} golpe da voz clonada: o golpista imita a voz de um parente e pede um Pix; a decisão precisa sair \emph{enquanto} a pessoa ainda está na linha. Citar o ASVspoof \cite{wang2020asvspoof} como referência da área.
+\textbf{§2 — por que é um problema distribuído:} uma operadora/banco monitora milhares de ligações ao mesmo tempo; cada ligação gera 2 janelas de análise por segundo, e cada janela é uma unidade de trabalho \emph{independente} (pode ir para qualquer máquina). Requisitos que isso cria: latência baixa (tempo real), não perder áudio se uma máquina cair, e medir/ordenar eventos que acontecem em máquinas diferentes. Feche com uma frase dizendo o que o trabalho entrega (os quatro mecanismos) e o que vem na Entrega 2.}
+
+% -----------------------------------------------------------------------------
+\section{Arquitetura do sistema}
+\escrever{$\sim$140 palavras. Explique a Figura~\ref{fig:arq} na ordem do fluxo: (1) todos os nós rodam o \emph{mesmo} programa e expõem 4 serviços gRPC na mesma porta; o papel (líder/seguidor) é decidido em execução pela eleição; (2) a central telefônica envia pedaços de 200\,ms por \emph{streaming} bidirecional; (3) o líder monta janelas de 1\,s com salto de 0,5\,s e despacha cada uma ao worker com menos tarefas em andamento; (4) o worker roda o detector (LFCC + MLP, $\approx$1\,ms por janela, \cite{sahidullah2015comparison}) e devolve $P(\text{sintética})$; (5) o líder calcula o risco como a média das últimas 8 janelas com fala e devolve NORMAL/SUSPEITA/ALERTA. Depois, os papéis extras do líder: envia heartbeats (1\,s) e é o \emph{time daemon} do Berkeley. Remeta à Tabela~\ref{tab:msgs} para o conteúdo das mensagens e destaque o \texttt{Header} presente em todas.}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize\sffamily, >={Stealth[length=2mm]},
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, inner sep=3pt},
+  lbl/.style={font=\scriptsize\sffamily, align=center}]
+  \node[box, minimum width=22mm] (cen) {Central\\telefônica};
+  \node[box, fill=blue!6, minimum width=36mm, right=26mm of cen] (lid)
+    {\textbf{Nó líder} (maior id vivo)\\coordenador das janelas\\agregador do risco\\\emph{time daemon} (Berkeley)};
+  \node[box, minimum width=24mm, right=24mm of lid, yshift=12mm] (w1) {Nó 1 (worker)};
+  \node[box, minimum width=24mm, right=24mm of lid] (w2) {Nó 2 (worker)};
+  \node[box, minimum width=24mm, right=24mm of lid, yshift=-12mm] (w3) {Nó 3 (worker)};
+  \draw[->] ([yshift=2mm]cen.east) -- node[lbl, above]{AudioChunk\\(200 ms, stream)} ([yshift=2mm]lid.west);
+  \draw[<-] ([yshift=-2mm]cen.east) -- node[lbl, below]{Verdict\\(a cada 0,5 s, stream)} ([yshift=-2mm]lid.west);
+  \draw[<->] (lid.east) -- (w2.west);
+  \node[lbl, fill=white, inner sep=1pt] at ($(lid.east)!0.5!(w2.west)$) {WindowTask /\\WindowResult};
+  \draw[<->] (lid.east) -- (w1.west);
+  \draw[<->] (lid.east) -- (w3.west);
+  \node[lbl, below=6mm of lid] (ctl)
+    {controle (líder $\leftrightarrow$ todos): Heartbeat 1\,s \textbullet{} Election/Coordinator (Bully) \textbullet{} GetTime/AdjustTime 5\,s (Berkeley)\\
+     \textbf{todas as mensagens}: Header\{sender\_id, lamport, phys\_ts\}};
+  \draw[dashed, gray] (lid.south) -- (ctl.north);
+\end{tikzpicture}
+\caption{Arquitetura do Sentinela com 4 nós (o nó 4 é o líder). Todos os nós executam o mesmo código; se o líder cair, outro assume.}
+\label{fig:arq}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\caption{Principais mensagens gRPC (definidas em \texttt{proto/sentinela.proto}).}
+\label{tab:msgs}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Mensagem & Quem $\rightarrow$ quem & Conteúdo principal & Requisito \\
+\midrule
+AudioChunk / Verdict & central $\leftrightarrow$ líder & 200\,ms de PCM / janela, risco, nível & RPC (stream) \\
+WindowTask / WindowResult & líder $\leftrightarrow$ worker & 1\,s de PCM / $P$, $t_{\text{início}}$, $t_{\text{fim}}$ & RPC \\
+Election / ElectionReply & nó $\rightarrow$ ids maiores & candidato / OK & eleição (Bully) \\
+Coordinator / CoordinatorAck & líder $\rightarrow$ todos & líder, mandato / maior mandato & eleição (Bully) \\
+Heartbeat & líder $\rightarrow$ todos (1\,s) & líder, mandato, nós vivos & falhas \\
+GetTime / AdjustTime & líder $\rightarrow$ todos (5\,s) & rodada / ajuste $\Delta$ & relógio físico \\
+Header (em todas) & --- & remetente, Lamport, relógio físico & relógio lógico \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% -----------------------------------------------------------------------------
+\section{Implementação dos requisitos}
+\subsection{Comunicação por RPC (gRPC)}
+\escrever{$\sim$90 palavras. Comece com 1 frase: o grupo implementou 4 dos 6 requisitos (mínimo: 2), cada um resolvendo uma necessidade do problema; os algoritmos foram escritos à mão e a biblioteca gRPC \cite{grpc} só transporta as mensagens. Depois: contrato único em \texttt{.proto}, 4 serviços (CallAnalysis, Worker, Cluster, Clock). Por que gRPC: tipagem forte, \emph{streaming} bidirecional (a central manda áudio e recebe vereditos na mesma conexão, sem esperar a chamada acabar) e \emph{deadline} por chamada --- que é a base do tratamento de falhas: janela que não volta em 2\,s é reenviada a outro worker; após 3 falhas o próprio líder processa.}
+
+\subsection{Eleição de líder: algoritmo do Valentão (Bully)}
+\escrever{$\sim$120 palavras. Regra: líder = maior id vivo \cite{garciamolina1982elections}. Passo a passo do código: (1) quem detecta falta de líder (3\,s sem heartbeat ou nó recém-iniciado) envia ELECTION aos ids maiores; (2) quem recebe responde OK e disputa; (3) sem OK em 1\,s, o nó se declara líder e envia COORDINATOR; (4) se recebeu OK mas o COORDINATOR não chega em 4\,s, recomeça. Duas extensões feitas por necessidade: \emph{mandato} (número que só cresce, aprendido pelo CoordinatorAck quando um líder antigo volta) e o líder atual apenas reanuncia ao receber ELECTION. Resultado medido (experimento queda\_lider): líder derrubado aos 6,8\,s, novo líder atendendo a central aos 9,6\,s (2,8\,s, dominados pelo timeout de 3\,s); o áudio do intervalo ficou em buffer e nenhuma janela foi perdida. Quando o nó 4 voltou, retomou a liderança, como prevê o algoritmo.}
+
+\subsection{Sincronização de relógios físicos: algoritmo de Berkeley}
+\escrever{$\sim$130 palavras. \textbf{Por que precisa:} o atraso líder$\rightarrow$worker é calculado com o relógio do líder (envio) e o do worker (início); sem sincronização ele não faz sentido (Fig.~\ref{fig:relogios}b: valores de até 42\,s). \textbf{Simulação:} na mesma máquina todos compartilham o relógio do SO, então cada nó tem um relógio próprio com deslocamento inicial e deriva em ppm. \textbf{Algoritmo} \cite{gusella1989tempo}: o líder lê o relógio de todos compensando metade do RTT, descarta leituras com RTT $>$ 0,5\,s, calcula a média \emph{tolerante a falhas} (ignora quem está a mais de 5\,s da mediana) e envia a cada nó o \emph{ajuste} $\Delta$, não a hora. \textbf{Detalhe de implementação:} ajustes $\geq$128\,ms são aplicados de uma vez; menores são absorvidos aos poucos (\emph{slew}), para o relógio nunca andar para trás, como faz o NTP \cite{mills1991ntp}. \textbf{Resultado} (Fig.~\ref{fig:relogios}a): dispersão de 42,6\,s antes da 1ª rodada e de $\approx$14\,ms antes de cada rodada seguinte --- esse resíduo é a deriva acumulada nos 8\,s entre rodadas, não erro do algoritmo; o nó 2 (+40\,s) ficou fora da média mas também foi corrigido.}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_relogios.pdf}
+\caption{Experimento \texttt{relogios} (5 nós, deriva de $-$900 a +800\,ppm, rodadas a cada 8\,s). (a) Dispersão dos relógios antes de cada rodada de Berkeley. (b) Atraso líder$\rightarrow$worker calculado com relógios de dois nós, antes e depois da 1ª sincronização.}
+\label{fig:relogios}
+\end{figure}
+
+\subsection{Relógios lógicos: algoritmo de Lamport}
+\escrever{$\sim$120 palavras. Regras \cite{lamport1978time}: evento local/envio $L \leftarrow L+1$; recebimento $L \leftarrow \max(L, L_{msg})+1$; o valor viaja no \texttt{Header} de toda mensagem. \textbf{Uso:} log de auditoria de cada chamada --- quem despachou, quem analisou, quando o ALERTA foi dado e com base em quais janelas --- em ordem total (Lamport, desempate pelo id). \textbf{Experimento:} juntamos os logs dos 5 cenários e conferimos 601 pares envio$\rightarrow$recebimento (Tabela~\ref{tab:causal}). O resultado a destacar: mesmo com os relógios \emph{já sincronizados}, ordenar pelo relógio físico inverteu 24\% dos pares, porque o erro residual (ms) é maior que o tempo de rede local ($<$1\,ms). Por Lamport: zero inversões. Conclusão: Berkeley serve para \emph{medir duração}; Lamport, para \emph{ordenar}. Os dois se complementam.}
+
+\begin{table}[ht]
+\centering
+\caption{Pares causais (envio $\rightarrow$ recebimento) com ordem invertida, nos 5 experimentos.}
+\label{tab:causal}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Situação dos relógios & Pares & Inversões (relógio físico) & Inversões (Lamport) \\
+\midrule
+Nós ainda não sincronizados & 68 & 35 (51,5\%) & 0 \\
+Nós já sincronizados por Berkeley & 334 & 79 (23,7\%) & 0 \\
+Envolvendo a central (fora do Berkeley) & 199 & 153 (76,9\%) & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% -----------------------------------------------------------------------------
+\section{Desafios e problemas encontrados}
+\escrever{$\sim$120 palavras. Escolha 3 problemas reais e conte no formato \emph{sintoma $\rightarrow$ causa $\rightarrow$ solução} (lista completa no guia de estudo). Sugestões fortes: (1) a central reconectava em loop no líder que acabara de cair, porque os seguidores ainda o anunciavam $\rightarrow$ a central confirma com o próprio líder; (2) líder que volta de uma queda não sabe o mandato atual $\rightarrow$ CoordinatorAck devolve o maior mandato conhecido; (3) worker lento respondia ao heartbeat e voltava a receber janelas, estourando o prazo de novo $\rightarrow$ quarentena exponencial (2, 4, 8\,s); (4) corrigir o relógio para trás quebraria a ordem dos logs $\rightarrow$ \emph{slew}. Termine com a limitação conhecida: o estado da chamada (risco acumulado) vive só no líder e é perdido na troca --- motivação para o controle de réplicas da Entrega 2.}
+
+% -----------------------------------------------------------------------------
+\section{Papel de cada integrante}
+\escrever{$\sim$60 palavras, uma linha por pessoa, com o MÓDULO que ela domina (o professor pergunta especificamente sobre ele na apresentação). Sugestão de divisão no guia: arquitetura/gRPC/central; Bully + heartbeat; Berkeley + relógio simulado; Lamport + análise de logs + experimentos; detector (ponte com o TCC).}
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}

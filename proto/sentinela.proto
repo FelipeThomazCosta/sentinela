@@ -1,0 +1,175 @@
+// Sentinela — detecção distribuída de voz sintética em chamadas telefônicas.
+// Contrato gRPC entre: central telefônica (gateway) <-> nó líder <-> nós de análise.
+//
+// Todo nó roda os 4 serviços abaixo na MESMA porta. O papel (líder ou seguidor)
+// é decidido em tempo de execução pela eleição Bully.
+//
+// Gerar código:  python -m grpc_tools.protoc -I proto --python_out=sentinela/pb \
+//                  --grpc_python_out=sentinela/pb proto/sentinela.proto
+
+syntax = "proto3";
+
+package sentinela;
+
+// Cabeçalho presente em TODA mensagem trocada entre nós.
+message Header {
+  int32 sender_id = 1;   // id do nó que enviou (0 = central telefônica)
+  uint64 lamport = 2;    // relógio lógico de Lamport do remetente no momento do envio
+  double phys_ts = 3;    // relógio físico (sincronizado por Berkeley) do remetente, em segundos
+}
+
+message Ack {
+  Header header = 1;
+}
+
+// ============================================================================
+// 1) Central telefônica <-> Líder: streaming bidirecional da chamada
+// ============================================================================
+message AudioChunk {
+  Header header = 1;
+  string call_id = 2;
+  uint32 seq = 3;           // nº sequencial do pedaço dentro da chamada
+  uint32 sample_rate = 4;   // 8000 Hz (telefonia)
+  bytes pcm16 = 5;          // áudio PCM 16 bits mono little-endian (200 ms por pedaço)
+  bool end_of_call = 6;     // último pedaço da chamada
+}
+
+enum RiskLevel {
+  NORMAL = 0;               // voz parece humana
+  SUSPEITA = 1;             // risco intermediário
+  ALERTA = 2;               // provável voz sintética: interromper a transferência
+}
+
+message Verdict {
+  Header header = 1;
+  string call_id = 2;
+  uint32 window_idx = 3;    // janela de 1 s analisada (salto de 0,5 s)
+  bool speech = 4;          // a janela tinha fala? (silêncio não é pontuado)
+  float window_score = 5;   // P(sintética) da janela, dada pelo worker
+  float risk = 6;           // risco agregado da chamada (média das últimas janelas com fala)
+  RiskLevel level = 7;
+  int32 worker_id = 8;      // nó que analisou a janela
+  int32 leader_id = 9;      // líder que agregou
+  uint32 last_chunk_seq = 10; // último pedaço de áudio contido na janela (para a central medir latência)
+  double network_queue_ms = 11; // atraso líder->worker (medido com relógios de máquinas diferentes)
+  double processing_ms = 12;    // tempo de processamento no worker
+}
+
+service CallAnalysis {
+  // A central envia o áudio em tempo real e recebe um veredito a cada janela.
+  rpc StreamCall(stream AudioChunk) returns (stream Verdict);
+}
+
+// ============================================================================
+// 2) Líder -> Nós de análise: distribuição das janelas (unidade de trabalho)
+// ============================================================================
+message WindowTask {
+  Header header = 1;
+  string call_id = 2;
+  uint32 window_idx = 3;
+  uint32 sample_rate = 4;
+  bytes pcm16 = 5;          // 1 s de áudio (8000 amostras)
+  uint32 attempt = 6;       // 1 = primeira tentativa; >1 = reenvio após falha de outro nó
+}
+
+message WindowResult {
+  Header header = 1;
+  string call_id = 2;
+  uint32 window_idx = 3;
+  bool speech = 4;
+  float p_spoof = 5;        // P(sintética)
+  double started_ts = 6;    // relógio físico do worker ao começar
+  double finished_ts = 7;   // relógio físico do worker ao terminar
+}
+
+service Worker {
+  rpc AnalyzeWindow(WindowTask) returns (WindowResult);
+}
+
+// ============================================================================
+// 3) Eleição de líder (algoritmo do Valentão / Bully) e detecção de falhas
+// ============================================================================
+message ElectionMsg {
+  Header header = 1;
+  int32 candidate_id = 2;   // nó que iniciou a eleição
+}
+
+message ElectionReply {
+  Header header = 1;
+  bool ok = 2;              // "OK: tenho id maior, deixa comigo"
+}
+
+message CoordinatorMsg {
+  Header header = 1;
+  int32 leader_id = 2;      // novo líder
+  uint64 term = 3;          // mandato: cresce a cada eleição vencida e nunca volta atrás
+}
+
+message CoordinatorAck {
+  Header header = 1;
+  uint64 known_term = 2;    // maior mandato que o nó já viu (um líder recém-religado
+                            // não sabe o mandato atual; aprende por aqui e pula para o seguinte)
+  int32 known_leader = 3;   // de qual líder veio esse mandato (-1 = nenhum)
+}
+
+message HeartbeatMsg {
+  Header header = 1;
+  int32 leader_id = 2;
+  uint64 term = 3;
+  repeated int32 alive = 4; // nós que o líder considera vivos
+}
+
+message LeaderQuery {
+  Header header = 1;
+}
+
+message LeaderInfo {
+  Header header = 1;
+  int32 leader_id = 2;      // -1 = eleição em andamento
+  string address = 3;       // host:porta do líder
+  uint64 term = 4;
+}
+
+message NodeStatus {
+  Header header = 1;
+  int32 node_id = 2;
+  int32 leader_id = 3;
+  uint64 term = 4;
+  string role = 5;          // LIDER | SEGUIDOR | ELEICAO
+  double clock = 6;         // relógio físico atual do nó
+  uint64 lamport = 7;
+  uint32 windows_processed = 8;
+  repeated int32 alive = 9;
+}
+
+service Cluster {
+  rpc Election(ElectionMsg) returns (ElectionReply);
+  rpc Coordinator(CoordinatorMsg) returns (CoordinatorAck);
+  rpc Heartbeat(HeartbeatMsg) returns (Ack);
+  rpc GetLeader(LeaderQuery) returns (LeaderInfo);
+  rpc GetStatus(LeaderQuery) returns (NodeStatus);
+}
+
+// ============================================================================
+// 4) Sincronização de relógios físicos (algoritmo de Berkeley)
+// ============================================================================
+message TimeRequest {
+  Header header = 1;
+  uint64 round = 2;
+}
+
+message TimeReply {
+  Header header = 1;
+  double node_time = 2;     // leitura do relógio do nó ao responder
+}
+
+message TimeAdjust {
+  Header header = 1;
+  uint64 round = 2;
+  double delta = 3;         // quanto o nó deve somar ao seu relógio (pode ser negativo)
+}
+
+service Clock {
+  rpc GetTime(TimeRequest) returns (TimeReply);
+  rpc AdjustTime(TimeAdjust) returns (Ack);
+}

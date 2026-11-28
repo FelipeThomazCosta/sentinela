@@ -1,0 +1,8 @@
+# execução do sistema (nós, central, ferramentas de análise)
+grpcio>=1.85
+grpcio-tools>=1.85
+protobuf>=7.35.1
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+matplotlib>=3.8

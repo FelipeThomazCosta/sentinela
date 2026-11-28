@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+data/
+relatorio/*.aux
+relatorio/*.log
+relatorio/*.out
+relatorio/*.bbl
+relatorio/*.blg
+relatorio/*.fls
+relatorio/*.fdb_latexmk
