@@ -1,71 +1,71 @@
-[nó 4 | L=1    | 12:50:38.064] NO_INICIADO      relógio: deriva -900 ppm; pares: [1, 2, 3, 5]
-[nó 4 | L=10   | 12:50:38.232] COORDENADOR_RECEBIDO nó 5 anuncia liderança (mandato 1)
-[nó 4 | L=11   | 12:50:38.232] NOVO_LIDER       líder agora é o nó 5 (mandato 1)
-[nó 4 | L=21   | 12:50:38.240] ESTADO_ENVIADO   0 chamada(s) para o novo líder 5
-[nó 4 | L=70   | 12:50:41.398] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=84   | 12:50:41.996] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=103  | 12:50:42.392] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 2 (tentativa 1)
-[nó 4 | L=104  | 12:50:42.395] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 2: P(sintética)=0.78
-[nó 4 | L=109  | 12:50:42.397] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=126  | 12:50:42.996] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=146  | 12:50:43.395] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=165  | 12:50:43.993] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=182  | 12:50:44.390] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 6 (tentativa 1)
-[nó 4 | L=183  | 12:50:44.391] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 6: P(sintética)=0.23
-[nó 4 | L=189  | 12:50:44.395] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=205  | 12:50:44.994] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=226  | 12:50:45.392] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=235  | 12:50:45.395] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +0 janela(s) do líder 5
-[nó 4 | L=254  | 12:50:45.993] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=281  | 12:50:46.576] RELOGIO_AJUSTADO rodada 1: +557.8 ms (step)
-[nó 4 | L=296  | 12:50:46.945] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 10 (tentativa 1)
-[nó 4 | L=297  | 12:50:46.947] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 10: P(sintética)=0.10
-[nó 4 | L=303  | 12:50:46.949] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=318  | 12:50:47.551] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=342  | 12:50:47.949] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=357  | 12:50:48.548] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=374  | 12:50:48.944] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 14 (tentativa 1)
-[nó 4 | L=375  | 12:50:48.945] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 14: P(sintética)=0.46
-[nó 4 | L=378  | 12:50:48.947] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=395  | 12:50:49.548] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=419  | 12:50:49.947] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=436  | 12:50:50.547] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=454  | 12:50:50.942] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 18 (tentativa 1)
-[nó 4 | L=455  | 12:50:50.944] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 18: P(sintética)=1.00
-[nó 4 | L=460  | 12:50:50.947] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=478  | 12:50:51.546] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=498  | 12:50:51.944] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=516  | 12:50:52.545] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=536  | 12:50:52.940] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 22 (tentativa 1)
-[nó 4 | L=537  | 12:50:52.942] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 22: P(sintética)=0.89
-[nó 4 | L=541  | 12:50:52.945] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=559  | 12:50:53.544] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=582  | 12:50:53.947] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=598  | 12:50:54.543] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=624  | 12:50:54.576] RELOGIO_AJUSTADO rodada 2: +7.1 ms (slew)
-[nó 4 | L=640  | 12:50:54.945] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 26 (tentativa 1)
-[nó 4 | L=641  | 12:50:54.947] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 26: P(sintética)=0.91
-[nó 4 | L=647  | 12:50:54.950] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=660  | 12:50:55.548] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=683  | 12:50:55.949] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=706  | 12:50:56.550] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=722  | 12:50:56.944] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 30 (tentativa 1)
-[nó 4 | L=723  | 12:50:56.945] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 30: P(sintética)=0.76
-[nó 4 | L=726  | 12:50:56.948] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=745  | 12:50:57.548] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=772  | 12:50:57.946] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=788  | 12:50:58.546] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=806  | 12:50:58.942] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 34 (tentativa 1)
-[nó 4 | L=807  | 12:50:58.944] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 34: P(sintética)=0.41
-[nó 4 | L=810  | 12:50:58.947] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=827  | 12:50:59.545] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=853  | 12:50:59.946] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=867  | 12:51:00.544] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=885  | 12:51:00.940] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-2059 janela 38 (tentativa 1)
-[nó 4 | L=886  | 12:51:00.942] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-2059 janela 38: P(sintética)=0.90
-[nó 4 | L=889  | 12:51:00.945] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +1 janela(s) do líder 5
-[nó 4 | L=899  | 12:51:00.948] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-2059: +0 janela(s) do líder 5
-[nó 4 | L=935  | 12:51:02.584] RELOGIO_AJUSTADO rodada 3: +6.8 ms (slew)
-[nó 4 | L=1029 | 12:51:10.590] RELOGIO_AJUSTADO rodada 4: +6.9 ms (slew)
-[nó 4 | L=1120 | 12:51:18.597] RELOGIO_AJUSTADO rodada 5: +7.1 ms (slew)
-[nó 4 | L=1169 | 12:51:22.992] NO_ENCERRADO     desligando
+[nó 4 | L=1    | 13:10:10.566] NO_INICIADO      relógio: deriva -900 ppm; pares: [1, 2, 3, 5]
+[nó 4 | L=10   | 13:10:10.906] COORDENADOR_RECEBIDO nó 5 anuncia liderança (mandato 1)
+[nó 4 | L=11   | 13:10:10.906] NOVO_LIDER       líder agora é o nó 5 (mandato 1)
+[nó 4 | L=19   | 13:10:10.908] ESTADO_ENVIADO   0 chamada(s) para o novo líder 5
+[nó 4 | L=67   | 13:10:14.136] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=96   | 13:10:14.733] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=104  | 13:10:15.129] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 2 (tentativa 1)
+[nó 4 | L=105  | 13:10:15.131] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 2: P(sintética)=0.78
+[nó 4 | L=108  | 13:10:15.134] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=135  | 13:10:15.732] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=149  | 13:10:16.132] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=174  | 13:10:16.731] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=185  | 13:10:17.126] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 6 (tentativa 1)
+[nó 4 | L=186  | 13:10:17.128] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 6: P(sintética)=0.23
+[nó 4 | L=192  | 13:10:17.130] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=216  | 13:10:17.729] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=229  | 13:10:18.128] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=239  | 13:10:18.132] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +0 janela(s) do líder 5
+[nó 4 | L=270  | 13:10:19.187] RELOGIO_AJUSTADO rodada 1: +558.0 ms (step)
+[nó 4 | L=291  | 13:10:19.287] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=299  | 13:10:19.682] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 10 (tentativa 1)
+[nó 4 | L=300  | 13:10:19.684] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 10: P(sintética)=0.10
+[nó 4 | L=306  | 13:10:19.687] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=329  | 13:10:20.286] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=345  | 13:10:20.687] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=369  | 13:10:21.285] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=379  | 13:10:21.681] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 14 (tentativa 1)
+[nó 4 | L=380  | 13:10:21.683] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 14: P(sintética)=0.46
+[nó 4 | L=383  | 13:10:21.685] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=410  | 13:10:22.284] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=425  | 13:10:22.684] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=449  | 13:10:23.283] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=462  | 13:10:23.679] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 18 (tentativa 1)
+[nó 4 | L=463  | 13:10:23.681] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 18: P(sintética)=1.00
+[nó 4 | L=469  | 13:10:23.683] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=492  | 13:10:24.282] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=508  | 13:10:24.682] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=530  | 13:10:25.281] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=541  | 13:10:25.677] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 22 (tentativa 1)
+[nó 4 | L=542  | 13:10:25.678] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 22: P(sintética)=0.89
+[nó 4 | L=545  | 13:10:25.681] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=573  | 13:10:26.282] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=586  | 13:10:26.681] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=617  | 13:10:27.186] RELOGIO_AJUSTADO rodada 2: +7.1 ms (slew)
+[nó 4 | L=638  | 13:10:27.285] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=647  | 13:10:27.683] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 26 (tentativa 1)
+[nó 4 | L=648  | 13:10:27.684] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 26: P(sintética)=0.91
+[nó 4 | L=652  | 13:10:27.686] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=677  | 13:10:28.286] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=692  | 13:10:28.685] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=718  | 13:10:29.294] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=729  | 13:10:29.681] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 30 (tentativa 1)
+[nó 4 | L=730  | 13:10:29.682] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 30: P(sintética)=0.76
+[nó 4 | L=734  | 13:10:29.684] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=758  | 13:10:30.286] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=774  | 13:10:30.683] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=801  | 13:10:31.283] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=813  | 13:10:31.679] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 34 (tentativa 1)
+[nó 4 | L=814  | 13:10:31.680] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 34: P(sintética)=0.41
+[nó 4 | L=820  | 13:10:31.682] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=846  | 13:10:32.283] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=861  | 13:10:32.683] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=884  | 13:10:33.282] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=894  | 13:10:33.677] TAREFA_RECEBIDA  chamada_golpe_clone_yweweler-ac49 janela 38 (tentativa 1)
+[nó 4 | L=895  | 13:10:33.679] RESULTADO_ENVIADO chamada_golpe_clone_yweweler-ac49 janela 38: P(sintética)=0.90
+[nó 4 | L=898  | 13:10:33.682] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +1 janela(s) do líder 5
+[nó 4 | L=905  | 13:10:33.686] REPLICA_GRAVADA  chamada_golpe_clone_yweweler-ac49: +0 janela(s) do líder 5
+[nó 4 | L=944  | 13:10:35.194] RELOGIO_AJUSTADO rodada 3: +6.4 ms (slew)
+[nó 4 | L=1037 | 13:10:43.202] RELOGIO_AJUSTADO rodada 4: +7.0 ms (slew)
+[nó 4 | L=1127 | 13:10:51.211] RELOGIO_AJUSTADO rodada 5: +6.9 ms (slew)
+[nó 4 | L=1170 | 13:10:55.735] NO_ENCERRADO     desligando

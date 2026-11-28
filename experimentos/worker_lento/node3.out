@@ -1,92 +1,87 @@
-[nó 3 | L=1    | 12:49:18.096] NO_INICIADO      relógio: deriva -594 ppm; pares: [1, 2, 4]
-[nó 3 | L=7    | 12:49:18.339] ELEICAO_RECEBIDA do nó 1; respondo OK
-[nó 3 | L=8    | 12:49:18.339] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 1; enviando ELEICAO para [4]
-[nó 3 | L=11   | 12:49:18.343] ELEICAO_RECEBIDA do nó 2; respondo OK
-[nó 3 | L=27   | 12:49:18.351] ELEICAO_AGUARDA  OK recebido de [4]; aguardando COORDENADOR
-[nó 3 | L=28   | 12:49:18.351] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 3 | L=29   | 12:49:18.351] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
-[nó 3 | L=31   | 12:49:18.352] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 3 | L=33   | 12:49:18.356] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 3 | L=42   | 12:49:18.356] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
-[nó 3 | L=85   | 12:49:21.607] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=100  | 12:49:22.200] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 1 (tentativa 1)
-[nó 3 | L=101  | 12:49:22.203] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 1: P(sintética)=0.31
-[nó 3 | L=106  | 12:49:22.206] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=130  | 12:49:23.369] RELOGIO_AJUSTADO rodada 1: +290.2 ms (step)
-[nó 3 | L=148  | 12:49:23.493] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=157  | 12:49:23.889] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 4 (tentativa 1)
-[nó 3 | L=158  | 12:49:23.891] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 4: P(sintética)=0.02
-[nó 3 | L=163  | 12:49:23.893] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=184  | 12:49:24.493] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=194  | 12:49:24.892] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 2 (tentativa 2)
-[nó 3 | L=198  | 12:49:24.893] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=200  | 12:49:24.895] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 2: P(sintética)=0.04
-[nó 3 | L=206  | 12:49:24.897] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=223  | 12:49:25.489] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 7 (tentativa 1)
-[nó 3 | L=224  | 12:49:25.490] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 7: P(sintética)=0.00
-[nó 3 | L=227  | 12:49:25.492] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=243  | 12:49:25.892] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=261  | 12:49:26.488] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 9 (tentativa 1)
-[nó 3 | L=262  | 12:49:26.490] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 9: P(sintética)=0.00
-[nó 3 | L=267  | 12:49:26.492] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=278  | 12:49:26.891] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=299  | 12:49:27.490] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=309  | 12:49:27.887] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 12 (tentativa 1)
-[nó 3 | L=310  | 12:49:27.889] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 12: P(sintética)=0.01
-[nó 3 | L=313  | 12:49:27.892] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=338  | 12:49:28.372] RELOGIO_AJUSTADO rodada 2: +4.7 ms (slew)
-[nó 3 | L=360  | 12:49:28.896] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=374  | 12:49:29.491] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 15 (tentativa 1)
-[nó 3 | L=375  | 12:49:29.493] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 15: P(sintética)=0.00
-[nó 3 | L=379  | 12:49:29.495] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=392  | 12:49:29.894] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=411  | 12:49:30.493] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 13 (tentativa 2)
-[nó 3 | L=412  | 12:49:30.495] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 13: P(sintética)=0.00
-[nó 3 | L=413  | 12:49:30.497] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=420  | 12:49:30.498] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=430  | 12:49:30.890] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 18 (tentativa 1)
-[nó 3 | L=431  | 12:49:30.891] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 18: P(sintética)=0.39
-[nó 3 | L=436  | 12:49:30.893] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=457  | 12:49:31.493] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=466  | 12:49:31.889] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 20 (tentativa 1)
-[nó 3 | L=467  | 12:49:31.891] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 20: P(sintética)=0.19
-[nó 3 | L=471  | 12:49:31.893] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=491  | 12:49:32.492] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=500  | 12:49:32.889] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 22 (tentativa 1)
-[nó 3 | L=501  | 12:49:32.891] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 22: P(sintética)=0.11
-[nó 3 | L=504  | 12:49:32.893] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=527  | 12:49:33.379] RELOGIO_AJUSTADO rodada 3: +4.6 ms (slew)
-[nó 3 | L=543  | 12:49:33.496] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=552  | 12:49:33.893] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 24 (tentativa 1)
-[nó 3 | L=553  | 12:49:33.895] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 24: P(sintética)=0.00
-[nó 3 | L=558  | 12:49:33.897] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=580  | 12:49:34.496] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=589  | 12:49:34.892] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 26 (tentativa 1)
-[nó 3 | L=590  | 12:49:34.894] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 26: P(sintética)=0.11
-[nó 3 | L=595  | 12:49:34.895] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=618  | 12:49:35.897] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=632  | 12:49:36.491] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 29 (tentativa 1)
-[nó 3 | L=633  | 12:49:36.493] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 29: P(sintética)=0.48
-[nó 3 | L=638  | 12:49:36.495] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=653  | 12:49:36.894] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=673  | 12:49:37.493] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 27 (tentativa 2)
-[nó 3 | L=674  | 12:49:37.494] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 27: P(sintética)=0.21
-[nó 3 | L=677  | 12:49:37.496] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=680  | 12:49:37.498] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=699  | 12:49:37.894] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=722  | 12:49:38.387] RELOGIO_AJUSTADO rodada 4: +4.8 ms (slew)
-[nó 3 | L=734  | 12:49:38.495] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 33 (tentativa 1)
-[nó 3 | L=735  | 12:49:38.496] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 33: P(sintética)=0.00
-[nó 3 | L=740  | 12:49:38.498] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=752  | 12:49:38.900] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=770  | 12:49:39.495] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 35 (tentativa 1)
-[nó 3 | L=771  | 12:49:39.496] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 35: P(sintética)=0.00
-[nó 3 | L=775  | 12:49:39.499] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=793  | 12:49:39.899] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=808  | 12:49:40.494] TAREFA_RECEBIDA  chamada_legitima_yweweler-fa1b janela 37 (tentativa 1)
-[nó 3 | L=809  | 12:49:40.495] RESULTADO_ENVIADO chamada_legitima_yweweler-fa1b janela 37: P(sintética)=0.00
-[nó 3 | L=814  | 12:49:40.497] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=826  | 12:49:40.899] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +1 janela(s) do líder 4
-[nó 3 | L=835  | 12:49:40.901] REPLICA_GRAVADA  chamada_legitima_yweweler-fa1b: +0 janela(s) do líder 4
-[nó 3 | L=871  | 12:49:43.395] RELOGIO_AJUSTADO rodada 5: +4.9 ms (slew)
-[nó 3 | L=880  | 12:49:43.954] NO_ENCERRADO     desligando
+[nó 3 | L=1    | 13:08:50.780] NO_INICIADO      relógio: deriva -594 ppm; pares: [1, 2, 4]
+[nó 3 | L=8    | 13:08:50.994] ELEICAO_RECEBIDA do nó 2; respondo OK
+[nó 3 | L=9    | 13:08:50.994] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 2; enviando ELEICAO para [4]
+[nó 3 | L=16   | 13:08:50.995] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 3 | L=17   | 13:08:50.995] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 3 | L=27   | 13:08:50.998] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 3 | L=39   | 13:08:51.002] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
+[nó 3 | L=79   | 13:08:54.283] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=96   | 13:08:54.876] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 1 (tentativa 1)
+[nó 3 | L=97   | 13:08:54.879] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 1: P(sintética)=0.31
+[nó 3 | L=102  | 13:08:54.880] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=129  | 13:08:56.039] RELOGIO_AJUSTADO rodada 1: +290.2 ms (step)
+[nó 3 | L=146  | 13:08:56.172] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=155  | 13:08:56.566] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 4 (tentativa 1)
+[nó 3 | L=156  | 13:08:56.568] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 4: P(sintética)=0.02
+[nó 3 | L=160  | 13:08:56.571] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=184  | 13:08:57.168] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=199  | 13:08:57.569] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=210  | 13:08:57.573] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=225  | 13:08:58.164] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 7 (tentativa 1)
+[nó 3 | L=226  | 13:08:58.167] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 7: P(sintética)=0.00
+[nó 3 | L=231  | 13:08:58.169] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=242  | 13:08:58.569] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=260  | 13:08:59.163] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 9 (tentativa 1)
+[nó 3 | L=261  | 13:08:59.165] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 9: P(sintética)=0.00
+[nó 3 | L=265  | 13:08:59.167] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=279  | 13:08:59.567] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=300  | 13:09:00.167] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=309  | 13:09:00.563] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 12 (tentativa 1)
+[nó 3 | L=310  | 13:09:00.564] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 12: P(sintética)=0.01
+[nó 3 | L=313  | 13:09:00.566] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=338  | 13:09:01.042] RELOGIO_AJUSTADO rodada 2: +4.8 ms (slew)
+[nó 3 | L=359  | 13:09:01.571] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=375  | 13:09:02.167] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 15 (tentativa 1)
+[nó 3 | L=376  | 13:09:02.168] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 15: P(sintética)=0.00
+[nó 3 | L=379  | 13:09:02.170] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=393  | 13:09:02.570] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=413  | 13:09:03.169] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 13 (tentativa 2)
+[nó 3 | L=414  | 13:09:03.170] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 13: P(sintética)=0.00
+[nó 3 | L=423  | 13:09:03.174] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=425  | 13:09:03.174] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=432  | 13:09:03.566] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 18 (tentativa 1)
+[nó 3 | L=433  | 13:09:03.568] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 18: P(sintética)=0.39
+[nó 3 | L=437  | 13:09:03.569] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=458  | 13:09:04.168] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=468  | 13:09:04.565] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 20 (tentativa 1)
+[nó 3 | L=469  | 13:09:04.567] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 20: P(sintética)=0.19
+[nó 3 | L=472  | 13:09:04.570] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=492  | 13:09:05.169] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=501  | 13:09:05.565] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 22 (tentativa 1)
+[nó 3 | L=502  | 13:09:05.566] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 22: P(sintética)=0.11
+[nó 3 | L=505  | 13:09:05.568] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=528  | 13:09:06.050] RELOGIO_AJUSTADO rodada 3: +4.4 ms (slew)
+[nó 3 | L=547  | 13:09:06.172] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=554  | 13:09:06.569] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 24 (tentativa 1)
+[nó 3 | L=555  | 13:09:06.571] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 24: P(sintética)=0.00
+[nó 3 | L=560  | 13:09:06.574] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=581  | 13:09:07.172] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=590  | 13:09:07.568] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 26 (tentativa 1)
+[nó 3 | L=591  | 13:09:07.569] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 26: P(sintética)=0.11
+[nó 3 | L=595  | 13:09:07.571] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=621  | 13:09:08.572] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=635  | 13:09:09.168] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 29 (tentativa 1)
+[nó 3 | L=636  | 13:09:09.170] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 29: P(sintética)=0.48
+[nó 3 | L=640  | 13:09:09.173] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=656  | 13:09:09.571] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=676  | 13:09:10.169] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 27 (tentativa 2)
+[nó 3 | L=677  | 13:09:10.170] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 27: P(sintética)=0.21
+[nó 3 | L=682  | 13:09:10.173] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=684  | 13:09:10.175] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=702  | 13:09:10.570] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=725  | 13:09:11.057] RELOGIO_AJUSTADO rodada 4: +4.9 ms (slew)
+[nó 3 | L=737  | 13:09:11.171] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 33 (tentativa 1)
+[nó 3 | L=738  | 13:09:11.172] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 33: P(sintética)=0.00
+[nó 3 | L=741  | 13:09:11.174] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=756  | 13:09:11.576] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=771  | 13:09:12.170] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 35 (tentativa 1)
+[nó 3 | L=772  | 13:09:12.171] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 35: P(sintética)=0.00
+[nó 3 | L=775  | 13:09:12.174] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=792  | 13:09:12.574] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=807  | 13:09:13.169] TAREFA_RECEBIDA  chamada_legitima_yweweler-f6b4 janela 37 (tentativa 1)
+[nó 3 | L=808  | 13:09:13.171] RESULTADO_ENVIADO chamada_legitima_yweweler-f6b4 janela 37: P(sintética)=0.00
+[nó 3 | L=811  | 13:09:13.173] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=826  | 13:09:13.574] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +1 janela(s) do líder 4
+[nó 3 | L=832  | 13:09:13.575] REPLICA_GRAVADA  chamada_legitima_yweweler-f6b4: +0 janela(s) do líder 4
+[nó 3 | L=868  | 13:09:16.064] RELOGIO_AJUSTADO rodada 5: +4.8 ms (slew)
+[nó 3 | L=875  | 13:09:16.625] NO_ENCERRADO     desligando

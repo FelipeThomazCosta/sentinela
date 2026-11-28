@@ -1,5 +1,5 @@
 {
-  "call_id": "chamada_golpe_clone_yweweler-2059",
+  "call_id": "chamada_golpe_clone_yweweler-ac49",
   "duration_s": 20.0,
   "windows": 39,
   "speech_windows": 38,
@@ -7,9 +7,9 @@
   "final_level": "SUSPEITA",
   "first_alert_at_s": 5.0,
   "latency_ms": {
-    "p50": 8.04940400007581,
-    "p95": 9.50401429988688,
-    "max": 12.01486699983434
+    "p50": 7.606333000239829,
+    "p95": 10.12638000001971,
+    "max": 16.655373000048712
   },
   "windows_per_worker": {
     "1": 9,

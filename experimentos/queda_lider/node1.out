@@ -1,99 +1,99 @@
-[nó 1 | L=1    | 12:47:28.060] NO_INICIADO      relógio: deriva +732 ppm; pares: [2, 3, 4]
-[nó 1 | L=9    | 12:47:28.288] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 1 | L=10   | 12:47:28.288] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
-[nó 1 | L=18   | 12:47:28.290] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
-[nó 1 | L=62   | 12:47:31.630] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=84   | 12:47:32.227] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=93   | 12:47:32.623] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 2 (tentativa 1)
-[nó 1 | L=94   | 12:47:32.625] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 2: P(sintética)=0.00
-[nó 1 | L=97   | 12:47:32.627] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=111  | 12:47:32.220] RELOGIO_AJUSTADO rodada 1: -795.8 ms (step)
-[nó 1 | L=137  | 12:47:32.431] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=152  | 12:47:32.832] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=169  | 12:47:33.428] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 5 (tentativa 1)
-[nó 1 | L=170  | 12:47:33.430] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 5: P(sintética)=0.08
-[nó 1 | L=174  | 12:47:33.431] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=187  | 12:47:33.832] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=208  | 12:47:34.432] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=219  | 12:47:34.829] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 8 (tentativa 1)
-[nó 1 | L=220  | 12:47:34.831] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 8: P(sintética)=0.98
-[nó 1 | L=223  | 12:47:34.832] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=248  | 12:47:35.433] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=261  | 12:47:35.833] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=278  | 12:47:36.430] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 11 (tentativa 1)
-[nó 1 | L=279  | 12:47:36.432] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 11: P(sintética)=0.98
-[nó 1 | L=283  | 12:47:36.433] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=296  | 12:47:36.834] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=312  | 12:47:37.229] RELOGIO_AJUSTADO rodada 2: -1.7 ms (slew)
-[nó 1 | L=339  | 12:47:37.433] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=346  | 12:47:37.830] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 14 (tentativa 1)
-[nó 1 | L=347  | 12:47:37.831] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 14: P(sintética)=0.00
-[nó 1 | L=351  | 12:47:37.833] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=373  | 12:47:38.433] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=389  | 12:47:38.835] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=404  | 12:47:39.431] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 17 (tentativa 1)
-[nó 1 | L=405  | 12:47:39.433] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 17: P(sintética)=0.86
-[nó 1 | L=410  | 12:47:39.436] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=421  | 12:47:39.836] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=430  | 12:47:39.839] REPLICA_GRAVADA  chamada_mista_theo-a6db: +0 janela(s) do líder 4
-[nó 1 | L=452  | 12:47:40.435] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=460  | 12:47:40.832] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 20 (tentativa 1)
-[nó 1 | L=461  | 12:47:40.834] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 20: P(sintética)=1.00
-[nó 1 | L=464  | 12:47:40.836] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=489  | 12:47:41.436] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=636  | 12:47:44.278] LIDER_DESCARTADO deixo de seguir o líder 4 (líder 4 sem heartbeat há 3.0 s)
-[nó 1 | L=637  | 12:47:44.278] ELEICAO_INICIO   motivo: líder 4 sem heartbeat há 3.0 s; enviando ELEICAO para [2, 3, 4]
-[nó 1 | L=641  | 12:47:44.280] SEM_RESPOSTA     nó 4 não respondeu à ELEICAO (UNAVAILABLE)
-[nó 1 | L=645  | 12:47:44.284] COORDENADOR_RECEBIDO nó 3 anuncia liderança (mandato 2)
-[nó 1 | L=646  | 12:47:44.284] NOVO_LIDER       líder agora é o nó 3 (mandato 2)
-[nó 1 | L=656  | 12:47:44.287] ESTADO_ENVIADO   1 chamada(s) para o novo líder 3
-[nó 1 | L=658  | 12:47:44.289] COORDENADOR_RECEBIDO nó 3 anuncia liderança (mandato 2)
-[nó 1 | L=663  | 12:47:44.290] COORDENADOR_RECEBIDO nó 3 anuncia liderança (mandato 2)
-[nó 1 | L=670  | 12:47:44.293] REPLICA_GRAVADA  chamada_mista_theo-a6db: +0 janela(s) do líder 3
-[nó 1 | L=698  | 12:47:44.490] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 25 (tentativa 1)
-[nó 1 | L=699  | 12:47:44.491] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 23 (tentativa 1)
-[nó 1 | L=700  | 12:47:44.492] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 25: P(sintética)=1.00
-[nó 1 | L=701  | 12:47:44.493] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 23: P(sintética)=1.00
-[nó 1 | L=708  | 12:47:44.498] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=712  | 12:47:44.498] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=714  | 12:47:44.499] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=721  | 12:47:44.501] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=723  | 12:47:44.503] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=730  | 12:47:44.503] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=748  | 12:47:44.838] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=764  | 12:47:45.436] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 29 (tentativa 1)
-[nó 1 | L=765  | 12:47:45.438] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 29: P(sintética)=1.00
-[nó 1 | L=768  | 12:47:45.439] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=782  | 12:47:45.840] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=798  | 12:47:46.436] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 31 (tentativa 1)
-[nó 1 | L=799  | 12:47:46.437] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 31: P(sintética)=1.00
-[nó 1 | L=802  | 12:47:46.439] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=816  | 12:47:46.847] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 3
-[nó 1 | L=829  | 12:47:47.280] RELOGIO_AJUSTADO rodada 1: -4.7 ms (slew)
-[nó 1 | L=840  | 12:47:47.361] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 1 | L=841  | 12:47:47.361] LIDER_ANTIGO     COORDENADOR do nó 4 com mandato 1, mas o atual é 2 (líder 3): recusado
-[nó 1 | L=852  | 12:47:47.363] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 3)
-[nó 1 | L=853  | 12:47:47.363] NOVO_LIDER       líder agora é o nó 4 (mandato 3)
-[nó 1 | L=859  | 12:47:47.365] ESTADO_ENVIADO   1 chamada(s) para o novo líder 4
-[nó 1 | L=867  | 12:47:47.366] REPLICA_GRAVADA  chamada_mista_theo-a6db: +0 janela(s) do líder 4
-[nó 1 | L=873  | 12:47:47.433] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 33 (tentativa 1)
-[nó 1 | L=874  | 12:47:47.435] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 33: P(sintética)=1.00
-[nó 1 | L=893  | 12:47:47.448] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=907  | 12:47:47.836] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=925  | 12:47:48.433] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 35 (tentativa 1)
-[nó 1 | L=926  | 12:47:48.435] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 35: P(sintética)=0.98
-[nó 1 | L=931  | 12:47:48.438] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=946  | 12:47:48.837] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=968  | 12:47:49.437] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=978  | 12:47:49.834] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 38 (tentativa 1)
-[nó 1 | L=979  | 12:47:49.836] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 38: P(sintética)=1.00
-[nó 1 | L=984  | 12:47:49.839] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=1005 | 12:47:50.444] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=1019 | 12:47:50.840] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=1036 | 12:47:51.435] TAREFA_RECEBIDA  chamada_mista_theo-a6db janela 41 (tentativa 1)
-[nó 1 | L=1037 | 12:47:51.437] RESULTADO_ENVIADO chamada_mista_theo-a6db janela 41: P(sintética)=1.00
-[nó 1 | L=1042 | 12:47:51.439] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=1055 | 12:47:51.841] REPLICA_GRAVADA  chamada_mista_theo-a6db: +1 janela(s) do líder 4
-[nó 1 | L=1060 | 12:47:51.844] REPLICA_GRAVADA  chamada_mista_theo-a6db: +0 janela(s) do líder 4
-[nó 1 | L=1075 | 12:47:52.435] RELOGIO_AJUSTADO rodada 1: +405.9 ms (step)
-[nó 1 | L=1103 | 12:47:55.307] NO_ENCERRADO     desligando
+[nó 1 | L=1    | 13:07:01.367] NO_INICIADO      relógio: deriva +732 ppm; pares: [2, 3, 4]
+[nó 1 | L=12   | 13:07:01.522] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=13   | 13:07:01.523] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 1 | L=17   | 13:07:01.523] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=28   | 13:07:01.524] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
+[nó 1 | L=72   | 13:07:04.755] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=87   | 13:07:05.356] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=104  | 13:07:05.751] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 2 (tentativa 1)
+[nó 1 | L=105  | 13:07:05.754] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 2: P(sintética)=0.00
+[nó 1 | L=108  | 13:07:05.756] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=125  | 13:07:06.356] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=139  | 13:07:05.581] RELOGIO_AJUSTADO rodada 1: -795.4 ms (step)
+[nó 1 | L=166  | 13:07:05.962] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=178  | 13:07:06.557] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 5 (tentativa 1)
+[nó 1 | L=179  | 13:07:06.559] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 5: P(sintética)=0.08
+[nó 1 | L=184  | 13:07:06.561] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=203  | 13:07:06.961] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=220  | 13:07:07.562] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=235  | 13:07:07.958] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 8 (tentativa 1)
+[nó 1 | L=236  | 13:07:07.960] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 8: P(sintética)=0.98
+[nó 1 | L=240  | 13:07:07.962] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=253  | 13:07:08.562] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=275  | 13:07:08.963] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=284  | 13:07:09.559] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 11 (tentativa 1)
+[nó 1 | L=285  | 13:07:09.561] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 11: P(sintética)=0.98
+[nó 1 | L=289  | 13:07:09.562] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=309  | 13:07:09.964] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=327  | 13:07:10.565] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=339  | 13:07:10.590] RELOGIO_AJUSTADO rodada 2: -2.2 ms (slew)
+[nó 1 | L=361  | 13:07:10.958] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 14 (tentativa 1)
+[nó 1 | L=362  | 13:07:10.960] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 14: P(sintética)=0.00
+[nó 1 | L=365  | 13:07:10.961] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=381  | 13:07:11.562] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=403  | 13:07:11.962] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=413  | 13:07:12.559] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 17 (tentativa 1)
+[nó 1 | L=414  | 13:07:12.561] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 17: P(sintética)=0.86
+[nó 1 | L=418  | 13:07:12.563] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=438  | 13:07:12.964] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=445  | 13:07:12.966] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +0 janela(s) do líder 4
+[nó 1 | L=461  | 13:07:13.563] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=476  | 13:07:13.960] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 20 (tentativa 1)
+[nó 1 | L=477  | 13:07:13.962] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 20: P(sintética)=1.00
+[nó 1 | L=481  | 13:07:13.964] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=497  | 13:07:14.564] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=703  | 13:07:18.471] COORDENADOR_RECEBIDO nó 3 anuncia liderança (mandato 2)
+[nó 1 | L=704  | 13:07:18.471] NOVO_LIDER       líder agora é o nó 3 (mandato 2)
+[nó 1 | L=711  | 13:07:18.472] ESTADO_ENVIADO   1 chamada(s) para o novo líder 3
+[nó 1 | L=716  | 13:07:18.474] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +0 janela(s) do líder 3
+[nó 1 | L=736  | 13:07:18.521] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 23 (tentativa 1)
+[nó 1 | L=737  | 13:07:18.522] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 23: P(sintética)=1.00
+[nó 1 | L=743  | 13:07:18.524] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 25 (tentativa 1)
+[nó 1 | L=744  | 13:07:18.525] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 25: P(sintética)=1.00
+[nó 1 | L=753  | 13:07:18.532] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 27 (tentativa 1)
+[nó 1 | L=754  | 13:07:18.533] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 27: P(sintética)=1.00
+[nó 1 | L=755  | 13:07:18.535] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=762  | 13:07:18.535] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 28 (tentativa 1)
+[nó 1 | L=763  | 13:07:18.535] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=768  | 13:07:18.537] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=770  | 13:07:18.537] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=772  | 13:07:18.538] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=777  | 13:07:18.538] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=779  | 13:07:18.539] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 28: P(sintética)=1.00
+[nó 1 | L=796  | 13:07:18.542] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=805  | 13:07:18.563] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 29 (tentativa 1)
+[nó 1 | L=806  | 13:07:18.564] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 29: P(sintética)=1.00
+[nó 1 | L=809  | 13:07:18.566] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=822  | 13:07:18.967] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=840  | 13:07:19.564] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 31 (tentativa 1)
+[nó 1 | L=841  | 13:07:19.566] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 31: P(sintética)=1.00
+[nó 1 | L=844  | 13:07:19.568] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=857  | 13:07:19.972] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 3
+[nó 1 | L=859  | 13:07:20.541] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=860  | 13:07:20.541] LIDER_ANTIGO     COORDENADOR do nó 4 com mandato 1, mas o atual é 2 (líder 3): recusado
+[nó 1 | L=873  | 13:07:20.545] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 3)
+[nó 1 | L=874  | 13:07:20.545] NOVO_LIDER       líder agora é o nó 4 (mandato 3)
+[nó 1 | L=876  | 13:07:20.546] RELOGIO_AJUSTADO rodada 1: -4.3 ms (slew)
+[nó 1 | L=882  | 13:07:20.548] ESTADO_ENVIADO   1 chamada(s) para o novo líder 4
+[nó 1 | L=890  | 13:07:20.553] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +0 janela(s) do líder 4
+[nó 1 | L=893  | 13:07:20.563] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 33 (tentativa 1)
+[nó 1 | L=894  | 13:07:20.565] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 33: P(sintética)=1.00
+[nó 1 | L=912  | 13:07:20.575] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=926  | 13:07:20.966] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=943  | 13:07:21.561] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 35 (tentativa 1)
+[nó 1 | L=944  | 13:07:21.563] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 35: P(sintética)=0.98
+[nó 1 | L=948  | 13:07:21.566] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=960  | 13:07:21.965] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=982  | 13:07:22.567] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=994  | 13:07:22.963] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 38 (tentativa 1)
+[nó 1 | L=995  | 13:07:22.964] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 38: P(sintética)=1.00
+[nó 1 | L=999  | 13:07:22.966] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=1020 | 13:07:23.567] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=1033 | 13:07:23.968] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=1049 | 13:07:24.564] TAREFA_RECEBIDA  chamada_mista_theo-a3e2 janela 41 (tentativa 1)
+[nó 1 | L=1050 | 13:07:24.565] RESULTADO_ENVIADO chamada_mista_theo-a3e2 janela 41: P(sintética)=1.00
+[nó 1 | L=1054 | 13:07:24.567] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=1069 | 13:07:24.969] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +1 janela(s) do líder 4
+[nó 1 | L=1075 | 13:07:24.972] REPLICA_GRAVADA  chamada_mista_theo-a3e2: +0 janela(s) do líder 4
+[nó 1 | L=1089 | 13:07:25.520] RELOGIO_AJUSTADO rodada 1: +405.2 ms (step)
+[nó 1 | L=1119 | 13:07:28.429] NO_ENCERRADO     desligando

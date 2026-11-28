@@ -1,0 +1,75 @@
+{
+  "experiment": "vazao",
+  "cost_ms": 20.0,
+  "machine": {
+    "cpus": 2,
+    "python": "3.13.18",
+    "system": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39"
+  },
+  "rows": [
+    {
+      "config": "local 1p",
+      "workers": 0,
+      "procs": 1,
+      "windows": 200,
+      "seconds": 4.330620803000102,
+      "throughput": 46.182755105560624
+    },
+    {
+      "config": "local 2p",
+      "workers": 0,
+      "procs": 2,
+      "windows": 200,
+      "seconds": 2.5097366679999595,
+      "throughput": 79.68963539086452
+    },
+    {
+      "config": "cluster 1w",
+      "workers": 1,
+      "windows": 316,
+      "seconds": 7.773710019999953,
+      "throughput": 40.64983118575368,
+      "throughput_reps": [
+        40.373349864724105,
+        40.7953726582356,
+        40.64983118575368
+      ]
+    },
+    {
+      "config": "cluster 2w",
+      "workers": 2,
+      "windows": 316,
+      "seconds": 4.367402515999856,
+      "throughput": 72.35421943417005,
+      "throughput_reps": [
+        72.35421943417005,
+        70.64299819868727,
+        73.02477019570563
+      ]
+    },
+    {
+      "config": "cluster 3w",
+      "workers": 3,
+      "windows": 316,
+      "seconds": 4.454351680999935,
+      "throughput": 70.94186149421026,
+      "throughput_reps": [
+        72.84085895218122,
+        69.34108243628432,
+        70.94186149421026
+      ]
+    },
+    {
+      "config": "cluster 4w",
+      "workers": 4,
+      "windows": 316,
+      "seconds": 4.466676894000102,
+      "throughput": 70.74610666924877,
+      "throughput_reps": [
+        69.55748691691169,
+        70.80401410156162,
+        70.74610666924877
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "eventos": 434,
+  "eventos": 425,
   "pares_causais": 120,
   "causalidade": {
     "nos_ainda_nao_sincronizados": {
@@ -10,7 +10,7 @@
     },
     "nos_sincronizados": {
       "pares": 76,
-      "violacoes_relogio_fisico": 17,
+      "violacoes_relogio_fisico": 13,
       "violacoes_lamport": 0,
       "violacoes_relogio_real": 0
     },
@@ -24,13 +24,13 @@
   "atraso_lider_worker_ms": {
     "nos_ainda_nao_sincronizados": {
       "n": 2,
-      "min_ms": -3775.470495223999,
-      "max_ms": -1923.8028526306152
+      "min_ms": -3775.351047515869,
+      "max_ms": -1923.5401153564453
     },
     "nos_sincronizados": {
       "n": 37,
-      "min_ms": -4.378795623779297,
-      "max_ms": 1.7473697662353516
+      "min_ms": -4.4498443603515625,
+      "max_ms": 1.7924308776855469
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "call_id": "chamada_legitima_yweweler-fa1b",
+  "call_id": "chamada_legitima_yweweler-f6b4",
   "duration_s": 20.0,
   "windows": 39,
   "speech_windows": 37,
@@ -7,13 +7,13 @@
   "final_level": "NORMAL",
   "first_alert_at_s": null,
   "latency_ms": {
-    "p50": 6.87764199983576,
-    "p95": 2010.5178405998913,
-    "max": 2011.617206999972
+    "p50": 7.1772539999983564,
+    "p95": 2010.4560521998792,
+    "max": 2010.785161000058
   },
   "windows_per_worker": {
-    "2": 21,
-    "3": 18
+    "2": 22,
+    "3": 17
   },
   "failovers": []
 }

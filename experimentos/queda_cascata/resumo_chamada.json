@@ -1,5 +1,5 @@
 {
-  "call_id": "chamada_golpe_clone_theo-f945",
+  "call_id": "chamada_golpe_clone_theo-8317",
   "duration_s": 20.0,
   "windows": 39,
   "speech_windows": 39,
@@ -7,9 +7,9 @@
   "final_level": "ALERTA",
   "first_alert_at_s": 2.5,
   "latency_ms": {
-    "p50": 7.702246000008017,
-    "p95": 3070.574319499907,
-    "max": 3606.97153000001
+    "p50": 7.9767329998503556,
+    "p95": 3033.6449506996823,
+    "max": 3573.715034000088
   },
   "windows_per_worker": {
     "1": 25,
@@ -18,17 +18,17 @@
   },
   "failovers": [
     {
-      "at": 5.844476275000034,
+      "at": 5.816093174999878,
       "old_leader": 4,
       "code": "UNAVAILABLE",
-      "reconnected_at": 9.571412140999882,
+      "reconnected_at": 9.560689782999816,
       "new_leader": 3
     },
     {
-      "at": 12.84687414799987,
+      "at": 12.81755214399982,
       "old_leader": 3,
       "code": "UNAVAILABLE",
-      "reconnected_at": 16.590751904999934,
+      "reconnected_at": 16.533925468000234,
       "new_leader": 2
     }
   ]

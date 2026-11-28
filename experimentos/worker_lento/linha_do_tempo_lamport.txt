@@ -1,11 +1,11 @@
 Lamport   nó  evento               relógio físico do nó
-    350    4  DESPACHO                   1795880968.491
-    351    1  TAREFA_RECEBIDA            1795880968.492
-    408    4  FALHA_WORKER               1795880970.495
-    410    4  DESPACHO                   1795880970.495
-    411    3  TAREFA_RECEBIDA            1795880970.494
-    412    3  RESULTADO_ENVIADO          1795880970.495
-    415    4  RESULTADO                  1795880970.499
-    424    4  VEREDITO                   1795880970.502
-    425    0  VEREDITO_RECEBIDO          1795880970.455
-    437    1  RESULTADO_ENVIADO          1795880970.996
+    350    4  DESPACHO                   1795882141.167
+    351    1  TAREFA_RECEBIDA            1795882141.168
+    410    4  FALHA_WORKER               1795882143.171
+    412    4  DESPACHO                   1795882143.171
+    413    3  TAREFA_RECEBIDA            1795882143.170
+    414    3  RESULTADO_ENVIADO          1795882143.171
+    417    4  RESULTADO                  1795882143.174
+    425    4  VEREDITO                   1795882143.176
+    426    0  VEREDITO_RECEBIDO          1795882143.131
+    438    1  RESULTADO_ENVIADO          1795882143.671

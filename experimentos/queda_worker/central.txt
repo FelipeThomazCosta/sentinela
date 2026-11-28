@@ -1,48 +1,48 @@
-Chamada chamada_golpe_tts-e896 (20.0 s) — enviando em tempo real...
-[central | L=1    | 12:51:48.664] CHAMADA_INICIO   chamada_golpe_tts-e896: 20.0 s de áudio
-[central | L=53   | 12:51:48.671] CONECTADO        líder: nó 4 (127.0.0.1:50104)
+Chamada chamada_golpe_tts-69d5 (20.0 s) — enviando em tempo real...
+[central | L=1    | 13:08:26.560] CHAMADA_INICIO   chamada_golpe_tts-69d5: 20.0 s de áudio
+[central | L=43   | 13:08:26.574] CONECTADO        líder: nó 4 (127.0.0.1:50104)
   [  1.0 s] janela   0 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | NORMAL   | latência   309 ms
-  [  1.5 s] janela   1 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | SUSPEITA | latência     9 ms
-  [  2.0 s] janela   2 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | SUSPEITA | latência     8 ms
+  [  1.5 s] janela   1 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | SUSPEITA | latência     8 ms
+  [  2.0 s] janela   2 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | SUSPEITA | latência    15 ms
   [  2.5 s] janela   3 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   311 ms
-  [  3.0 s] janela   4 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     8 ms
-  [  3.5 s] janela   5 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
-  [  4.0 s] janela   6 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   307 ms
-  [  4.5 s] janela   7 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
-  [  5.0 s] janela   8 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [  3.0 s] janela   4 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
+  [  3.5 s] janela   5 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
+  [  4.0 s] janela   6 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   308 ms
+  [  4.5 s] janela   7 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
+  [  5.0 s] janela   8 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
   [  5.5 s] janela   9 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência    21 ms
-  [  6.0 s] janela  10 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [  6.0 s] janela  10 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
   [  6.5 s] janela  11 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     8 ms
   [  7.0 s] janela  12 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
   [  7.5 s] janela  13 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
-  [  8.0 s] janela  14 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     5 ms
+  [  8.0 s] janela  14 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
   [  8.5 s] janela  15 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
   [  9.0 s] janela  16 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
   [  9.5 s] janela  17 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
   [ 10.0 s] janela  18 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
-  [ 10.5 s] janela  19 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
-  [ 11.0 s] janela  20 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     8 ms
+  [ 10.5 s] janela  19 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     8 ms
+  [ 11.0 s] janela  20 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
   [ 11.5 s] janela  21 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
   [ 12.0 s] janela  22 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     9 ms
-  [ 12.5 s] janela  23 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
-  [ 13.0 s] janela  24 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
-  [ 13.5 s] janela  25 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
-  [ 14.0 s] janela  26 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   309 ms
+  [ 12.5 s] janela  23 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   308 ms
+  [ 13.0 s] janela  24 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 13.5 s] janela  25 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 14.0 s] janela  26 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   307 ms
   [ 14.5 s] janela  27 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
-  [ 15.0 s] janela  28 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
-  [ 15.5 s] janela  29 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   308 ms
+  [ 15.0 s] janela  28 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
+  [ 15.5 s] janela  29 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   310 ms
   [ 16.0 s] janela  30 | nó 3 (líder 4) | P=0.99   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
-  [ 16.5 s] janela  31 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
-  [ 17.0 s] janela  32 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   308 ms
-  [ 17.5 s] janela  33 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
-  [ 18.0 s] janela  34 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 16.5 s] janela  31 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 17.0 s] janela  32 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   310 ms
+  [ 17.5 s] janela  33 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 18.0 s] janela  34 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     8 ms
   [ 18.5 s] janela  35 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   307 ms
-  [ 19.0 s] janela  36 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     8 ms
+  [ 19.0 s] janela  36 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
   [ 19.5 s] janela  37 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
   [ 20.0 s] janela  38 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência   308 ms
-[central | L=829  | 12:52:08.985] CHAMADA_FIM      chamada_golpe_tts-e896: 39 janelas, nível final ALERTA
+[central | L=801  | 13:08:46.877] CHAMADA_FIM      chamada_golpe_tts-69d5: 39 janelas, nível final ALERTA
 
 === Resumo da chamada ===
   nível final: ALERTA   risco máximo: 1.00   1º ALERTA: 2.5 s
-  janelas: 39 (39 com fala)   por nó: {'1': 16, '2': 8, '3': 15}
-  latência ponta a ponta: mediana 7 ms | p95 309 ms | máx 311 ms
+  janelas: 39 (39 com fala)   por nó: {'1': 15, '2': 9, '3': 15}
+  latência ponta a ponta: mediana 7 ms | p95 310 ms | máx 311 ms

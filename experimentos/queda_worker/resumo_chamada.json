@@ -1,5 +1,5 @@
 {
-  "call_id": "chamada_golpe_tts-e896",
+  "call_id": "chamada_golpe_tts-69d5",
   "duration_s": 20.0,
   "windows": 39,
   "speech_windows": 39,
@@ -7,13 +7,13 @@
   "final_level": "ALERTA",
   "first_alert_at_s": 2.5,
   "latency_ms": {
-    "p50": 7.090679999919303,
-    "p95": 308.5730992000663,
-    "max": 310.9433090000948
+    "p50": 7.051387000046816,
+    "p95": 309.81117749997793,
+    "max": 310.81140100013727
   },
   "windows_per_worker": {
-    "1": 16,
-    "2": 8,
+    "1": 15,
+    "2": 9,
     "3": 15
   },
   "failovers": []

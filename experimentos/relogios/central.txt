@@ -1,48 +1,48 @@
-Chamada chamada_golpe_clone_yweweler-2059 (20.0 s) — enviando em tempo real...
-[central | L=1    | 12:50:41.193] CHAMADA_INICIO   chamada_golpe_clone_yweweler-2059: 20.0 s de áudio
-[central | L=46   | 12:50:41.200] CONECTADO        líder: nó 5 (127.0.0.1:50105)
-  [  1.0 s] janela   0 | nó 2 (líder 5) | P=0.55   | risco 0.55 ██████···· | NORMAL   | latência     9 ms
+Chamada chamada_golpe_clone_yweweler-ac49 (20.0 s) — enviando em tempo real...
+[central | L=1    | 13:10:13.930] CHAMADA_INICIO   chamada_golpe_clone_yweweler-ac49: 20.0 s de áudio
+[central | L=47   | 13:10:13.941] CONECTADO        líder: nó 5 (127.0.0.1:50105)
+  [  1.0 s] janela   0 | nó 2 (líder 5) | P=0.55   | risco 0.55 ██████···· | NORMAL   | latência    11 ms
   [  1.5 s] janela   1 | nó 3 (líder 5) | P=0.68   | risco 0.62 ██████···· | SUSPEITA | latência     8 ms
-  [  2.0 s] janela   2 | nó 4 (líder 5) | P=0.78   | risco 0.67 ███████··· | SUSPEITA | latência     9 ms
-  [  2.5 s] janela   3 | nó 1 (líder 5) | P=0.36   | risco 0.59 ██████···· | SUSPEITA | latência     9 ms
+  [  2.0 s] janela   2 | nó 4 (líder 5) | P=0.78   | risco 0.67 ███████··· | SUSPEITA | latência     8 ms
+  [  2.5 s] janela   3 | nó 1 (líder 5) | P=0.36   | risco 0.59 ██████···· | SUSPEITA | latência     8 ms
   [  3.0 s] janela   4 | nó 2 (líder 5) | P=0.98   | risco 0.67 ███████··· | SUSPEITA | latência     8 ms
-  [  3.5 s] janela   5 | nó 3 (líder 5) | P=0.74   | risco 0.68 ███████··· | SUSPEITA | latência     7 ms
-  [  4.0 s] janela   6 | nó 4 (líder 5) | P=0.23   | risco 0.62 ██████···· | SUSPEITA | latência     8 ms
-  [  4.5 s] janela   7 | nó 1 (líder 5) | P=0.93   | risco 0.66 ███████··· | SUSPEITA | latência     9 ms
+  [  3.5 s] janela   5 | nó 3 (líder 5) | P=0.74   | risco 0.68 ███████··· | SUSPEITA | latência     8 ms
+  [  4.0 s] janela   6 | nó 4 (líder 5) | P=0.23   | risco 0.62 ██████···· | SUSPEITA | latência     7 ms
+  [  4.5 s] janela   7 | nó 1 (líder 5) | P=0.93   | risco 0.66 ███████··· | SUSPEITA | latência     7 ms
   [  5.0 s] janela   8 | nó 2 (líder 5) | P=0.96   | risco 0.71 ███████··· | ALERTA   | latência     9 ms
   [  5.5 s] janela   9 | nó 3 (líder 5) | P=0.22   | risco 0.65 ██████···· | SUSPEITA | latência     8 ms
-  [  6.0 s] janela  10 | nó 4 (líder 5) | P=0.10   | risco 0.56 ██████···· | SUSPEITA | latência     6 ms
-  [  6.5 s] janela  11 | nó 1 (líder 5) | P=0.92   | risco 0.63 ██████···· | SUSPEITA | latência    11 ms
-  [  7.0 s] janela  12 | nó 2 (líder 5) | P=1.00   | risco 0.64 ██████···· | SUSPEITA | latência     7 ms
+  [  6.0 s] janela  10 | nó 4 (líder 5) | P=0.10   | risco 0.56 ██████···· | SUSPEITA | latência     7 ms
+  [  6.5 s] janela  11 | nó 1 (líder 5) | P=0.92   | risco 0.63 ██████···· | SUSPEITA | latência     8 ms
+  [  7.0 s] janela  12 | nó 2 (líder 5) | P=1.00   | risco 0.64 ██████···· | SUSPEITA | latência     8 ms
   [  7.5 s] janela  13 | nó 3 (líder 5) | P=0.97   | risco 0.67 ███████··· | SUSPEITA | latência     6 ms
-  [  8.0 s] janela  14 | nó 4 (líder 5) | P=0.46   | risco 0.69 ███████··· | SUSPEITA | latência     7 ms
-  [  8.5 s] janela  15 | nó 1 (líder 5) | P=0.16   | risco 0.60 ██████···· | SUSPEITA | latência     8 ms
-  [  9.0 s] janela  16 | nó 2 (líder 5) | P=0.67   | risco 0.56 ██████···· | SUSPEITA | latência     8 ms
-  [  9.5 s] janela  17 | nó 3 (líder 5) | P=1.00   | risco 0.66 ███████··· | SUSPEITA | latência     8 ms
-  [ 10.0 s] janela  18 | nó 4 (líder 5) | P=1.00   | risco 0.77 ████████·· | ALERTA   | latência     9 ms
-  [ 10.5 s] janela  19 | nó 1 (líder 5) | P=0.99   | risco 0.78 ████████·· | ALERTA   | latência     7 ms
-  [ 11.0 s] janela  20 | nó 2 (líder 5) | P=0.98   | risco 0.78 ████████·· | ALERTA   | latência     6 ms
+  [  8.0 s] janela  14 | nó 4 (líder 5) | P=0.46   | risco 0.69 ███████··· | SUSPEITA | latência     8 ms
+  [  8.5 s] janela  15 | nó 1 (líder 5) | P=0.16   | risco 0.60 ██████···· | SUSPEITA | latência     7 ms
+  [  9.0 s] janela  16 | nó 2 (líder 5) | P=0.67   | risco 0.56 ██████···· | SUSPEITA | latência     7 ms
+  [  9.5 s] janela  17 | nó 3 (líder 5) | P=1.00   | risco 0.66 ███████··· | SUSPEITA | latência     7 ms
+  [ 10.0 s] janela  18 | nó 4 (líder 5) | P=1.00   | risco 0.77 ████████·· | ALERTA   | latência     7 ms
+  [ 10.5 s] janela  19 | nó 1 (líder 5) | P=0.99   | risco 0.78 ████████·· | ALERTA   | latência     8 ms
+  [ 11.0 s] janela  20 | nó 2 (líder 5) | P=0.98   | risco 0.78 ████████·· | ALERTA   | latência     7 ms
   [ 11.5 s] janela  21 | nó 3 (líder 5) | P=0.91   | risco 0.77 ████████·· | ALERTA   | latência     8 ms
-  [ 12.0 s] janela  22 | nó 4 (líder 5) | P=0.89   | risco 0.82 ████████·· | ALERTA   | latência     8 ms
-  [ 12.5 s] janela  23 | nó 1 (líder 5) | P=0.94   | risco 0.92 █████████· | ALERTA   | latência     9 ms
-  [ 13.0 s] janela  24 | nó 2 (líder 5) | P=0.07   | risco 0.85 ████████·· | ALERTA   | latência    12 ms
-  [ 13.5 s] janela  25 | nó 3 (líder 5) | P=0.25   | risco 0.75 ████████·· | ALERTA   | latência     7 ms
-  [ 14.0 s] janela  26 | nó 4 (líder 5) | P=0.91   | risco 0.74 ███████··· | ALERTA   | latência     8 ms
+  [ 12.0 s] janela  22 | nó 4 (líder 5) | P=0.89   | risco 0.82 ████████·· | ALERTA   | latência     7 ms
+  [ 12.5 s] janela  23 | nó 1 (líder 5) | P=0.94   | risco 0.92 █████████· | ALERTA   | latência     8 ms
+  [ 13.0 s] janela  24 | nó 2 (líder 5) | P=0.07   | risco 0.85 ████████·· | ALERTA   | latência     8 ms
+  [ 13.5 s] janela  25 | nó 3 (líder 5) | P=0.25   | risco 0.75 ████████·· | ALERTA   | latência     8 ms
+  [ 14.0 s] janela  26 | nó 4 (líder 5) | P=0.91   | risco 0.74 ███████··· | ALERTA   | latência     7 ms
   [ 14.5 s] janela  27 | nó 1 (líder 5) | silêncio | risco 0.74 ███████··· | ALERTA   | latência     8 ms
-  [ 15.0 s] janela  28 | nó 2 (líder 5) | P=0.84   | risco 0.72 ███████··· | ALERTA   | latência     9 ms
-  [ 15.5 s] janela  29 | nó 3 (líder 5) | P=0.94   | risco 0.72 ███████··· | ALERTA   | latência     8 ms
-  [ 16.0 s] janela  30 | nó 4 (líder 5) | P=0.76   | risco 0.70 ███████··· | SUSPEITA | latência     8 ms
-  [ 16.5 s] janela  31 | nó 1 (líder 5) | P=0.94   | risco 0.71 ███████··· | ALERTA   | latência     9 ms
-  [ 17.0 s] janela  32 | nó 2 (líder 5) | P=0.95   | risco 0.71 ███████··· | ALERTA   | latência     7 ms
+  [ 15.0 s] janela  28 | nó 2 (líder 5) | P=0.84   | risco 0.72 ███████··· | ALERTA   | latência     7 ms
+  [ 15.5 s] janela  29 | nó 3 (líder 5) | P=0.94   | risco 0.72 ███████··· | ALERTA   | latência    17 ms
+  [ 16.0 s] janela  30 | nó 4 (líder 5) | P=0.76   | risco 0.70 ███████··· | SUSPEITA | latência     7 ms
+  [ 16.5 s] janela  31 | nó 1 (líder 5) | P=0.94   | risco 0.71 ███████··· | ALERTA   | latência     8 ms
+  [ 17.0 s] janela  32 | nó 2 (líder 5) | P=0.95   | risco 0.71 ███████··· | ALERTA   | latência     9 ms
   [ 17.5 s] janela  33 | nó 3 (líder 5) | P=0.51   | risco 0.76 ████████·· | ALERTA   | latência     7 ms
-  [ 18.0 s] janela  34 | nó 4 (líder 5) | P=0.41   | risco 0.78 ████████·· | ALERTA   | latência     8 ms
-  [ 18.5 s] janela  35 | nó 1 (líder 5) | P=0.85   | risco 0.77 ████████·· | ALERTA   | latência     7 ms
-  [ 19.0 s] janela  36 | nó 2 (líder 5) | P=0.04   | risco 0.67 ███████··· | SUSPEITA | latência     8 ms
+  [ 18.0 s] janela  34 | nó 4 (líder 5) | P=0.41   | risco 0.78 ████████·· | ALERTA   | latência     7 ms
+  [ 18.5 s] janela  35 | nó 1 (líder 5) | P=0.85   | risco 0.77 ████████·· | ALERTA   | latência     8 ms
+  [ 19.0 s] janela  36 | nó 2 (líder 5) | P=0.04   | risco 0.67 ███████··· | SUSPEITA | latência     7 ms
   [ 19.5 s] janela  37 | nó 3 (líder 5) | P=0.97   | risco 0.68 ███████··· | SUSPEITA | latência     8 ms
-  [ 20.0 s] janela  38 | nó 4 (líder 5) | P=0.90   | risco 0.69 ███████··· | SUSPEITA | latência     9 ms
-[central | L=895  | 12:51:01.212] CHAMADA_FIM      chamada_golpe_clone_yweweler-2059: 39 janelas, nível final SUSPEITA
+  [ 20.0 s] janela  38 | nó 4 (líder 5) | P=0.90   | risco 0.69 ███████··· | SUSPEITA | latência    10 ms
+[central | L=904  | 13:10:33.952] CHAMADA_FIM      chamada_golpe_clone_yweweler-ac49: 39 janelas, nível final SUSPEITA
 
 === Resumo da chamada ===
   nível final: SUSPEITA   risco máximo: 0.92   1º ALERTA: 5.0 s
   janelas: 39 (38 com fala)   por nó: {'1': 9, '2': 10, '3': 10, '4': 10}
-  latência ponta a ponta: mediana 8 ms | p95 10 ms | máx 12 ms
+  latência ponta a ponta: mediana 8 ms | p95 10 ms | máx 17 ms

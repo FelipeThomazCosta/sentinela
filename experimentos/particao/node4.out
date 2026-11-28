@@ -1,136 +1,141 @@
-[nó 4 | L=1    | 12:50:13.494] NO_INICIADO      relógio: deriva +555 ppm; pares: [1, 2, 3]
-[nó 4 | L=10   | 12:50:13.825] ELEICAO_RECEBIDA do nó 1; respondo OK
-[nó 4 | L=11   | 12:50:13.825] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 1; enviando ELEICAO para ninguém
-[nó 4 | L=12   | 12:50:13.826] LIDER_ELEITO     sou o novo líder (mandato 1)
-[nó 4 | L=17   | 12:50:13.829] ELEICAO_RECEBIDA do nó 2; respondo OK
-[nó 4 | L=23   | 12:50:13.832] ELEICAO_RECEBIDA do nó 3; respondo OK
-[nó 4 | L=26   | 12:50:13.833] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 1)
-[nó 4 | L=41   | 12:50:13.837] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 0 chamada(s) ativa(s) sincronizada(s)
-[nó 4 | L=42   | 12:50:13.838] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 1)
-[nó 4 | L=45   | 12:50:13.838] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 1)
-[nó 4 | L=65   | 12:50:16.384] CHAMADA_INICIO   chamada_golpe_clone_theo-9d06 (a partir do pedaço 0)
-[nó 4 | L=78   | 12:50:17.185] DESPACHO         chamada_golpe_clone_theo-9d06 janela 0 -> nó 2 (tentativa 1)
-[nó 4 | L=81   | 12:50:17.189] RESULTADO        chamada_golpe_clone_theo-9d06 janela 0 <- nó 2: P(sintética)=1.00
-[nó 4 | L=86   | 12:50:17.192] VEREDITO         chamada_golpe_clone_theo-9d06 janela 0: risco 1.00 -> NORMAL (réplica: 1/3)
-[nó 4 | L=98   | 12:50:17.785] DESPACHO         chamada_golpe_clone_theo-9d06 janela 1 -> nó 3 (tentativa 1)
-[nó 4 | L=101  | 12:50:17.789] RESULTADO        chamada_golpe_clone_theo-9d06 janela 1 <- nó 3: P(sintética)=0.99
-[nó 4 | L=108  | 12:50:17.792] VEREDITO         chamada_golpe_clone_theo-9d06 janela 1: risco 1.00 -> SUSPEITA (réplica: 1/3)
-[nó 4 | L=113  | 12:50:18.185] DESPACHO         chamada_golpe_clone_theo-9d06 janela 2 -> nó 1 (tentativa 1)
-[nó 4 | L=116  | 12:50:18.190] RESULTADO        chamada_golpe_clone_theo-9d06 janela 2 <- nó 1: P(sintética)=0.99
-[nó 4 | L=123  | 12:50:18.192] VEREDITO         chamada_golpe_clone_theo-9d06 janela 2: risco 1.00 -> SUSPEITA (réplica: 1/3)
-[nó 4 | L=146  | 12:50:16.868] BERKELEY_RODADA  #1: dispersão antes 3776.5 ms; média -1635.5 ms; ajustes {1: -795.7 ms, 2: +2141.0 ms, 3: +290.2 ms, 4: -1635.5 ms}
-[nó 4 | L=155  | 12:50:17.150] DESPACHO         chamada_golpe_clone_theo-9d06 janela 3 -> nó 2 (tentativa 1)
-[nó 4 | L=158  | 12:50:17.154] RESULTADO        chamada_golpe_clone_theo-9d06 janela 3 <- nó 2: P(sintética)=0.97
-[nó 4 | L=163  | 12:50:17.156] VEREDITO         chamada_golpe_clone_theo-9d06 janela 3: risco 0.99 -> ALERTA (réplica: 1/3)
-[nó 4 | L=170  | 12:50:17.158] ALERTA_GOLPE     chamada_golpe_clone_theo-9d06: provável voz sintética (risco 0.99) na janela 3
-[nó 4 | L=175  | 12:50:17.550] DESPACHO         chamada_golpe_clone_theo-9d06 janela 4 -> nó 3 (tentativa 1)
-[nó 4 | L=178  | 12:50:17.554] RESULTADO        chamada_golpe_clone_theo-9d06 janela 4 <- nó 3: P(sintética)=0.59
-[nó 4 | L=183  | 12:50:17.556] VEREDITO         chamada_golpe_clone_theo-9d06 janela 4: risco 0.91 -> ALERTA (réplica: 1/3)
-[nó 4 | L=195  | 12:50:18.151] DESPACHO         chamada_golpe_clone_theo-9d06 janela 5 -> nó 1 (tentativa 1)
-[nó 4 | L=198  | 12:50:18.154] RESULTADO        chamada_golpe_clone_theo-9d06 janela 5 <- nó 1: P(sintética)=0.98
-[nó 4 | L=204  | 12:50:18.156] VEREDITO         chamada_golpe_clone_theo-9d06 janela 5: risco 0.92 -> ALERTA (réplica: 1/3)
-[nó 4 | L=209  | 12:50:18.551] DESPACHO         chamada_golpe_clone_theo-9d06 janela 6 -> nó 2 (tentativa 1)
-[nó 4 | L=212  | 12:50:18.555] RESULTADO        chamada_golpe_clone_theo-9d06 janela 6 <- nó 2: P(sintética)=1.00
-[nó 4 | L=218  | 12:50:18.557] VEREDITO         chamada_golpe_clone_theo-9d06 janela 6: risco 0.93 -> ALERTA (réplica: 1/3)
-[nó 4 | L=230  | 12:50:19.152] DESPACHO         chamada_golpe_clone_theo-9d06 janela 7 -> nó 3 (tentativa 1)
-[nó 4 | L=233  | 12:50:19.155] RESULTADO        chamada_golpe_clone_theo-9d06 janela 7 <- nó 3: P(sintética)=1.00
-[nó 4 | L=238  | 12:50:19.158] VEREDITO         chamada_golpe_clone_theo-9d06 janela 7: risco 0.94 -> ALERTA (réplica: 1/3)
-[nó 4 | L=243  | 12:50:19.552] DESPACHO         chamada_golpe_clone_theo-9d06 janela 8 -> nó 1 (tentativa 1)
-[nó 4 | L=246  | 12:50:19.555] RESULTADO        chamada_golpe_clone_theo-9d06 janela 8 <- nó 1: P(sintética)=0.99
-[nó 4 | L=251  | 12:50:19.556] VEREDITO         chamada_golpe_clone_theo-9d06 janela 8: risco 0.94 -> ALERTA (réplica: 1/3)
-[nó 4 | L=265  | 12:50:20.152] DESPACHO         chamada_golpe_clone_theo-9d06 janela 9 -> nó 2 (tentativa 1)
-[nó 4 | L=268  | 12:50:20.155] RESULTADO        chamada_golpe_clone_theo-9d06 janela 9 <- nó 2: P(sintética)=1.00
-[nó 4 | L=273  | 12:50:20.158] VEREDITO         chamada_golpe_clone_theo-9d06 janela 9: risco 0.94 -> ALERTA (réplica: 1/3)
-[nó 4 | L=277  | 12:50:20.384] FALHA_INJETADA   partição: isolado dos outros nós por 7.0 s
-[nó 4 | L=280  | 12:50:20.552] DESPACHO         chamada_golpe_clone_theo-9d06 janela 10 -> nó 3 (tentativa 1)
-[nó 4 | L=281  | 12:50:20.552] FALHA_WORKER     nó 3 falhou na janela 10 (UNAVAILABLE); reenviando
-[nó 4 | L=282  | 12:50:20.552] NO_SUSPEITO      nó 3 removido da lista de vivos
-[nó 4 | L=283  | 12:50:20.552] DESPACHO         chamada_golpe_clone_theo-9d06 janela 10 -> nó 1 (tentativa 2)
-[nó 4 | L=284  | 12:50:20.553] FALHA_WORKER     nó 1 falhou na janela 10 (UNAVAILABLE); reenviando
-[nó 4 | L=285  | 12:50:20.553] NO_SUSPEITO      nó 1 removido da lista de vivos
-[nó 4 | L=286  | 12:50:20.553] DESPACHO         chamada_golpe_clone_theo-9d06 janela 10 -> nó 2 (tentativa 3)
-[nó 4 | L=287  | 12:50:20.553] FALHA_WORKER     nó 2 falhou na janela 10 (UNAVAILABLE); reenviando
-[nó 4 | L=288  | 12:50:20.553] NO_SUSPEITO      nó 2 removido da lista de vivos
-[nó 4 | L=289  | 12:50:20.555] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 10 processada no líder
-[nó 4 | L=290  | 12:50:20.555] VEREDITO         chamada_golpe_clone_theo-9d06 janela 10: risco 0.94 -> ALERTA (réplica: 0/0)
-[nó 4 | L=299  | 12:50:21.154] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 11 processada no líder
-[nó 4 | L=300  | 12:50:21.154] VEREDITO         chamada_golpe_clone_theo-9d06 janela 11: risco 0.94 -> ALERTA (réplica: 0/0)
-[nó 4 | L=305  | 12:50:21.554] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 12 processada no líder
-[nó 4 | L=306  | 12:50:21.554] VEREDITO         chamada_golpe_clone_theo-9d06 janela 12: risco 0.92 -> ALERTA (réplica: 0/0)
-[nó 4 | L=315  | 12:50:22.154] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 13 processada no líder
-[nó 4 | L=316  | 12:50:22.155] VEREDITO         chamada_golpe_clone_theo-9d06 janela 13: risco 0.89 -> ALERTA (réplica: 0/0)
-[nó 4 | L=321  | 12:50:22.555] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 14 processada no líder
-[nó 4 | L=322  | 12:50:22.555] VEREDITO         chamada_golpe_clone_theo-9d06 janela 14: risco 0.89 -> ALERTA (réplica: 0/0)
-[nó 4 | L=331  | 12:50:23.156] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 15 processada no líder
-[nó 4 | L=332  | 12:50:23.156] VEREDITO         chamada_golpe_clone_theo-9d06 janela 15: risco 0.89 -> ALERTA (réplica: 0/0)
-[nó 4 | L=337  | 12:50:23.555] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 16 processada no líder
-[nó 4 | L=338  | 12:50:23.555] VEREDITO         chamada_golpe_clone_theo-9d06 janela 16: risco 0.85 -> ALERTA (réplica: 0/0)
-[nó 4 | L=347  | 12:50:24.156] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 17 processada no líder
-[nó 4 | L=348  | 12:50:24.156] VEREDITO         chamada_golpe_clone_theo-9d06 janela 17: risco 0.83 -> ALERTA (réplica: 0/0)
-[nó 4 | L=353  | 12:50:24.556] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 18 processada no líder
-[nó 4 | L=354  | 12:50:24.557] VEREDITO         chamada_golpe_clone_theo-9d06 janela 18: risco 0.83 -> ALERTA (réplica: 0/0)
-[nó 4 | L=363  | 12:50:25.157] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 19 processada no líder
-[nó 4 | L=364  | 12:50:25.157] VEREDITO         chamada_golpe_clone_theo-9d06 janela 19: risco 0.83 -> ALERTA (réplica: 0/0)
-[nó 4 | L=369  | 12:50:25.557] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 20 processada no líder
-[nó 4 | L=370  | 12:50:25.557] VEREDITO         chamada_golpe_clone_theo-9d06 janela 20: risco 0.89 -> ALERTA (réplica: 0/0)
-[nó 4 | L=379  | 12:50:26.157] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 21 processada no líder
-[nó 4 | L=380  | 12:50:26.157] VEREDITO         chamada_golpe_clone_theo-9d06 janela 21: risco 0.86 -> ALERTA (réplica: 0/0)
-[nó 4 | L=385  | 12:50:26.557] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 22 processada no líder
-[nó 4 | L=386  | 12:50:26.557] VEREDITO         chamada_golpe_clone_theo-9d06 janela 22: risco 0.86 -> ALERTA (réplica: 0/0)
-[nó 4 | L=395  | 12:50:27.157] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 23 processada no líder
-[nó 4 | L=396  | 12:50:27.157] VEREDITO         chamada_golpe_clone_theo-9d06 janela 23: risco 0.86 -> ALERTA (réplica: 0/0)
-[nó 4 | L=401  | 12:50:27.558] PROCESSO_LOCAL   chamada_golpe_clone_theo-9d06 janela 24 processada no líder
-[nó 4 | L=402  | 12:50:27.558] VEREDITO         chamada_golpe_clone_theo-9d06 janela 24: risco 0.88 -> ALERTA (réplica: 0/0)
-[nó 4 | L=407  | 12:50:27.841] ELEICAO_INICIO   motivo: HEARTBEAT do nó 3, que tem id menor; enviando ELEICAO para ninguém
-[nó 4 | L=408  | 12:50:27.841] LIDER_ELEITO     sou o novo líder (mandato 2)
-[nó 4 | L=420  | 12:50:27.845] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 2); recusado por [1, 2]
-[nó 4 | L=421  | 12:50:27.845] MANDATO_CORRIGIDO mandato 2 já existia; passo para 3
-[nó 4 | L=430  | 12:50:27.847] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 3)
-[nó 4 | L=442  | 12:50:27.851] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 1 chamada(s) ativa(s) sincronizada(s)
-[nó 4 | L=458  | 12:50:28.064] CHAMADA_INICIO   chamada_golpe_clone_theo-9d06 (a partir do pedaço 62); estado recuperado da réplica: 25 janelas, ALERTA já emitido
-[nó 4 | L=465  | 12:50:28.157] DESPACHO         chamada_golpe_clone_theo-9d06 janela 25 -> nó 3 (tentativa 1)
-[nó 4 | L=468  | 12:50:28.160] RESULTADO        chamada_golpe_clone_theo-9d06 janela 25 <- nó 3: P(sintética)=0.87
-[nó 4 | L=473  | 12:50:28.162] VEREDITO         chamada_golpe_clone_theo-9d06 janela 25: risco 0.88 -> ALERTA (réplica: 1/3)
-[nó 4 | L=478  | 12:50:28.557] DESPACHO         chamada_golpe_clone_theo-9d06 janela 26 -> nó 1 (tentativa 1)
-[nó 4 | L=481  | 12:50:28.560] RESULTADO        chamada_golpe_clone_theo-9d06 janela 26 <- nó 1: P(sintética)=0.99
-[nó 4 | L=488  | 12:50:28.561] VEREDITO         chamada_golpe_clone_theo-9d06 janela 26: risco 0.88 -> ALERTA (réplica: 2/3)
-[nó 4 | L=500  | 12:50:29.157] DESPACHO         chamada_golpe_clone_theo-9d06 janela 27 -> nó 2 (tentativa 1)
-[nó 4 | L=503  | 12:50:29.160] RESULTADO        chamada_golpe_clone_theo-9d06 janela 27 <- nó 2: P(sintética)=1.00
-[nó 4 | L=509  | 12:50:29.162] VEREDITO         chamada_golpe_clone_theo-9d06 janela 27: risco 0.88 -> ALERTA (réplica: 1/3)
-[nó 4 | L=514  | 12:50:29.557] DESPACHO         chamada_golpe_clone_theo-9d06 janela 28 -> nó 3 (tentativa 1)
-[nó 4 | L=517  | 12:50:29.560] RESULTADO        chamada_golpe_clone_theo-9d06 janela 28 <- nó 3: P(sintética)=1.00
-[nó 4 | L=525  | 12:50:29.563] VEREDITO         chamada_golpe_clone_theo-9d06 janela 28: risco 0.88 -> ALERTA (réplica: 2/3)
-[nó 4 | L=538  | 12:50:30.158] DESPACHO         chamada_golpe_clone_theo-9d06 janela 29 -> nó 1 (tentativa 1)
-[nó 4 | L=541  | 12:50:30.165] RESULTADO        chamada_golpe_clone_theo-9d06 janela 29 <- nó 1: P(sintética)=0.96
-[nó 4 | L=550  | 12:50:30.167] VEREDITO         chamada_golpe_clone_theo-9d06 janela 29: risco 0.94 -> ALERTA (réplica: 3/3)
-[nó 4 | L=555  | 12:50:30.558] DESPACHO         chamada_golpe_clone_theo-9d06 janela 30 -> nó 2 (tentativa 1)
-[nó 4 | L=558  | 12:50:30.562] RESULTADO        chamada_golpe_clone_theo-9d06 janela 30 <- nó 2: P(sintética)=0.99
-[nó 4 | L=565  | 12:50:30.564] VEREDITO         chamada_golpe_clone_theo-9d06 janela 30: risco 0.95 -> ALERTA (réplica: 1/3)
-[nó 4 | L=578  | 12:50:31.158] DESPACHO         chamada_golpe_clone_theo-9d06 janela 31 -> nó 3 (tentativa 1)
-[nó 4 | L=581  | 12:50:31.162] RESULTADO        chamada_golpe_clone_theo-9d06 janela 31 <- nó 3: P(sintética)=0.99
-[nó 4 | L=588  | 12:50:31.164] VEREDITO         chamada_golpe_clone_theo-9d06 janela 31: risco 0.95 -> ALERTA (réplica: 2/3)
-[nó 4 | L=593  | 12:50:31.558] DESPACHO         chamada_golpe_clone_theo-9d06 janela 32 -> nó 1 (tentativa 1)
-[nó 4 | L=596  | 12:50:31.561] RESULTADO        chamada_golpe_clone_theo-9d06 janela 32 <- nó 1: P(sintética)=0.94
-[nó 4 | L=601  | 12:50:31.563] VEREDITO         chamada_golpe_clone_theo-9d06 janela 32: risco 0.97 -> ALERTA (réplica: 1/3)
-[nó 4 | L=624  | 12:50:31.883] BERKELEY_RODADA  #4: dispersão antes 8.4 ms; média -3.0 ms; ajustes {1: -1.3 ms, 2: -1.2 ms, 3: +5.5 ms, 4: -3.0 ms}
-[nó 4 | L=634  | 12:50:32.156] DESPACHO         chamada_golpe_clone_theo-9d06 janela 33 -> nó 2 (tentativa 1)
-[nó 4 | L=637  | 12:50:32.159] RESULTADO        chamada_golpe_clone_theo-9d06 janela 33 <- nó 2: P(sintética)=0.98
-[nó 4 | L=644  | 12:50:32.161] VEREDITO         chamada_golpe_clone_theo-9d06 janela 33: risco 0.98 -> ALERTA (réplica: 2/3)
-[nó 4 | L=649  | 12:50:32.556] DESPACHO         chamada_golpe_clone_theo-9d06 janela 34 -> nó 3 (tentativa 1)
-[nó 4 | L=652  | 12:50:32.560] RESULTADO        chamada_golpe_clone_theo-9d06 janela 34 <- nó 3: P(sintética)=1.00
-[nó 4 | L=658  | 12:50:32.562] VEREDITO         chamada_golpe_clone_theo-9d06 janela 34: risco 0.98 -> ALERTA (réplica: 1/3)
-[nó 4 | L=670  | 12:50:33.157] DESPACHO         chamada_golpe_clone_theo-9d06 janela 35 -> nó 1 (tentativa 1)
-[nó 4 | L=673  | 12:50:33.160] RESULTADO        chamada_golpe_clone_theo-9d06 janela 35 <- nó 1: P(sintética)=1.00
-[nó 4 | L=679  | 12:50:33.162] VEREDITO         chamada_golpe_clone_theo-9d06 janela 35: risco 0.98 -> ALERTA (réplica: 1/3)
-[nó 4 | L=684  | 12:50:33.557] DESPACHO         chamada_golpe_clone_theo-9d06 janela 36 -> nó 2 (tentativa 1)
-[nó 4 | L=687  | 12:50:33.560] RESULTADO        chamada_golpe_clone_theo-9d06 janela 36 <- nó 2: P(sintética)=1.00
-[nó 4 | L=693  | 12:50:33.562] VEREDITO         chamada_golpe_clone_theo-9d06 janela 36: risco 0.98 -> ALERTA (réplica: 1/3)
-[nó 4 | L=707  | 12:50:34.157] DESPACHO         chamada_golpe_clone_theo-9d06 janela 37 -> nó 3 (tentativa 1)
-[nó 4 | L=710  | 12:50:34.162] RESULTADO        chamada_golpe_clone_theo-9d06 janela 37 <- nó 3: P(sintética)=1.00
-[nó 4 | L=718  | 12:50:34.165] VEREDITO         chamada_golpe_clone_theo-9d06 janela 37: risco 0.99 -> ALERTA (réplica: 2/3)
-[nó 4 | L=723  | 12:50:34.557] DESPACHO         chamada_golpe_clone_theo-9d06 janela 38 -> nó 1 (tentativa 1)
-[nó 4 | L=726  | 12:50:34.560] RESULTADO        chamada_golpe_clone_theo-9d06 janela 38 <- nó 1: P(sintética)=0.84
-[nó 4 | L=731  | 12:50:34.563] VEREDITO         chamada_golpe_clone_theo-9d06 janela 38: risco 0.97 -> ALERTA (réplica: 1/3)
-[nó 4 | L=738  | 12:50:34.565] CHAMADA_FIM      chamada_golpe_clone_theo-9d06: nível final ALERTA
-[nó 4 | L=773  | 12:50:36.889] BERKELEY_RODADA  #5: dispersão antes 6.5 ms; média -0.9 ms; ajustes {1: -1.9 ms, 2: -1.8 ms, 3: +4.6 ms, 4: -0.9 ms}
-[nó 4 | L=780  | 12:50:37.607] NO_ENCERRADO     desligando
+[nó 4 | L=1    | 13:09:46.029] NO_INICIADO      relógio: deriva +555 ppm; pares: [1, 2, 3]
+[nó 4 | L=6    | 13:09:46.254] ELEICAO_RECEBIDA do nó 3; respondo OK
+[nó 4 | L=7    | 13:09:46.254] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 3; enviando ELEICAO para ninguém
+[nó 4 | L=8    | 13:09:46.254] LIDER_ELEITO     sou o novo líder (mandato 1)
+[nó 4 | L=18   | 13:09:46.261] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 1)
+[nó 4 | L=27   | 13:09:46.266] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 0 chamada(s) ativa(s) sincronizada(s)
+[nó 4 | L=49   | 13:09:48.730] CHAMADA_INICIO   chamada_golpe_clone_theo-d7bd (a partir do pedaço 0)
+[nó 4 | L=60   | 13:09:49.533] DESPACHO         chamada_golpe_clone_theo-d7bd janela 0 -> nó 2 (tentativa 1)
+[nó 4 | L=63   | 13:09:49.537] RESULTADO        chamada_golpe_clone_theo-d7bd janela 0 <- nó 2: P(sintética)=1.00
+[nó 4 | L=70   | 13:09:49.540] VEREDITO         chamada_golpe_clone_theo-d7bd janela 0: risco 1.00 -> NORMAL (réplica: 2/3)
+[nó 4 | L=83   | 13:09:50.131] DESPACHO         chamada_golpe_clone_theo-d7bd janela 1 -> nó 3 (tentativa 1)
+[nó 4 | L=86   | 13:09:50.135] RESULTADO        chamada_golpe_clone_theo-d7bd janela 1 <- nó 3: P(sintética)=0.99
+[nó 4 | L=91   | 13:09:50.137] VEREDITO         chamada_golpe_clone_theo-d7bd janela 1: risco 1.00 -> SUSPEITA (réplica: 1/3)
+[nó 4 | L=96   | 13:09:50.531] DESPACHO         chamada_golpe_clone_theo-d7bd janela 2 -> nó 1 (tentativa 1)
+[nó 4 | L=99   | 13:09:50.536] RESULTADO        chamada_golpe_clone_theo-d7bd janela 2 <- nó 1: P(sintética)=0.99
+[nó 4 | L=104  | 13:09:50.538] VEREDITO         chamada_golpe_clone_theo-d7bd janela 2: risco 1.00 -> SUSPEITA (réplica: 1/3)
+[nó 4 | L=128  | 13:09:49.404] BERKELEY_RODADA  #1: dispersão antes 3776.1 ms; média -1635.3 ms; ajustes {1: -795.6 ms, 2: +2140.9 ms, 3: +290.0 ms, 4: -1635.3 ms}
+[nó 4 | L=137  | 13:09:49.496] DESPACHO         chamada_golpe_clone_theo-d7bd janela 3 -> nó 2 (tentativa 1)
+[nó 4 | L=140  | 13:09:49.500] RESULTADO        chamada_golpe_clone_theo-d7bd janela 3 <- nó 2: P(sintética)=0.97
+[nó 4 | L=146  | 13:09:49.503] VEREDITO         chamada_golpe_clone_theo-d7bd janela 3: risco 0.99 -> ALERTA (réplica: 1/3)
+[nó 4 | L=154  | 13:09:49.505] ALERTA_GOLPE     chamada_golpe_clone_theo-d7bd: provável voz sintética (risco 0.99) na janela 3
+[nó 4 | L=158  | 13:09:49.896] DESPACHO         chamada_golpe_clone_theo-d7bd janela 4 -> nó 3 (tentativa 1)
+[nó 4 | L=161  | 13:09:49.900] RESULTADO        chamada_golpe_clone_theo-d7bd janela 4 <- nó 3: P(sintética)=0.59
+[nó 4 | L=166  | 13:09:49.902] VEREDITO         chamada_golpe_clone_theo-d7bd janela 4: risco 0.91 -> ALERTA (réplica: 1/3)
+[nó 4 | L=179  | 13:09:50.496] DESPACHO         chamada_golpe_clone_theo-d7bd janela 5 -> nó 1 (tentativa 1)
+[nó 4 | L=182  | 13:09:50.501] RESULTADO        chamada_golpe_clone_theo-d7bd janela 5 <- nó 1: P(sintética)=0.98
+[nó 4 | L=187  | 13:09:50.504] VEREDITO         chamada_golpe_clone_theo-d7bd janela 5: risco 0.92 -> ALERTA (réplica: 1/3)
+[nó 4 | L=192  | 13:09:50.897] DESPACHO         chamada_golpe_clone_theo-d7bd janela 6 -> nó 2 (tentativa 1)
+[nó 4 | L=195  | 13:09:50.900] RESULTADO        chamada_golpe_clone_theo-d7bd janela 6 <- nó 2: P(sintética)=1.00
+[nó 4 | L=201  | 13:09:50.901] VEREDITO         chamada_golpe_clone_theo-d7bd janela 6: risco 0.93 -> ALERTA (réplica: 1/3)
+[nó 4 | L=214  | 13:09:51.497] DESPACHO         chamada_golpe_clone_theo-d7bd janela 7 -> nó 3 (tentativa 1)
+[nó 4 | L=217  | 13:09:51.500] RESULTADO        chamada_golpe_clone_theo-d7bd janela 7 <- nó 3: P(sintética)=1.00
+[nó 4 | L=222  | 13:09:51.502] VEREDITO         chamada_golpe_clone_theo-d7bd janela 7: risco 0.94 -> ALERTA (réplica: 1/3)
+[nó 4 | L=227  | 13:09:51.897] DESPACHO         chamada_golpe_clone_theo-d7bd janela 8 -> nó 1 (tentativa 1)
+[nó 4 | L=230  | 13:09:51.900] RESULTADO        chamada_golpe_clone_theo-d7bd janela 8 <- nó 1: P(sintética)=0.99
+[nó 4 | L=237  | 13:09:51.903] VEREDITO         chamada_golpe_clone_theo-d7bd janela 8: risco 0.94 -> ALERTA (réplica: 2/3)
+[nó 4 | L=250  | 13:09:52.498] DESPACHO         chamada_golpe_clone_theo-d7bd janela 9 -> nó 2 (tentativa 1)
+[nó 4 | L=253  | 13:09:52.500] RESULTADO        chamada_golpe_clone_theo-d7bd janela 9 <- nó 2: P(sintética)=1.00
+[nó 4 | L=260  | 13:09:52.502] VEREDITO         chamada_golpe_clone_theo-d7bd janela 9: risco 0.94 -> ALERTA (réplica: 2/3)
+[nó 4 | L=264  | 13:09:52.760] FALHA_INJETADA   partição: isolado dos outros nós por 7.0 s
+[nó 4 | L=267  | 13:09:52.898] DESPACHO         chamada_golpe_clone_theo-d7bd janela 10 -> nó 3 (tentativa 1)
+[nó 4 | L=268  | 13:09:52.898] FALHA_WORKER     nó 3 falhou na janela 10 (UNAVAILABLE); reenviando
+[nó 4 | L=269  | 13:09:52.898] NO_SUSPEITO      nó 3 removido da lista de vivos
+[nó 4 | L=270  | 13:09:52.898] DESPACHO         chamada_golpe_clone_theo-d7bd janela 10 -> nó 1 (tentativa 2)
+[nó 4 | L=271  | 13:09:52.898] FALHA_WORKER     nó 1 falhou na janela 10 (UNAVAILABLE); reenviando
+[nó 4 | L=272  | 13:09:52.898] NO_SUSPEITO      nó 1 removido da lista de vivos
+[nó 4 | L=273  | 13:09:52.898] DESPACHO         chamada_golpe_clone_theo-d7bd janela 10 -> nó 2 (tentativa 3)
+[nó 4 | L=274  | 13:09:52.898] FALHA_WORKER     nó 2 falhou na janela 10 (UNAVAILABLE); reenviando
+[nó 4 | L=275  | 13:09:52.898] NO_SUSPEITO      nó 2 removido da lista de vivos
+[nó 4 | L=276  | 13:09:52.901] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 10 processada no líder
+[nó 4 | L=277  | 13:09:52.901] VEREDITO         chamada_golpe_clone_theo-d7bd janela 10: risco 0.94 -> ALERTA (réplica: 0/0)
+[nó 4 | L=286  | 13:09:53.500] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 11 processada no líder
+[nó 4 | L=287  | 13:09:53.500] VEREDITO         chamada_golpe_clone_theo-d7bd janela 11: risco 0.94 -> ALERTA (réplica: 0/0)
+[nó 4 | L=292  | 13:09:53.900] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 12 processada no líder
+[nó 4 | L=293  | 13:09:53.900] VEREDITO         chamada_golpe_clone_theo-d7bd janela 12: risco 0.92 -> ALERTA (réplica: 0/0)
+[nó 4 | L=302  | 13:09:54.501] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 13 processada no líder
+[nó 4 | L=303  | 13:09:54.501] VEREDITO         chamada_golpe_clone_theo-d7bd janela 13: risco 0.89 -> ALERTA (réplica: 0/0)
+[nó 4 | L=308  | 13:09:54.900] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 14 processada no líder
+[nó 4 | L=309  | 13:09:54.900] VEREDITO         chamada_golpe_clone_theo-d7bd janela 14: risco 0.89 -> ALERTA (réplica: 0/0)
+[nó 4 | L=318  | 13:09:55.501] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 15 processada no líder
+[nó 4 | L=319  | 13:09:55.501] VEREDITO         chamada_golpe_clone_theo-d7bd janela 15: risco 0.89 -> ALERTA (réplica: 0/0)
+[nó 4 | L=324  | 13:09:55.901] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 16 processada no líder
+[nó 4 | L=325  | 13:09:55.901] VEREDITO         chamada_golpe_clone_theo-d7bd janela 16: risco 0.85 -> ALERTA (réplica: 0/0)
+[nó 4 | L=330  | 13:09:56.327] MENSAGEM_DESCARTADA Election: partição de rede (injetada)
+[nó 4 | L=331  | 13:09:56.330] MENSAGEM_DESCARTADA Election: partição de rede (injetada)
+[nó 4 | L=332  | 13:09:56.333] MENSAGEM_DESCARTADA Coordinator: partição de rede (injetada)
+[nó 4 | L=333  | 13:09:56.411] MENSAGEM_DESCARTADA Heartbeat: partição de rede (injetada)
+[nó 4 | L=338  | 13:09:56.501] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 17 processada no líder
+[nó 4 | L=339  | 13:09:56.501] VEREDITO         chamada_golpe_clone_theo-d7bd janela 17: risco 0.83 -> ALERTA (réplica: 0/0)
+[nó 4 | L=344  | 13:09:56.902] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 18 processada no líder
+[nó 4 | L=345  | 13:09:56.902] VEREDITO         chamada_golpe_clone_theo-d7bd janela 18: risco 0.83 -> ALERTA (réplica: 0/0)
+[nó 4 | L=350  | 13:09:57.414] MENSAGEM_DESCARTADA Heartbeat: partição de rede (injetada)
+[nó 4 | L=355  | 13:09:57.502] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 19 processada no líder
+[nó 4 | L=356  | 13:09:57.502] VEREDITO         chamada_golpe_clone_theo-d7bd janela 19: risco 0.83 -> ALERTA (réplica: 0/0)
+[nó 4 | L=361  | 13:09:57.902] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 20 processada no líder
+[nó 4 | L=362  | 13:09:57.902] VEREDITO         chamada_golpe_clone_theo-d7bd janela 20: risco 0.89 -> ALERTA (réplica: 0/0)
+[nó 4 | L=367  | 13:09:58.418] MENSAGEM_DESCARTADA Heartbeat: partição de rede (injetada)
+[nó 4 | L=372  | 13:09:58.502] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 21 processada no líder
+[nó 4 | L=373  | 13:09:58.503] VEREDITO         chamada_golpe_clone_theo-d7bd janela 21: risco 0.86 -> ALERTA (réplica: 0/0)
+[nó 4 | L=378  | 13:09:58.902] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 22 processada no líder
+[nó 4 | L=379  | 13:09:58.903] VEREDITO         chamada_golpe_clone_theo-d7bd janela 22: risco 0.86 -> ALERTA (réplica: 0/0)
+[nó 4 | L=384  | 13:09:59.420] MENSAGEM_DESCARTADA Heartbeat: partição de rede (injetada)
+[nó 4 | L=389  | 13:09:59.503] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 23 processada no líder
+[nó 4 | L=390  | 13:09:59.503] VEREDITO         chamada_golpe_clone_theo-d7bd janela 23: risco 0.86 -> ALERTA (réplica: 0/0)
+[nó 4 | L=395  | 13:09:59.904] PROCESSO_LOCAL   chamada_golpe_clone_theo-d7bd janela 24 processada no líder
+[nó 4 | L=396  | 13:09:59.904] VEREDITO         chamada_golpe_clone_theo-d7bd janela 24: risco 0.88 -> ALERTA (réplica: 0/0)
+[nó 4 | L=402  | 13:10:00.425] ELEICAO_INICIO   motivo: HEARTBEAT do nó 3, que tem id menor; enviando ELEICAO para ninguém
+[nó 4 | L=404  | 13:10:00.426] LIDER_ELEITO     sou o novo líder (mandato 2)
+[nó 4 | L=413  | 13:10:00.428] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 2); recusado por [1, 2]
+[nó 4 | L=414  | 13:10:00.428] MANDATO_CORRIGIDO mandato 2 já existia; passo para 3
+[nó 4 | L=424  | 13:10:00.431] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 3)
+[nó 4 | L=440  | 13:10:00.436] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 1 chamada(s) ativa(s) sincronizada(s)
+[nó 4 | L=443  | 13:10:00.502] DESPACHO         chamada_golpe_clone_theo-d7bd janela 25 -> nó 3 (tentativa 1)
+[nó 4 | L=446  | 13:10:00.505] RESULTADO        chamada_golpe_clone_theo-d7bd janela 25 <- nó 3: P(sintética)=0.87
+[nó 4 | L=453  | 13:10:00.508] VEREDITO         chamada_golpe_clone_theo-d7bd janela 25: risco 0.88 -> ALERTA (réplica: 2/3)
+[nó 4 | L=460  | 13:10:00.514] CHAMADA_INICIO   chamada_golpe_clone_theo-d7bd (a partir do pedaço 62); estado recuperado da réplica: 26 janelas, ALERTA já emitido
+[nó 4 | L=466  | 13:10:00.514] JANELA_DA_REPLICA chamada_golpe_clone_theo-d7bd janela 25 já estava na réplica (nó 3); veredito sem reprocessar
+[nó 4 | L=472  | 13:10:00.517] VEREDITO         chamada_golpe_clone_theo-d7bd janela 25: risco 0.88 -> ALERTA (réplica: 1/3)
+[nó 4 | L=478  | 13:10:00.902] DESPACHO         chamada_golpe_clone_theo-d7bd janela 26 -> nó 1 (tentativa 1)
+[nó 4 | L=481  | 13:10:00.905] RESULTADO        chamada_golpe_clone_theo-d7bd janela 26 <- nó 1: P(sintética)=0.99
+[nó 4 | L=488  | 13:10:00.907] VEREDITO         chamada_golpe_clone_theo-d7bd janela 26: risco 0.88 -> ALERTA (réplica: 2/3)
+[nó 4 | L=501  | 13:10:01.503] DESPACHO         chamada_golpe_clone_theo-d7bd janela 27 -> nó 2 (tentativa 1)
+[nó 4 | L=504  | 13:10:01.507] RESULTADO        chamada_golpe_clone_theo-d7bd janela 27 <- nó 2: P(sintética)=1.00
+[nó 4 | L=509  | 13:10:01.509] VEREDITO         chamada_golpe_clone_theo-d7bd janela 27: risco 0.88 -> ALERTA (réplica: 1/3)
+[nó 4 | L=514  | 13:10:01.903] DESPACHO         chamada_golpe_clone_theo-d7bd janela 28 -> nó 3 (tentativa 1)
+[nó 4 | L=517  | 13:10:01.906] RESULTADO        chamada_golpe_clone_theo-d7bd janela 28 <- nó 3: P(sintética)=1.00
+[nó 4 | L=523  | 13:10:01.908] VEREDITO         chamada_golpe_clone_theo-d7bd janela 28: risco 0.88 -> ALERTA (réplica: 1/3)
+[nó 4 | L=537  | 13:10:02.503] DESPACHO         chamada_golpe_clone_theo-d7bd janela 29 -> nó 1 (tentativa 1)
+[nó 4 | L=540  | 13:10:02.507] RESULTADO        chamada_golpe_clone_theo-d7bd janela 29 <- nó 1: P(sintética)=0.96
+[nó 4 | L=545  | 13:10:02.509] VEREDITO         chamada_golpe_clone_theo-d7bd janela 29: risco 0.94 -> ALERTA (réplica: 1/3)
+[nó 4 | L=550  | 13:10:02.903] DESPACHO         chamada_golpe_clone_theo-d7bd janela 30 -> nó 2 (tentativa 1)
+[nó 4 | L=553  | 13:10:02.907] RESULTADO        chamada_golpe_clone_theo-d7bd janela 30 <- nó 2: P(sintética)=0.99
+[nó 4 | L=560  | 13:10:02.909] VEREDITO         chamada_golpe_clone_theo-d7bd janela 30: risco 0.95 -> ALERTA (réplica: 1/3)
+[nó 4 | L=573  | 13:10:03.504] DESPACHO         chamada_golpe_clone_theo-d7bd janela 31 -> nó 3 (tentativa 1)
+[nó 4 | L=576  | 13:10:03.507] RESULTADO        chamada_golpe_clone_theo-d7bd janela 31 <- nó 3: P(sintética)=0.99
+[nó 4 | L=581  | 13:10:03.510] VEREDITO         chamada_golpe_clone_theo-d7bd janela 31: risco 0.95 -> ALERTA (réplica: 1/3)
+[nó 4 | L=586  | 13:10:03.904] DESPACHO         chamada_golpe_clone_theo-d7bd janela 32 -> nó 1 (tentativa 1)
+[nó 4 | L=589  | 13:10:03.907] RESULTADO        chamada_golpe_clone_theo-d7bd janela 32 <- nó 1: P(sintética)=0.94
+[nó 4 | L=594  | 13:10:03.910] VEREDITO         chamada_golpe_clone_theo-d7bd janela 32: risco 0.97 -> ALERTA (réplica: 1/3)
+[nó 4 | L=617  | 13:10:04.418] BERKELEY_RODADA  #4: dispersão antes 8.5 ms; média -3.2 ms; ajustes {1: -1.1 ms, 2: -0.9 ms, 3: +5.2 ms, 4: -3.2 ms}
+[nó 4 | L=626  | 13:10:04.501] DESPACHO         chamada_golpe_clone_theo-d7bd janela 33 -> nó 2 (tentativa 1)
+[nó 4 | L=629  | 13:10:04.504] RESULTADO        chamada_golpe_clone_theo-d7bd janela 33 <- nó 2: P(sintética)=0.98
+[nó 4 | L=636  | 13:10:04.506] VEREDITO         chamada_golpe_clone_theo-d7bd janela 33: risco 0.98 -> ALERTA (réplica: 1/3)
+[nó 4 | L=641  | 13:10:04.901] DESPACHO         chamada_golpe_clone_theo-d7bd janela 34 -> nó 3 (tentativa 1)
+[nó 4 | L=644  | 13:10:04.904] RESULTADO        chamada_golpe_clone_theo-d7bd janela 34 <- nó 3: P(sintética)=1.00
+[nó 4 | L=649  | 13:10:04.907] VEREDITO         chamada_golpe_clone_theo-d7bd janela 34: risco 0.98 -> ALERTA (réplica: 1/3)
+[nó 4 | L=662  | 13:10:05.502] DESPACHO         chamada_golpe_clone_theo-d7bd janela 35 -> nó 1 (tentativa 1)
+[nó 4 | L=665  | 13:10:05.505] RESULTADO        chamada_golpe_clone_theo-d7bd janela 35 <- nó 1: P(sintética)=1.00
+[nó 4 | L=670  | 13:10:05.506] VEREDITO         chamada_golpe_clone_theo-d7bd janela 35: risco 0.98 -> ALERTA (réplica: 1/3)
+[nó 4 | L=675  | 13:10:05.902] DESPACHO         chamada_golpe_clone_theo-d7bd janela 36 -> nó 2 (tentativa 1)
+[nó 4 | L=678  | 13:10:05.905] RESULTADO        chamada_golpe_clone_theo-d7bd janela 36 <- nó 2: P(sintética)=1.00
+[nó 4 | L=685  | 13:10:05.908] VEREDITO         chamada_golpe_clone_theo-d7bd janela 36: risco 0.98 -> ALERTA (réplica: 2/3)
+[nó 4 | L=697  | 13:10:06.502] DESPACHO         chamada_golpe_clone_theo-d7bd janela 37 -> nó 3 (tentativa 1)
+[nó 4 | L=700  | 13:10:06.506] RESULTADO        chamada_golpe_clone_theo-d7bd janela 37 <- nó 3: P(sintética)=1.00
+[nó 4 | L=706  | 13:10:06.509] VEREDITO         chamada_golpe_clone_theo-d7bd janela 37: risco 0.99 -> ALERTA (réplica: 1/3)
+[nó 4 | L=711  | 13:10:06.903] DESPACHO         chamada_golpe_clone_theo-d7bd janela 38 -> nó 1 (tentativa 1)
+[nó 4 | L=714  | 13:10:06.906] RESULTADO        chamada_golpe_clone_theo-d7bd janela 38 <- nó 1: P(sintética)=0.84
+[nó 4 | L=719  | 13:10:06.908] VEREDITO         chamada_golpe_clone_theo-d7bd janela 38: risco 0.97 -> ALERTA (réplica: 1/3)
+[nó 4 | L=726  | 13:10:06.910] CHAMADA_FIM      chamada_golpe_clone_theo-d7bd: nível final ALERTA
+[nó 4 | L=760  | 13:10:09.424] BERKELEY_RODADA  #5: dispersão antes 6.6 ms; média -0.9 ms; ajustes {1: -1.6 ms, 2: -2.0 ms, 3: +4.6 ms, 4: -0.9 ms}
+[nó 4 | L=767  | 13:10:09.954] NO_ENCERRADO     desligando

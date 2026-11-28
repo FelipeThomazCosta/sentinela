@@ -1,50 +1,44 @@
-[nó 1 | L=1    | 12:47:56.795] NO_INICIADO      relógio: deriva +732 ppm; pares: [2, 3, 4]
-[nó 1 | L=14   | 12:47:56.983] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 1 | L=15   | 12:47:56.983] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
-[nó 1 | L=24   | 12:47:56.986] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 1 | L=29   | 12:47:56.988] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
-[nó 1 | L=94   | 12:48:01.311] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 2 (tentativa 1)
-[nó 1 | L=95   | 12:48:01.313] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 2: P(sintética)=0.00
-[nó 1 | L=109  | 12:48:01.021] RELOGIO_AJUSTADO rodada 1: -795.9 ms (step)
-[nó 1 | L=156  | 12:48:02.116] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 5 (tentativa 1)
-[nó 1 | L=157  | 12:48:02.118] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 5: P(sintética)=0.08
-[nó 1 | L=192  | 12:48:03.517] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 8 (tentativa 1)
-[nó 1 | L=193  | 12:48:03.518] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 8: P(sintética)=0.98
-[nó 1 | L=235  | 12:48:05.118] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 11 (tentativa 1)
-[nó 1 | L=236  | 12:48:05.119] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 11: P(sintética)=0.98
-[nó 1 | L=261  | 12:48:06.030] RELOGIO_AJUSTADO rodada 2: -1.8 ms (slew)
-[nó 1 | L=291  | 12:48:06.518] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 14 (tentativa 1)
-[nó 1 | L=292  | 12:48:06.519] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 14: P(sintética)=0.00
-[nó 1 | L=333  | 12:48:08.118] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 17 (tentativa 1)
-[nó 1 | L=334  | 12:48:08.120] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 17: P(sintética)=0.86
-[nó 1 | L=367  | 12:48:09.520] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 20 (tentativa 1)
-[nó 1 | L=368  | 12:48:09.521] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 20: P(sintética)=1.00
-[nó 1 | L=585  | 12:48:13.886] COORDENADOR_RECEBIDO nó 3 anuncia liderança (mandato 2)
-[nó 1 | L=586  | 12:48:13.886] NOVO_LIDER       líder agora é o nó 3 (mandato 2)
-[nó 1 | L=593  | 12:48:13.887] ESTADO_ENVIADO   0 chamada(s) para o novo líder 3
-[nó 1 | L=620  | 12:48:14.133] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 23 (tentativa 1)
-[nó 1 | L=621  | 12:48:14.134] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 23: P(sintética)=1.00
-[nó 1 | L=631  | 12:48:14.139] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 25 (tentativa 1)
-[nó 1 | L=632  | 12:48:14.141] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 25: P(sintética)=1.00
-[nó 1 | L=648  | 12:48:14.143] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 29 (tentativa 1)
-[nó 1 | L=649  | 12:48:14.148] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 29: P(sintética)=1.00
-[nó 1 | L=650  | 12:48:14.149] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 27 (tentativa 1)
-[nó 1 | L=651  | 12:48:14.151] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 27: P(sintética)=1.00
-[nó 1 | L=678  | 12:48:15.124] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 31 (tentativa 1)
-[nó 1 | L=679  | 12:48:15.126] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 31: P(sintética)=1.00
-[nó 1 | L=701  | 12:48:15.985] RELOGIO_AJUSTADO rodada 1: -4.4 ms (slew)
-[nó 1 | L=714  | 12:48:16.122] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 33 (tentativa 1)
-[nó 1 | L=715  | 12:48:16.123] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 33: P(sintética)=1.00
-[nó 1 | L=716  | 12:48:16.146] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 1 | L=717  | 12:48:16.146] LIDER_ANTIGO     COORDENADOR do nó 4 com mandato 1, mas o atual é 2 (líder 3): recusado
-[nó 1 | L=725  | 12:48:16.149] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 3)
-[nó 1 | L=726  | 12:48:16.150] NOVO_LIDER       líder agora é o nó 4 (mandato 3)
-[nó 1 | L=734  | 12:48:16.152] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
-[nó 1 | L=777  | 12:48:17.521] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 36 (tentativa 1)
-[nó 1 | L=778  | 12:48:17.523] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 36: P(sintética)=1.00
-[nó 1 | L=820  | 12:48:19.122] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 39 (tentativa 1)
-[nó 1 | L=821  | 12:48:19.124] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 39: P(sintética)=1.00
-[nó 1 | L=855  | 12:48:20.524] TAREFA_RECEBIDA  chamada_mista_theo-ec6b janela 42 (tentativa 1)
-[nó 1 | L=856  | 12:48:20.526] RESULTADO_ENVIADO chamada_mista_theo-ec6b janela 42: P(sintética)=0.90
-[nó 1 | L=868  | 12:48:21.151] RELOGIO_AJUSTADO rodada 1: +405.4 ms (step)
-[nó 1 | L=897  | 12:48:23.990] NO_ENCERRADO     desligando
+[nó 1 | L=1    | 13:07:29.820] NO_INICIADO      relógio: deriva +732 ppm; pares: [2, 3, 4]
+[nó 1 | L=11   | 13:07:29.920] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=12   | 13:07:29.920] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 1 | L=16   | 13:07:29.924] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=82   | 13:07:34.162] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 2 (tentativa 1)
+[nó 1 | L=83   | 13:07:34.165] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 2: P(sintética)=0.00
+[nó 1 | L=104  | 13:07:34.035] RELOGIO_AJUSTADO rodada 1: -795.4 ms (step)
+[nó 1 | L=136  | 13:07:34.968] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 5 (tentativa 1)
+[nó 1 | L=137  | 13:07:34.970] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 5: P(sintética)=0.08
+[nó 1 | L=174  | 13:07:36.369] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 8 (tentativa 1)
+[nó 1 | L=175  | 13:07:36.370] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 8: P(sintética)=0.98
+[nó 1 | L=209  | 13:07:37.970] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 11 (tentativa 1)
+[nó 1 | L=210  | 13:07:37.972] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 11: P(sintética)=0.98
+[nó 1 | L=245  | 13:07:39.044] RELOGIO_AJUSTADO rodada 2: -2.4 ms (slew)
+[nó 1 | L=266  | 13:07:39.368] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 14 (tentativa 1)
+[nó 1 | L=267  | 13:07:39.370] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 14: P(sintética)=0.00
+[nó 1 | L=301  | 13:07:40.970] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 17 (tentativa 1)
+[nó 1 | L=302  | 13:07:40.971] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 17: P(sintética)=0.86
+[nó 1 | L=338  | 13:07:42.371] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 20 (tentativa 1)
+[nó 1 | L=339  | 13:07:42.373] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 20: P(sintética)=1.00
+[nó 1 | L=557  | 13:07:46.881] COORDENADOR_RECEBIDO nó 3 anuncia liderança (mandato 2)
+[nó 1 | L=558  | 13:07:46.881] NOVO_LIDER       líder agora é o nó 3 (mandato 2)
+[nó 1 | L=584  | 13:07:46.988] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 23 (tentativa 1)
+[nó 1 | L=585  | 13:07:46.990] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 23: P(sintética)=1.00
+[nó 1 | L=591  | 13:07:46.992] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 25 (tentativa 1)
+[nó 1 | L=592  | 13:07:46.993] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 25: P(sintética)=1.00
+[nó 1 | L=602  | 13:07:46.996] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 27 (tentativa 1)
+[nó 1 | L=603  | 13:07:46.997] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 27: P(sintética)=1.00
+[nó 1 | L=614  | 13:07:46.998] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 29 (tentativa 1)
+[nó 1 | L=615  | 13:07:46.999] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 29: P(sintética)=1.00
+[nó 1 | L=637  | 13:07:47.975] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 31 (tentativa 1)
+[nó 1 | L=638  | 13:07:47.977] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 31: P(sintética)=1.00
+[nó 1 | L=645  | 13:07:48.796] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=646  | 13:07:48.796] LIDER_ANTIGO     COORDENADOR do nó 4 com mandato 1, mas o atual é 2 (líder 3): recusado
+[nó 1 | L=665  | 13:07:48.799] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 3)
+[nó 1 | L=666  | 13:07:48.799] NOVO_LIDER       líder agora é o nó 4 (mandato 3)
+[nó 1 | L=709  | 13:07:49.976] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 35 (tentativa 1)
+[nó 1 | L=710  | 13:07:49.978] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 35: P(sintética)=0.98
+[nó 1 | L=743  | 13:07:51.377] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 38 (tentativa 1)
+[nó 1 | L=744  | 13:07:51.379] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 38: P(sintética)=1.00
+[nó 1 | L=780  | 13:07:52.979] TAREFA_RECEBIDA  chamada_mista_theo-a7a6 janela 41 (tentativa 1)
+[nó 1 | L=781  | 13:07:52.981] RESULTADO_ENVIADO chamada_mista_theo-a7a6 janela 41: P(sintética)=1.00
+[nó 1 | L=801  | 13:07:53.961] RELOGIO_AJUSTADO rodada 1: +401.0 ms (step)
+[nó 1 | L=828  | 13:07:56.827] NO_ENCERRADO     desligando

@@ -3,13 +3,13 @@
   "pares_causais": 131,
   "causalidade": {
     "nos_ainda_nao_sincronizados": {
-      "pares": 26,
-      "violacoes_relogio_fisico": 13,
+      "pares": 28,
+      "violacoes_relogio_fisico": 14,
       "violacoes_lamport": 0,
       "violacoes_relogio_real": 0
     },
     "nos_sincronizados": {
-      "pares": 62,
+      "pares": 60,
       "violacoes_relogio_fisico": 18,
       "violacoes_lamport": 0,
       "violacoes_relogio_real": 0
@@ -23,14 +23,14 @@
   },
   "atraso_lider_worker_ms": {
     "nos_ainda_nao_sincronizados": {
-      "n": 13,
-      "min_ms": -3775.7978439331055,
-      "max_ms": -839.1423225402832
+      "n": 14,
+      "min_ms": -3775.6688594818115,
+      "max_ms": -839.0669822692871
     },
     "nos_sincronizados": {
-      "n": 31,
-      "min_ms": -3.374814987182617,
-      "max_ms": 16.458988189697266
+      "n": 30,
+      "min_ms": -4.62794303894043,
+      "max_ms": 18.597841262817383
     }
   }
 }

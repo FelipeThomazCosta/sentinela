@@ -1,5 +1,5 @@
 {
-  "call_id": "chamada_golpe_clone_theo-719f",
+  "call_id": "chamada_golpe_clone_theo-4b9a",
   "duration_s": 20.0,
   "windows": 39,
   "speech_windows": 39,
@@ -7,9 +7,9 @@
   "final_level": "ALERTA",
   "first_alert_at_s": 2.5,
   "latency_ms": {
-    "p50": 7.441289999860601,
-    "p95": 9.42116870000973,
-    "max": 12.530815999980405
+    "p50": 7.211476000065886,
+    "p95": 9.876907600028062,
+    "max": 10.120824999830802
   },
   "windows_per_worker": {
     "1": 13,

@@ -1,57 +1,56 @@
-[nó 2 | L=1    | 12:51:44.007] NO_INICIADO      relógio: deriva +714 ppm; pares: [1, 3, 4]
-[nó 2 | L=4    | 12:51:44.231] ELEICAO_INICIO   motivo: nó iniciado; enviando ELEICAO para [3, 4]
-[nó 2 | L=13   | 12:51:44.236] ELEICAO_AGUARDA  OK recebido de [3, 4]; aguardando COORDENADOR
-[nó 2 | L=14   | 12:51:44.239] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 2 | L=15   | 12:51:44.239] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
-[nó 2 | L=19   | 12:51:44.241] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
-[nó 2 | L=29   | 12:51:44.245] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
-[nó 2 | L=67   | 12:51:47.567] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 0 (tentativa 1)
-[nó 2 | L=68   | 12:51:47.870] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 0: P(sintética)=1.00
-[nó 2 | L=72   | 12:51:47.873] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=90   | 12:51:48.173] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=105  | 12:51:48.572] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=124  | 12:51:51.203] RELOGIO_AJUSTADO rodada 1: +2141.0 ms (step)
-[nó 2 | L=140  | 12:51:51.309] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 3 (tentativa 1)
-[nó 2 | L=141  | 12:51:51.612] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 3: P(sintética)=1.00
-[nó 2 | L=145  | 12:51:51.615] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=154  | 12:51:51.618] REPLICA_GRAVADA  chamada_golpe_tts-e896: +0 janela(s) do líder 4
-[nó 2 | L=167  | 12:51:51.715] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=189  | 12:51:52.314] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=198  | 12:51:52.710] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 6 (tentativa 1)
-[nó 2 | L=199  | 12:51:53.012] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 6: P(sintética)=1.00
-[nó 2 | L=202  | 12:51:53.014] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=223  | 12:51:53.314] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=236  | 12:51:53.715] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=255  | 12:51:54.311] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 9 (tentativa 1)
-[nó 2 | L=1    | 12:51:58.787] NO_INICIADO      relógio: deriva +714 ppm; pares: [1, 3, 4]
-[nó 2 | L=2    | 12:51:59.001] ELEICAO_INICIO   motivo: nó iniciado; enviando ELEICAO para [3, 4]
-[nó 2 | L=508  | 12:51:59.006] ELEICAO_AGUARDA  OK recebido de [3, 4]; aguardando COORDENADOR
-[nó 2 | L=568  | 12:52:00.092] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
-[nó 2 | L=580  | 12:52:00.168] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=591  | 12:52:00.566] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 26 (tentativa 1)
-[nó 2 | L=592  | 12:52:00.869] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 26: P(sintética)=1.00
-[nó 2 | L=596  | 12:52:00.871] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=616  | 12:52:01.169] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=632  | 12:52:01.570] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=649  | 12:52:02.167] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 29 (tentativa 1)
-[nó 2 | L=650  | 12:52:02.469] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 29: P(sintética)=1.00
-[nó 2 | L=654  | 12:52:02.471] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=668  | 12:52:02.570] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=687  | 12:52:03.171] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=696  | 12:52:03.568] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 32 (tentativa 1)
-[nó 2 | L=697  | 12:52:03.870] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 32: P(sintética)=1.00
-[nó 2 | L=700  | 12:52:03.872] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=721  | 12:52:05.684] RELOGIO_AJUSTADO rodada 4: +1608.2 ms (step)
-[nó 2 | L=742  | 12:52:05.780] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=755  | 12:52:06.180] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=771  | 12:52:06.777] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 35 (tentativa 1)
-[nó 2 | L=772  | 12:52:07.079] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 35: P(sintética)=1.00
-[nó 2 | L=777  | 12:52:07.082] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=790  | 12:52:07.182] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=810  | 12:52:07.782] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=818  | 12:52:08.179] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 38 (tentativa 1)
-[nó 2 | L=819  | 12:52:08.481] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 38: P(sintética)=1.00
-[nó 2 | L=823  | 12:52:08.483] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
-[nó 2 | L=833  | 12:52:08.486] REPLICA_GRAVADA  chamada_golpe_tts-e896: +0 janela(s) do líder 4
-[nó 2 | L=864  | 12:52:10.693] RELOGIO_AJUSTADO rodada 5: -1.7 ms (slew)
-[nó 2 | L=875  | 12:52:11.537] NO_ENCERRADO     desligando
+[nó 2 | L=1    | 13:08:21.879] NO_INICIADO      relógio: deriva +714 ppm; pares: [1, 3, 4]
+[nó 2 | L=12   | 13:08:22.137] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 2 | L=13   | 13:08:22.137] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 2 | L=21   | 13:08:22.140] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
+[nó 2 | L=58   | 13:08:25.464] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 0 (tentativa 1)
+[nó 2 | L=59   | 13:08:25.767] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 0: P(sintética)=1.00
+[nó 2 | L=64   | 13:08:25.770] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=85   | 13:08:26.069] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=100  | 13:08:26.476] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=120  | 13:08:29.057] RELOGIO_AJUSTADO rodada 1: +2141.1 ms (step)
+[nó 2 | L=137  | 13:08:29.207] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 3 (tentativa 1)
+[nó 2 | L=138  | 13:08:29.509] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 3: P(sintética)=1.00
+[nó 2 | L=142  | 13:08:29.512] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=149  | 13:08:29.514] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +0 janela(s) do líder 4
+[nó 2 | L=161  | 13:08:29.609] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=182  | 13:08:30.210] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=192  | 13:08:30.607] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 6 (tentativa 1)
+[nó 2 | L=193  | 13:08:30.909] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 6: P(sintética)=1.00
+[nó 2 | L=197  | 13:08:30.912] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=218  | 13:08:31.210] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=229  | 13:08:31.610] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=249  | 13:08:32.208] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 9 (tentativa 1)
+[nó 2 | L=1    | 13:08:36.625] NO_INICIADO      relógio: deriva +714 ppm; pares: [1, 3, 4]
+[nó 2 | L=512  | 13:08:36.946] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 2 | L=519  | 13:08:37.061] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 23 (tentativa 1)
+[nó 2 | L=520  | 13:08:37.365] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 23: P(sintética)=1.00
+[nó 2 | L=525  | 13:08:37.367] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=537  | 13:08:37.465] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=558  | 13:08:38.066] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=568  | 13:08:38.463] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 26 (tentativa 1)
+[nó 2 | L=569  | 13:08:38.765] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 26: P(sintética)=1.00
+[nó 2 | L=572  | 13:08:38.767] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=593  | 13:08:39.067] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=606  | 13:08:39.466] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=623  | 13:08:40.063] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 29 (tentativa 1)
+[nó 2 | L=624  | 13:08:40.365] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 29: P(sintética)=1.00
+[nó 2 | L=628  | 13:08:40.367] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=639  | 13:08:40.467] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=660  | 13:08:41.068] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=669  | 13:08:41.466] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 32 (tentativa 1)
+[nó 2 | L=670  | 13:08:41.768] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 32: P(sintética)=1.00
+[nó 2 | L=675  | 13:08:41.772] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=691  | 13:08:43.538] RELOGIO_AJUSTADO rodada 4: +1607.9 ms (step)
+[nó 2 | L=711  | 13:08:43.676] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=725  | 13:08:44.078] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=741  | 13:08:44.674] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 35 (tentativa 1)
+[nó 2 | L=742  | 13:08:44.975] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 35: P(sintética)=1.00
+[nó 2 | L=745  | 13:08:44.978] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=760  | 13:08:45.077] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=782  | 13:08:45.678] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=790  | 13:08:46.075] TAREFA_RECEBIDA  chamada_golpe_tts-69d5 janela 38 (tentativa 1)
+[nó 2 | L=791  | 13:08:46.377] RESULTADO_ENVIADO chamada_golpe_tts-69d5 janela 38: P(sintética)=1.00
+[nó 2 | L=794  | 13:08:46.379] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +1 janela(s) do líder 4
+[nó 2 | L=804  | 13:08:46.382] REPLICA_GRAVADA  chamada_golpe_tts-69d5: +0 janela(s) do líder 4
+[nó 2 | L=834  | 13:08:48.547] RELOGIO_AJUSTADO rodada 5: -1.6 ms (slew)
+[nó 2 | L=846  | 13:08:49.428] NO_ENCERRADO     desligando

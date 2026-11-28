@@ -1,0 +1,62 @@
+{"node": 1, "event": "NO_INICIADO", "lamport": 1, "phys": 1795882185.1951735, "real": 1795882184.3595963, "drift_ppm": 731.6927931651715}
+{"node": 1, "event": "COORDENADOR_RECEBIDO", "lamport": 10, "phys": 1795882185.416955, "real": 1795882184.5812154, "leader": 4, "term": 1}
+{"node": 1, "event": "NOVO_LIDER", "lamport": 11, "phys": 1795882185.4170742, "real": 1795882184.5813324, "leader": 4, "term": 1}
+{"node": 1, "event": "ESTADO_ENVIADO", "lamport": 20, "phys": 1795882185.424896, "real": 1795882184.5891497, "leader": 4, "calls": 0}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 65, "phys": 1795882188.6988103, "real": 1795882187.860671, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [0]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 90, "phys": 1795882189.2975345, "real": 1795882188.4589581, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [1]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 97, "phys": 1795882189.6924553, "real": 1795882188.8535898, "call": "chamada_golpe_clone_theo-d7bd", "win": 2, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 98, "phys": 1795882189.6958618, "real": 1795882188.856992, "call": "chamada_golpe_clone_theo-d7bd", "win": 2, "p": 0.9940113873607151, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 102, "phys": 1795882189.6982203, "real": 1795882188.8593495, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [2]}
+{"node": 1, "event": "RELOGIO_AJUSTADO", "lamport": 117, "phys": 1795882189.4021642, "real": 1795882189.3585348, "round": 1, "delta": -0.7956074476242065, "mode": "step", "before": 1795882190.197749}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 143, "phys": 1795882189.5022016, "real": 1795882189.4585001, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [3]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 150, "phys": 1795882189.5039978, "real": 1795882189.4602945, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 0, "wins": []}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 164, "phys": 1795882189.90224, "real": 1795882189.858246, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [4]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 180, "phys": 1795882190.4980211, "real": 1795882190.453592, "call": "chamada_golpe_clone_theo-d7bd", "win": 5, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 181, "phys": 1795882190.5001955, "real": 1795882190.4557633, "call": "chamada_golpe_clone_theo-d7bd", "win": 5, "p": 0.9785361088369079, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 185, "phys": 1795882190.5030515, "real": 1795882190.4586182, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [5]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 197, "phys": 1795882190.9009607, "real": 1795882190.8562362, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [6]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 219, "phys": 1795882191.5020998, "real": 1795882191.456936, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [7]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 228, "phys": 1795882191.8989482, "real": 1795882191.8534946, "call": "chamada_golpe_clone_theo-d7bd", "win": 8, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 229, "phys": 1795882191.9004688, "real": 1795882191.8550127, "call": "chamada_golpe_clone_theo-d7bd", "win": 8, "p": 0.9947833410529512, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 234, "phys": 1795882191.9022403, "real": 1795882191.8567834, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [8]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 256, "phys": 1795882192.502481, "real": 1795882192.4565856, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [9]}
+{"node": 1, "event": "COORDENADOR_RECEBIDO", "lamport": 268, "phys": 1795882196.3350172, "real": 1795882196.28632, "leader": 3, "term": 2}
+{"node": 1, "event": "NOVO_LIDER", "lamport": 269, "phys": 1795882196.3350883, "real": 1795882196.2863894, "leader": 3, "term": 2}
+{"node": 1, "event": "ESTADO_ENVIADO", "lamport": 275, "phys": 1795882196.3372874, "real": 1795882196.2885878, "leader": 3, "calls": 1}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 280, "phys": 1795882196.3388832, "real": 1795882196.2901819, "call": "chamada_golpe_clone_theo-d7bd", "leader": 3, "new": 0, "wins": [0, 1, 2, 3]}
+{"node": 1, "event": "RELOGIO_AJUSTADO", "lamport": 306, "phys": 1795882199.4148128, "real": 1795882199.3638666, "round": 1, "delta": -0.0046842892964680995, "mode": "slew", "before": 1795882199.4147913}
+{"node": 1, "event": "COORDENADOR_RECEBIDO", "lamport": 406, "phys": 1795882200.4237053, "real": 1795882200.3767014, "leader": 4, "term": 2}
+{"node": 1, "event": "LIDER_ANTIGO", "lamport": 407, "phys": 1795882200.4238791, "real": 1795882200.3768733, "leader": 4, "term": 2, "known_term": 2}
+{"node": 1, "event": "COORDENADOR_RECEBIDO", "lamport": 417, "phys": 1795882200.4269986, "real": 1795882200.37999, "leader": 4, "term": 3}
+{"node": 1, "event": "NOVO_LIDER", "lamport": 418, "phys": 1795882200.4270527, "real": 1795882200.3800433, "leader": 4, "term": 3}
+{"node": 1, "event": "ESTADO_ENVIADO", "lamport": 429, "phys": 1795882200.4301252, "real": 1795882200.383115, "leader": 4, "calls": 1}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 435, "phys": 1795882200.4323435, "real": 1795882200.3853326, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 15, "wins": [0, 1, 2, 3]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 448, "phys": 1795882200.5041723, "real": 1795882200.4571095, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [25]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 470, "phys": 1795882200.5137122, "real": 1795882200.466642, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 0, "wins": [25]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 479, "phys": 1795882200.9007363, "real": 1795882200.8533843, "call": "chamada_golpe_clone_theo-d7bd", "win": 26, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 480, "phys": 1795882200.9021997, "real": 1795882200.854843, "call": "chamada_golpe_clone_theo-d7bd", "win": 26, "p": 0.9867736343415485, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 483, "phys": 1795882200.9041572, "real": 1795882200.856801, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [26]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 507, "phys": 1795882201.505602, "real": 1795882201.4578063, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [27]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 520, "phys": 1795882201.9046633, "real": 1795882201.856576, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [28]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 538, "phys": 1795882202.5020027, "real": 1795882202.4534805, "call": "chamada_golpe_clone_theo-d7bd", "win": 29, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 539, "phys": 1795882202.5037909, "real": 1795882202.4552634, "call": "chamada_golpe_clone_theo-d7bd", "win": 29, "p": 0.9586225105293562, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 542, "phys": 1795882202.5053537, "real": 1795882202.4568272, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [29]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 556, "phys": 1795882202.906648, "real": 1795882202.8578281, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [30]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 579, "phys": 1795882203.5073888, "real": 1795882203.4581301, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [31]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 587, "phys": 1795882203.903021, "real": 1795882203.8534744, "call": "chamada_golpe_clone_theo-d7bd", "win": 32, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 588, "phys": 1795882203.9046204, "real": 1795882203.8550687, "call": "chamada_golpe_clone_theo-d7bd", "win": 32, "p": 0.9354351197866004, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 591, "phys": 1795882203.9061508, "real": 1795882203.8565998, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [32]}
+{"node": 1, "event": "RELOGIO_AJUSTADO", "lamport": 606, "phys": 1795882204.414248, "real": 1795882204.364325, "round": 4, "delta": -0.0010918378829956055, "mode": "slew", "before": 1795882204.4142277}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 631, "phys": 1795882204.5054586, "real": 1795882204.4565616, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [33]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 646, "phys": 1795882204.9060652, "real": 1795882204.8568747, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [34]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 663, "phys": 1795882205.5031588, "real": 1795882205.453532, "call": "chamada_golpe_clone_theo-d7bd", "win": 35, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 664, "phys": 1795882205.5047212, "real": 1795882205.4550903, "call": "chamada_golpe_clone_theo-d7bd", "win": 35, "p": 0.999517491620213, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 667, "phys": 1795882205.5062356, "real": 1795882205.4566054, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [35]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 682, "phys": 1795882205.9084678, "real": 1795882205.858544, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [36]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 703, "phys": 1795882206.5084987, "real": 1795882206.4581375, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [37]}
+{"node": 1, "event": "TAREFA_RECEBIDA", "lamport": 712, "phys": 1795882206.904526, "real": 1795882206.8538752, "call": "chamada_golpe_clone_theo-d7bd", "win": 38, "attempt": 1}
+{"node": 1, "event": "RESULTADO_ENVIADO", "lamport": 713, "phys": 1795882206.906038, "real": 1795882206.8553824, "call": "chamada_golpe_clone_theo-d7bd", "win": 38, "p": 0.8419674300784455, "speech": true}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 717, "phys": 1795882206.90778, "real": 1795882206.8571246, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 1, "wins": [38]}
+{"node": 1, "event": "REPLICA_GRAVADA", "lamport": 723, "phys": 1795882206.910016, "real": 1795882206.8593585, "call": "chamada_golpe_clone_theo-d7bd", "leader": 4, "new": 0, "wins": []}
+{"node": 1, "event": "RELOGIO_AJUSTADO", "lamport": 749, "phys": 1795882209.4223807, "real": 1795882209.3698869, "round": 5, "delta": -0.0016477108001708984, "mode": "slew", "before": 1795882209.4223628}
+{"node": 1, "event": "NO_ENCERRADO", "lamport": 765, "phys": 1795882209.954249, "real": 1795882209.9030151}

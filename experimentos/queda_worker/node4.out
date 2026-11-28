@@ -1,142 +1,136 @@
-[nó 4 | L=1    | 12:51:47.830] NO_INICIADO      relógio: deriva +555 ppm; pares: [1, 2, 3]
-[nó 4 | L=7    | 12:51:48.011] ELEICAO_RECEBIDA do nó 2; respondo OK
-[nó 4 | L=8    | 12:51:48.011] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 2; enviando ELEICAO para ninguém
-[nó 4 | L=9    | 12:51:48.011] LIDER_ELEITO     sou o novo líder (mandato 1)
-[nó 4 | L=14   | 12:51:48.014] ELEICAO_RECEBIDA do nó 3; respondo OK
-[nó 4 | L=24   | 12:51:48.019] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 1)
-[nó 4 | L=26   | 12:51:48.021] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 1)
-[nó 4 | L=33   | 12:51:48.023] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 0 chamada(s) ativa(s) sincronizada(s)
-[nó 4 | L=55   | 12:51:50.543] CHAMADA_INICIO   chamada_golpe_tts-e896 (a partir do pedaço 0)
-[nó 4 | L=66   | 12:51:51.343] DESPACHO         chamada_golpe_tts-e896 janela 0 -> nó 2 (tentativa 1)
-[nó 4 | L=69   | 12:51:51.648] RESULTADO        chamada_golpe_tts-e896 janela 0 <- nó 2: P(sintética)=1.00
-[nó 4 | L=74   | 12:51:51.650] VEREDITO         chamada_golpe_tts-e896 janela 0: risco 1.00 -> NORMAL (réplica: 1/3)
-[nó 4 | L=85   | 12:51:51.943] DESPACHO         chamada_golpe_tts-e896 janela 1 -> nó 3 (tentativa 1)
-[nó 4 | L=88   | 12:51:51.949] RESULTADO        chamada_golpe_tts-e896 janela 1 <- nó 3: P(sintética)=1.00
-[nó 4 | L=95   | 12:51:51.951] VEREDITO         chamada_golpe_tts-e896 janela 1: risco 1.00 -> SUSPEITA (réplica: 2/3)
-[nó 4 | L=100  | 12:51:52.343] DESPACHO         chamada_golpe_tts-e896 janela 2 -> nó 1 (tentativa 1)
-[nó 4 | L=103  | 12:51:52.348] RESULTADO        chamada_golpe_tts-e896 janela 2 <- nó 1: P(sintética)=1.00
-[nó 4 | L=108  | 12:51:52.350] VEREDITO         chamada_golpe_tts-e896 janela 2: risco 1.00 -> SUSPEITA (réplica: 1/3)
-[nó 4 | L=131  | 12:51:51.205] BERKELEY_RODADA  #1: dispersão antes 3776.4 ms; média -1635.4 ms; ajustes {1: -795.6 ms, 2: +2141.0 ms, 3: +290.0 ms, 4: -1635.4 ms}
-[nó 4 | L=139  | 12:51:51.308] DESPACHO         chamada_golpe_tts-e896 janela 3 -> nó 2 (tentativa 1)
-[nó 4 | L=142  | 12:51:51.613] RESULTADO        chamada_golpe_tts-e896 janela 3 <- nó 2: P(sintética)=1.00
-[nó 4 | L=148  | 12:51:51.616] VEREDITO         chamada_golpe_tts-e896 janela 3: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=157  | 12:51:51.618] ALERTA_GOLPE     chamada_golpe_tts-e896: provável voz sintética (risco 1.00) na janela 3
-[nó 4 | L=161  | 12:51:51.709] DESPACHO         chamada_golpe_tts-e896 janela 4 -> nó 3 (tentativa 1)
-[nó 4 | L=164  | 12:51:51.713] RESULTADO        chamada_golpe_tts-e896 janela 4 <- nó 3: P(sintética)=1.00
-[nó 4 | L=171  | 12:51:51.715] VEREDITO         chamada_golpe_tts-e896 janela 4: risco 1.00 -> ALERTA (réplica: 2/3)
-[nó 4 | L=183  | 12:51:52.309] DESPACHO         chamada_golpe_tts-e896 janela 5 -> nó 1 (tentativa 1)
-[nó 4 | L=186  | 12:51:52.312] RESULTADO        chamada_golpe_tts-e896 janela 5 <- nó 1: P(sintética)=1.00
-[nó 4 | L=192  | 12:51:52.314] VEREDITO         chamada_golpe_tts-e896 janela 5: risco 1.00 -> ALERTA (réplica: 2/3)
-[nó 4 | L=197  | 12:51:52.709] DESPACHO         chamada_golpe_tts-e896 janela 6 -> nó 2 (tentativa 1)
-[nó 4 | L=200  | 12:51:53.013] RESULTADO        chamada_golpe_tts-e896 janela 6 <- nó 2: P(sintética)=1.00
-[nó 4 | L=205  | 12:51:53.015] VEREDITO         chamada_golpe_tts-e896 janela 6: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=218  | 12:51:53.310] DESPACHO         chamada_golpe_tts-e896 janela 7 -> nó 3 (tentativa 1)
-[nó 4 | L=221  | 12:51:53.313] RESULTADO        chamada_golpe_tts-e896 janela 7 <- nó 3: P(sintética)=1.00
-[nó 4 | L=226  | 12:51:53.314] VEREDITO         chamada_golpe_tts-e896 janela 7: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=231  | 12:51:53.710] DESPACHO         chamada_golpe_tts-e896 janela 8 -> nó 1 (tentativa 1)
-[nó 4 | L=234  | 12:51:53.713] RESULTADO        chamada_golpe_tts-e896 janela 8 <- nó 1: P(sintética)=1.00
-[nó 4 | L=241  | 12:51:53.716] VEREDITO         chamada_golpe_tts-e896 janela 8: risco 1.00 -> ALERTA (réplica: 2/3)
-[nó 4 | L=254  | 12:51:54.310] DESPACHO         chamada_golpe_tts-e896 janela 9 -> nó 2 (tentativa 1)
-[nó 4 | L=255  | 12:51:54.325] FALHA_WORKER     nó 2 falhou na janela 9 (UNAVAILABLE); reenviando
-[nó 4 | L=256  | 12:51:54.325] NO_SUSPEITO      nó 2 removido da lista de vivos
-[nó 4 | L=257  | 12:51:54.325] DESPACHO         chamada_golpe_tts-e896 janela 9 -> nó 3 (tentativa 2)
-[nó 4 | L=260  | 12:51:54.329] RESULTADO        chamada_golpe_tts-e896 janela 9 <- nó 3: P(sintética)=1.00
-[nó 4 | L=266  | 12:51:54.330] VEREDITO         chamada_golpe_tts-e896 janela 9: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=271  | 12:51:54.711] DESPACHO         chamada_golpe_tts-e896 janela 10 -> nó 1 (tentativa 1)
-[nó 4 | L=274  | 12:51:54.714] RESULTADO        chamada_golpe_tts-e896 janela 10 <- nó 1: P(sintética)=1.00
-[nó 4 | L=279  | 12:51:54.716] VEREDITO         chamada_golpe_tts-e896 janela 10: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=290  | 12:51:55.311] DESPACHO         chamada_golpe_tts-e896 janela 11 -> nó 3 (tentativa 1)
-[nó 4 | L=293  | 12:51:55.315] RESULTADO        chamada_golpe_tts-e896 janela 11 <- nó 3: P(sintética)=1.00
-[nó 4 | L=298  | 12:51:55.317] VEREDITO         chamada_golpe_tts-e896 janela 11: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=303  | 12:51:55.711] DESPACHO         chamada_golpe_tts-e896 janela 12 -> nó 1 (tentativa 1)
-[nó 4 | L=306  | 12:51:55.714] RESULTADO        chamada_golpe_tts-e896 janela 12 <- nó 1: P(sintética)=1.00
-[nó 4 | L=312  | 12:51:55.717] VEREDITO         chamada_golpe_tts-e896 janela 12: risco 1.00 -> ALERTA (réplica: 2/2)
-[nó 4 | L=330  | 12:51:56.212] BERKELEY_RODADA  #2: dispersão antes 6.9 ms; média -1.7 ms; ajustes {1: -2.6 ms, 3: +4.3 ms, 4: -1.7 ms}
-[nó 4 | L=338  | 12:51:56.309] DESPACHO         chamada_golpe_tts-e896 janela 13 -> nó 3 (tentativa 1)
-[nó 4 | L=341  | 12:51:56.312] RESULTADO        chamada_golpe_tts-e896 janela 13 <- nó 3: P(sintética)=1.00
-[nó 4 | L=346  | 12:51:56.314] VEREDITO         chamada_golpe_tts-e896 janela 13: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=351  | 12:51:56.710] DESPACHO         chamada_golpe_tts-e896 janela 14 -> nó 1 (tentativa 1)
-[nó 4 | L=354  | 12:51:56.713] RESULTADO        chamada_golpe_tts-e896 janela 14 <- nó 1: P(sintética)=1.00
-[nó 4 | L=359  | 12:51:56.714] VEREDITO         chamada_golpe_tts-e896 janela 14: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=371  | 12:51:57.310] DESPACHO         chamada_golpe_tts-e896 janela 15 -> nó 3 (tentativa 1)
-[nó 4 | L=374  | 12:51:57.313] RESULTADO        chamada_golpe_tts-e896 janela 15 <- nó 3: P(sintética)=1.00
-[nó 4 | L=381  | 12:51:57.315] VEREDITO         chamada_golpe_tts-e896 janela 15: risco 1.00 -> ALERTA (réplica: 2/2)
-[nó 4 | L=386  | 12:51:57.710] DESPACHO         chamada_golpe_tts-e896 janela 16 -> nó 1 (tentativa 1)
-[nó 4 | L=389  | 12:51:57.714] RESULTADO        chamada_golpe_tts-e896 janela 16 <- nó 1: P(sintética)=1.00
-[nó 4 | L=395  | 12:51:57.716] VEREDITO         chamada_golpe_tts-e896 janela 16: risco 1.00 -> ALERTA (réplica: 2/2)
-[nó 4 | L=408  | 12:51:58.311] DESPACHO         chamada_golpe_tts-e896 janela 17 -> nó 3 (tentativa 1)
-[nó 4 | L=411  | 12:51:58.314] RESULTADO        chamada_golpe_tts-e896 janela 17 <- nó 3: P(sintética)=1.00
-[nó 4 | L=416  | 12:51:58.316] VEREDITO         chamada_golpe_tts-e896 janela 17: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=421  | 12:51:58.711] DESPACHO         chamada_golpe_tts-e896 janela 18 -> nó 1 (tentativa 1)
-[nó 4 | L=424  | 12:51:58.714] RESULTADO        chamada_golpe_tts-e896 janela 18 <- nó 1: P(sintética)=1.00
-[nó 4 | L=429  | 12:51:58.715] VEREDITO         chamada_golpe_tts-e896 janela 18: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=441  | 12:51:59.311] DESPACHO         chamada_golpe_tts-e896 janela 19 -> nó 3 (tentativa 1)
-[nó 4 | L=444  | 12:51:59.314] RESULTADO        chamada_golpe_tts-e896 janela 19 <- nó 3: P(sintética)=1.00
-[nó 4 | L=449  | 12:51:59.316] VEREDITO         chamada_golpe_tts-e896 janela 19: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=454  | 12:51:59.711] DESPACHO         chamada_golpe_tts-e896 janela 20 -> nó 1 (tentativa 1)
-[nó 4 | L=457  | 12:51:59.714] RESULTADO        chamada_golpe_tts-e896 janela 20 <- nó 1: P(sintética)=1.00
-[nó 4 | L=463  | 12:51:59.718] VEREDITO         chamada_golpe_tts-e896 janela 20: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=476  | 12:52:00.312] DESPACHO         chamada_golpe_tts-e896 janela 21 -> nó 3 (tentativa 1)
-[nó 4 | L=479  | 12:52:00.315] RESULTADO        chamada_golpe_tts-e896 janela 21 <- nó 3: P(sintética)=1.00
-[nó 4 | L=485  | 12:52:00.317] VEREDITO         chamada_golpe_tts-e896 janela 21: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=490  | 12:52:00.713] DESPACHO         chamada_golpe_tts-e896 janela 22 -> nó 1 (tentativa 1)
-[nó 4 | L=493  | 12:52:00.717] RESULTADO        chamada_golpe_tts-e896 janela 22 <- nó 1: P(sintética)=1.00
-[nó 4 | L=499  | 12:52:00.719] VEREDITO         chamada_golpe_tts-e896 janela 22: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=504  | 12:52:01.153] ELEICAO_RECEBIDA do nó 2; respondo OK
-[nó 4 | L=509  | 12:52:01.155] ELEICAO_RECEBIDA do nó 3; respondo OK
-[nó 4 | L=518  | 12:52:01.157] COORDENADOR_ENVIADO reanunciado para [1, 3] (mandato 1)
-[nó 4 | L=519  | 12:52:01.157] COORDENADOR_ENVIADO reanunciado para [1, 3] (mandato 1)
-[nó 4 | L=533  | 12:52:01.217] BERKELEY_RODADA  #3: dispersão antes 6.6 ms; média -1.5 ms; ajustes {1: -2.6 ms, 3: +4.1 ms, 4: -1.5 ms}
-[nó 4 | L=540  | 12:52:01.311] DESPACHO         chamada_golpe_tts-e896 janela 23 -> nó 3 (tentativa 1)
-[nó 4 | L=543  | 12:52:01.314] RESULTADO        chamada_golpe_tts-e896 janela 23 <- nó 3: P(sintética)=1.00
-[nó 4 | L=548  | 12:52:01.316] VEREDITO         chamada_golpe_tts-e896 janela 23: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=553  | 12:52:01.711] DESPACHO         chamada_golpe_tts-e896 janela 24 -> nó 1 (tentativa 1)
-[nó 4 | L=556  | 12:52:01.714] RESULTADO        chamada_golpe_tts-e896 janela 24 <- nó 1: P(sintética)=1.00
-[nó 4 | L=561  | 12:52:01.716] VEREDITO         chamada_golpe_tts-e896 janela 24: risco 1.00 -> ALERTA (réplica: 1/2)
-[nó 4 | L=573  | 12:52:02.239] NO_ATIVO         nó 2 respondeu ao heartbeat
-[nó 4 | L=575  | 12:52:02.311] DESPACHO         chamada_golpe_tts-e896 janela 25 -> nó 1 (tentativa 1)
-[nó 4 | L=578  | 12:52:02.314] RESULTADO        chamada_golpe_tts-e896 janela 25 <- nó 1: P(sintética)=1.00
-[nó 4 | L=585  | 12:52:02.316] VEREDITO         chamada_golpe_tts-e896 janela 25: risco 1.00 -> ALERTA (réplica: 2/3)
-[nó 4 | L=590  | 12:52:02.711] DESPACHO         chamada_golpe_tts-e896 janela 26 -> nó 2 (tentativa 1)
-[nó 4 | L=593  | 12:52:03.016] RESULTADO        chamada_golpe_tts-e896 janela 26 <- nó 2: P(sintética)=1.00
-[nó 4 | L=600  | 12:52:03.019] VEREDITO         chamada_golpe_tts-e896 janela 26: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=611  | 12:52:03.312] DESPACHO         chamada_golpe_tts-e896 janela 27 -> nó 3 (tentativa 1)
-[nó 4 | L=614  | 12:52:03.315] RESULTADO        chamada_golpe_tts-e896 janela 27 <- nó 3: P(sintética)=1.00
-[nó 4 | L=621  | 12:52:03.317] VEREDITO         chamada_golpe_tts-e896 janela 27: risco 1.00 -> ALERTA (réplica: 2/3)
-[nó 4 | L=626  | 12:52:03.712] DESPACHO         chamada_golpe_tts-e896 janela 28 -> nó 1 (tentativa 1)
-[nó 4 | L=629  | 12:52:03.716] RESULTADO        chamada_golpe_tts-e896 janela 28 <- nó 1: P(sintética)=1.00
-[nó 4 | L=635  | 12:52:03.718] VEREDITO         chamada_golpe_tts-e896 janela 28: risco 1.00 -> ALERTA (réplica: 2/3)
-[nó 4 | L=648  | 12:52:04.312] DESPACHO         chamada_golpe_tts-e896 janela 29 -> nó 2 (tentativa 1)
-[nó 4 | L=651  | 12:52:04.617] RESULTADO        chamada_golpe_tts-e896 janela 29 <- nó 2: P(sintética)=1.00
-[nó 4 | L=657  | 12:52:04.619] VEREDITO         chamada_golpe_tts-e896 janela 29: risco 1.00 -> ALERTA (réplica: 2/3)
-[nó 4 | L=661  | 12:52:04.713] DESPACHO         chamada_golpe_tts-e896 janela 30 -> nó 3 (tentativa 1)
-[nó 4 | L=664  | 12:52:04.715] RESULTADO        chamada_golpe_tts-e896 janela 30 <- nó 3: P(sintética)=0.99
-[nó 4 | L=669  | 12:52:04.717] VEREDITO         chamada_golpe_tts-e896 janela 30: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=681  | 12:52:05.313] DESPACHO         chamada_golpe_tts-e896 janela 31 -> nó 1 (tentativa 1)
-[nó 4 | L=684  | 12:52:05.316] RESULTADO        chamada_golpe_tts-e896 janela 31 <- nó 1: P(sintética)=1.00
-[nó 4 | L=690  | 12:52:05.318] VEREDITO         chamada_golpe_tts-e896 janela 31: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=695  | 12:52:05.713] DESPACHO         chamada_golpe_tts-e896 janela 32 -> nó 2 (tentativa 1)
-[nó 4 | L=698  | 12:52:06.017] RESULTADO        chamada_golpe_tts-e896 janela 32 <- nó 2: P(sintética)=1.00
-[nó 4 | L=706  | 12:52:06.020] VEREDITO         chamada_golpe_tts-e896 janela 32: risco 1.00 -> ALERTA (réplica: 3/3)
-[nó 4 | L=728  | 12:52:05.686] BERKELEY_RODADA  #4: dispersão antes 2146.8 ms; média -537.7 ms; ajustes {1: -538.6 ms, 2: +1608.2 ms, 3: -531.8 ms, 4: -537.7 ms}
-[nó 4 | L=736  | 12:52:05.776] DESPACHO         chamada_golpe_tts-e896 janela 33 -> nó 3 (tentativa 1)
-[nó 4 | L=739  | 12:52:05.779] RESULTADO        chamada_golpe_tts-e896 janela 33 <- nó 3: P(sintética)=1.00
-[nó 4 | L=744  | 12:52:05.780] VEREDITO         chamada_golpe_tts-e896 janela 33: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=749  | 12:52:06.176] DESPACHO         chamada_golpe_tts-e896 janela 34 -> nó 1 (tentativa 1)
-[nó 4 | L=752  | 12:52:06.179] RESULTADO        chamada_golpe_tts-e896 janela 34 <- nó 1: P(sintética)=1.00
-[nó 4 | L=757  | 12:52:06.181] VEREDITO         chamada_golpe_tts-e896 janela 34: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=770  | 12:52:06.776] DESPACHO         chamada_golpe_tts-e896 janela 35 -> nó 2 (tentativa 1)
-[nó 4 | L=773  | 12:52:07.080] RESULTADO        chamada_golpe_tts-e896 janela 35 <- nó 2: P(sintética)=1.00
-[nó 4 | L=779  | 12:52:07.082] VEREDITO         chamada_golpe_tts-e896 janela 35: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=783  | 12:52:07.177] DESPACHO         chamada_golpe_tts-e896 janela 36 -> nó 3 (tentativa 1)
-[nó 4 | L=786  | 12:52:07.181] RESULTADO        chamada_golpe_tts-e896 janela 36 <- nó 3: P(sintética)=1.00
-[nó 4 | L=791  | 12:52:07.183] VEREDITO         chamada_golpe_tts-e896 janela 36: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=804  | 12:52:07.777] DESPACHO         chamada_golpe_tts-e896 janela 37 -> nó 1 (tentativa 1)
-[nó 4 | L=807  | 12:52:07.780] RESULTADO        chamada_golpe_tts-e896 janela 37 <- nó 1: P(sintética)=1.00
-[nó 4 | L=812  | 12:52:07.781] VEREDITO         chamada_golpe_tts-e896 janela 37: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=817  | 12:52:08.177] DESPACHO         chamada_golpe_tts-e896 janela 38 -> nó 2 (tentativa 1)
-[nó 4 | L=820  | 12:52:08.481] RESULTADO        chamada_golpe_tts-e896 janela 38 <- nó 2: P(sintética)=1.00
-[nó 4 | L=827  | 12:52:08.484] VEREDITO         chamada_golpe_tts-e896 janela 38: risco 1.00 -> ALERTA (réplica: 1/3)
-[nó 4 | L=836  | 12:52:08.487] CHAMADA_FIM      chamada_golpe_tts-e896: nível final ALERTA
-[nó 4 | L=871  | 12:52:10.694] BERKELEY_RODADA  #5: dispersão antes 6.3 ms; média -1.0 ms; ajustes {1: -1.8 ms, 2: -1.7 ms, 3: +4.5 ms, 4: -1.0 ms}
-[nó 4 | L=879  | 12:52:11.538] NO_ENCERRADO     desligando
+[nó 4 | L=1    | 13:08:25.685] NO_INICIADO      relógio: deriva +555 ppm; pares: [1, 2, 3]
+[nó 4 | L=6    | 13:08:25.912] ELEICAO_RECEBIDA do nó 3; respondo OK
+[nó 4 | L=7    | 13:08:25.912] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 3; enviando ELEICAO para ninguém
+[nó 4 | L=8    | 13:08:25.912] LIDER_ELEITO     sou o novo líder (mandato 1)
+[nó 4 | L=18   | 13:08:25.916] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 1)
+[nó 4 | L=25   | 13:08:25.919] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 0 chamada(s) ativa(s) sincronizada(s)
+[nó 4 | L=45   | 13:08:28.439] CHAMADA_INICIO   chamada_golpe_tts-69d5 (a partir do pedaço 0)
+[nó 4 | L=57   | 13:08:29.240] DESPACHO         chamada_golpe_tts-69d5 janela 0 -> nó 2 (tentativa 1)
+[nó 4 | L=60   | 13:08:29.545] RESULTADO        chamada_golpe_tts-69d5 janela 0 <- nó 2: P(sintética)=1.00
+[nó 4 | L=68   | 13:08:29.548] VEREDITO         chamada_golpe_tts-69d5 janela 0: risco 1.00 -> NORMAL (réplica: 3/3)
+[nó 4 | L=80   | 13:08:29.840] DESPACHO         chamada_golpe_tts-69d5 janela 1 -> nó 3 (tentativa 1)
+[nó 4 | L=83   | 13:08:29.845] RESULTADO        chamada_golpe_tts-69d5 janela 1 <- nó 3: P(sintética)=1.00
+[nó 4 | L=89   | 13:08:29.847] VEREDITO         chamada_golpe_tts-69d5 janela 1: risco 1.00 -> SUSPEITA (réplica: 2/3)
+[nó 4 | L=94   | 13:08:30.240] DESPACHO         chamada_golpe_tts-69d5 janela 2 -> nó 1 (tentativa 1)
+[nó 4 | L=97   | 13:08:30.249] RESULTADO        chamada_golpe_tts-69d5 janela 2 <- nó 1: P(sintética)=1.00
+[nó 4 | L=104  | 13:08:30.254] VEREDITO         chamada_golpe_tts-69d5 janela 2: risco 1.00 -> SUSPEITA (réplica: 2/3)
+[nó 4 | L=127  | 13:08:29.058] BERKELEY_RODADA  #1: dispersão antes 3776.6 ms; média -1635.5 ms; ajustes {1: -795.8 ms, 2: +2141.1 ms, 3: +290.1 ms, 4: -1635.5 ms}
+[nó 4 | L=136  | 13:08:29.205] DESPACHO         chamada_golpe_tts-69d5 janela 3 -> nó 2 (tentativa 1)
+[nó 4 | L=139  | 13:08:29.510] RESULTADO        chamada_golpe_tts-69d5 janela 3 <- nó 2: P(sintética)=1.00
+[nó 4 | L=146  | 13:08:29.513] VEREDITO         chamada_golpe_tts-69d5 janela 3: risco 1.00 -> ALERTA (réplica: 2/3)
+[nó 4 | L=152  | 13:08:29.514] ALERTA_GOLPE     chamada_golpe_tts-69d5: provável voz sintética (risco 1.00) na janela 3
+[nó 4 | L=156  | 13:08:29.605] DESPACHO         chamada_golpe_tts-69d5 janela 4 -> nó 3 (tentativa 1)
+[nó 4 | L=159  | 13:08:29.608] RESULTADO        chamada_golpe_tts-69d5 janela 4 <- nó 3: P(sintética)=1.00
+[nó 4 | L=164  | 13:08:29.610] VEREDITO         chamada_golpe_tts-69d5 janela 4: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=177  | 13:08:30.205] DESPACHO         chamada_golpe_tts-69d5 janela 5 -> nó 1 (tentativa 1)
+[nó 4 | L=180  | 13:08:30.208] RESULTADO        chamada_golpe_tts-69d5 janela 5 <- nó 1: P(sintética)=1.00
+[nó 4 | L=186  | 13:08:30.210] VEREDITO         chamada_golpe_tts-69d5 janela 5: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=191  | 13:08:30.606] DESPACHO         chamada_golpe_tts-69d5 janela 6 -> nó 2 (tentativa 1)
+[nó 4 | L=194  | 13:08:30.910] RESULTADO        chamada_golpe_tts-69d5 janela 6 <- nó 2: P(sintética)=1.00
+[nó 4 | L=199  | 13:08:30.912] VEREDITO         chamada_golpe_tts-69d5 janela 6: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=211  | 13:08:31.206] DESPACHO         chamada_golpe_tts-69d5 janela 7 -> nó 3 (tentativa 1)
+[nó 4 | L=214  | 13:08:31.209] RESULTADO        chamada_golpe_tts-69d5 janela 7 <- nó 3: P(sintética)=1.00
+[nó 4 | L=219  | 13:08:31.211] VEREDITO         chamada_golpe_tts-69d5 janela 7: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=224  | 13:08:31.606] DESPACHO         chamada_golpe_tts-69d5 janela 8 -> nó 1 (tentativa 1)
+[nó 4 | L=227  | 13:08:31.609] RESULTADO        chamada_golpe_tts-69d5 janela 8 <- nó 1: P(sintética)=1.00
+[nó 4 | L=234  | 13:08:31.611] VEREDITO         chamada_golpe_tts-69d5 janela 8: risco 1.00 -> ALERTA (réplica: 2/3)
+[nó 4 | L=248  | 13:08:32.207] DESPACHO         chamada_golpe_tts-69d5 janela 9 -> nó 2 (tentativa 1)
+[nó 4 | L=249  | 13:08:32.221] FALHA_WORKER     nó 2 falhou na janela 9 (UNAVAILABLE); reenviando
+[nó 4 | L=250  | 13:08:32.221] NO_SUSPEITO      nó 2 removido da lista de vivos
+[nó 4 | L=251  | 13:08:32.221] DESPACHO         chamada_golpe_tts-69d5 janela 9 -> nó 3 (tentativa 2)
+[nó 4 | L=254  | 13:08:32.224] RESULTADO        chamada_golpe_tts-69d5 janela 9 <- nó 3: P(sintética)=1.00
+[nó 4 | L=259  | 13:08:32.226] VEREDITO         chamada_golpe_tts-69d5 janela 9: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=264  | 13:08:32.607] DESPACHO         chamada_golpe_tts-69d5 janela 10 -> nó 1 (tentativa 1)
+[nó 4 | L=267  | 13:08:32.610] RESULTADO        chamada_golpe_tts-69d5 janela 10 <- nó 1: P(sintética)=1.00
+[nó 4 | L=272  | 13:08:32.612] VEREDITO         chamada_golpe_tts-69d5 janela 10: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=285  | 13:08:33.207] DESPACHO         chamada_golpe_tts-69d5 janela 11 -> nó 3 (tentativa 1)
+[nó 4 | L=288  | 13:08:33.211] RESULTADO        chamada_golpe_tts-69d5 janela 11 <- nó 3: P(sintética)=1.00
+[nó 4 | L=294  | 13:08:33.214] VEREDITO         chamada_golpe_tts-69d5 janela 11: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=299  | 13:08:33.608] DESPACHO         chamada_golpe_tts-69d5 janela 12 -> nó 1 (tentativa 1)
+[nó 4 | L=302  | 13:08:33.611] RESULTADO        chamada_golpe_tts-69d5 janela 12 <- nó 1: P(sintética)=1.00
+[nó 4 | L=307  | 13:08:33.613] VEREDITO         chamada_golpe_tts-69d5 janela 12: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=325  | 13:08:34.065] BERKELEY_RODADA  #2: dispersão antes 6.7 ms; média -1.7 ms; ajustes {1: -2.5 ms, 3: +4.2 ms, 4: -1.7 ms}
+[nó 4 | L=333  | 13:08:34.206] DESPACHO         chamada_golpe_tts-69d5 janela 13 -> nó 3 (tentativa 1)
+[nó 4 | L=336  | 13:08:34.209] RESULTADO        chamada_golpe_tts-69d5 janela 13 <- nó 3: P(sintética)=1.00
+[nó 4 | L=341  | 13:08:34.211] VEREDITO         chamada_golpe_tts-69d5 janela 13: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=346  | 13:08:34.607] DESPACHO         chamada_golpe_tts-69d5 janela 14 -> nó 1 (tentativa 1)
+[nó 4 | L=349  | 13:08:34.610] RESULTADO        chamada_golpe_tts-69d5 janela 14 <- nó 1: P(sintética)=1.00
+[nó 4 | L=354  | 13:08:34.612] VEREDITO         chamada_golpe_tts-69d5 janela 14: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=366  | 13:08:35.207] DESPACHO         chamada_golpe_tts-69d5 janela 15 -> nó 3 (tentativa 1)
+[nó 4 | L=369  | 13:08:35.210] RESULTADO        chamada_golpe_tts-69d5 janela 15 <- nó 3: P(sintética)=1.00
+[nó 4 | L=375  | 13:08:35.211] VEREDITO         chamada_golpe_tts-69d5 janela 15: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=380  | 13:08:35.607] DESPACHO         chamada_golpe_tts-69d5 janela 16 -> nó 1 (tentativa 1)
+[nó 4 | L=383  | 13:08:35.610] RESULTADO        chamada_golpe_tts-69d5 janela 16 <- nó 1: P(sintética)=1.00
+[nó 4 | L=388  | 13:08:35.612] VEREDITO         chamada_golpe_tts-69d5 janela 16: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=400  | 13:08:36.207] DESPACHO         chamada_golpe_tts-69d5 janela 17 -> nó 3 (tentativa 1)
+[nó 4 | L=403  | 13:08:36.210] RESULTADO        chamada_golpe_tts-69d5 janela 17 <- nó 3: P(sintética)=1.00
+[nó 4 | L=408  | 13:08:36.212] VEREDITO         chamada_golpe_tts-69d5 janela 17: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=413  | 13:08:36.607] DESPACHO         chamada_golpe_tts-69d5 janela 18 -> nó 1 (tentativa 1)
+[nó 4 | L=416  | 13:08:36.610] RESULTADO        chamada_golpe_tts-69d5 janela 18 <- nó 1: P(sintética)=1.00
+[nó 4 | L=421  | 13:08:36.612] VEREDITO         chamada_golpe_tts-69d5 janela 18: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=433  | 13:08:37.208] DESPACHO         chamada_golpe_tts-69d5 janela 19 -> nó 3 (tentativa 1)
+[nó 4 | L=436  | 13:08:37.212] RESULTADO        chamada_golpe_tts-69d5 janela 19 <- nó 3: P(sintética)=1.00
+[nó 4 | L=442  | 13:08:37.214] VEREDITO         chamada_golpe_tts-69d5 janela 19: risco 1.00 -> ALERTA (réplica: 2/2)
+[nó 4 | L=447  | 13:08:37.608] DESPACHO         chamada_golpe_tts-69d5 janela 20 -> nó 1 (tentativa 1)
+[nó 4 | L=450  | 13:08:37.611] RESULTADO        chamada_golpe_tts-69d5 janela 20 <- nó 1: P(sintética)=1.00
+[nó 4 | L=455  | 13:08:37.613] VEREDITO         chamada_golpe_tts-69d5 janela 20: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=468  | 13:08:38.208] DESPACHO         chamada_golpe_tts-69d5 janela 21 -> nó 3 (tentativa 1)
+[nó 4 | L=471  | 13:08:38.211] RESULTADO        chamada_golpe_tts-69d5 janela 21 <- nó 3: P(sintética)=1.00
+[nó 4 | L=476  | 13:08:38.213] VEREDITO         chamada_golpe_tts-69d5 janela 21: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=481  | 13:08:38.608] DESPACHO         chamada_golpe_tts-69d5 janela 22 -> nó 1 (tentativa 1)
+[nó 4 | L=484  | 13:08:38.615] RESULTADO        chamada_golpe_tts-69d5 janela 22 <- nó 1: P(sintética)=1.00
+[nó 4 | L=489  | 13:08:38.617] VEREDITO         chamada_golpe_tts-69d5 janela 22: risco 1.00 -> ALERTA (réplica: 1/2)
+[nó 4 | L=508  | 13:08:39.070] BERKELEY_RODADA  #3: dispersão antes 6.8 ms; média -1.7 ms; ajustes {1: -2.6 ms, 3: +4.2 ms, 4: -1.7 ms}
+[nó 4 | L=516  | 13:08:39.094] NO_ATIVO         nó 2 respondeu ao heartbeat
+[nó 4 | L=518  | 13:08:39.207] DESPACHO         chamada_golpe_tts-69d5 janela 23 -> nó 2 (tentativa 1)
+[nó 4 | L=521  | 13:08:39.512] RESULTADO        chamada_golpe_tts-69d5 janela 23 <- nó 2: P(sintética)=1.00
+[nó 4 | L=528  | 13:08:39.514] VEREDITO         chamada_golpe_tts-69d5 janela 23: risco 1.00 -> ALERTA (réplica: 2/3)
+[nó 4 | L=532  | 13:08:39.607] DESPACHO         chamada_golpe_tts-69d5 janela 24 -> nó 3 (tentativa 1)
+[nó 4 | L=535  | 13:08:39.611] RESULTADO        chamada_golpe_tts-69d5 janela 24 <- nó 3: P(sintética)=1.00
+[nó 4 | L=540  | 13:08:39.613] VEREDITO         chamada_golpe_tts-69d5 janela 24: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=552  | 13:08:40.208] DESPACHO         chamada_golpe_tts-69d5 janela 25 -> nó 1 (tentativa 1)
+[nó 4 | L=555  | 13:08:40.211] RESULTADO        chamada_golpe_tts-69d5 janela 25 <- nó 1: P(sintética)=1.00
+[nó 4 | L=562  | 13:08:40.213] VEREDITO         chamada_golpe_tts-69d5 janela 25: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=567  | 13:08:40.608] DESPACHO         chamada_golpe_tts-69d5 janela 26 -> nó 2 (tentativa 1)
+[nó 4 | L=570  | 13:08:40.912] RESULTADO        chamada_golpe_tts-69d5 janela 26 <- nó 2: P(sintética)=1.00
+[nó 4 | L=575  | 13:08:40.914] VEREDITO         chamada_golpe_tts-69d5 janela 26: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=586  | 13:08:41.208] DESPACHO         chamada_golpe_tts-69d5 janela 27 -> nó 3 (tentativa 1)
+[nó 4 | L=589  | 13:08:41.212] RESULTADO        chamada_golpe_tts-69d5 janela 27 <- nó 3: P(sintética)=1.00
+[nó 4 | L=596  | 13:08:41.214] VEREDITO         chamada_golpe_tts-69d5 janela 27: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=601  | 13:08:41.608] DESPACHO         chamada_golpe_tts-69d5 janela 28 -> nó 1 (tentativa 1)
+[nó 4 | L=604  | 13:08:41.611] RESULTADO        chamada_golpe_tts-69d5 janela 28 <- nó 1: P(sintética)=1.00
+[nó 4 | L=610  | 13:08:41.613] VEREDITO         chamada_golpe_tts-69d5 janela 28: risco 1.00 -> ALERTA (réplica: 2/3)
+[nó 4 | L=622  | 13:08:42.209] DESPACHO         chamada_golpe_tts-69d5 janela 29 -> nó 2 (tentativa 1)
+[nó 4 | L=625  | 13:08:42.512] RESULTADO        chamada_golpe_tts-69d5 janela 29 <- nó 2: P(sintética)=1.00
+[nó 4 | L=630  | 13:08:42.518] VEREDITO         chamada_golpe_tts-69d5 janela 29: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=634  | 13:08:42.609] DESPACHO         chamada_golpe_tts-69d5 janela 30 -> nó 3 (tentativa 1)
+[nó 4 | L=637  | 13:08:42.612] RESULTADO        chamada_golpe_tts-69d5 janela 30 <- nó 3: P(sintética)=0.99
+[nó 4 | L=642  | 13:08:42.614] VEREDITO         chamada_golpe_tts-69d5 janela 30: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=655  | 13:08:43.210] DESPACHO         chamada_golpe_tts-69d5 janela 31 -> nó 1 (tentativa 1)
+[nó 4 | L=658  | 13:08:43.213] RESULTADO        chamada_golpe_tts-69d5 janela 31 <- nó 1: P(sintética)=1.00
+[nó 4 | L=663  | 13:08:43.215] VEREDITO         chamada_golpe_tts-69d5 janela 31: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=668  | 13:08:43.610] DESPACHO         chamada_golpe_tts-69d5 janela 32 -> nó 2 (tentativa 1)
+[nó 4 | L=671  | 13:08:43.916] RESULTADO        chamada_golpe_tts-69d5 janela 32 <- nó 2: P(sintética)=1.00
+[nó 4 | L=676  | 13:08:43.918] VEREDITO         chamada_golpe_tts-69d5 janela 32: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=698  | 13:08:43.540] BERKELEY_RODADA  #4: dispersão antes 2146.3 ms; média -537.5 ms; ajustes {1: -538.4 ms, 2: +1607.9 ms, 3: -532.0 ms, 4: -537.5 ms}
+[nó 4 | L=706  | 13:08:43.673] DESPACHO         chamada_golpe_tts-69d5 janela 33 -> nó 3 (tentativa 1)
+[nó 4 | L=709  | 13:08:43.675] RESULTADO        chamada_golpe_tts-69d5 janela 33 <- nó 3: P(sintética)=1.00
+[nó 4 | L=714  | 13:08:43.678] VEREDITO         chamada_golpe_tts-69d5 janela 33: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=719  | 13:08:44.073] DESPACHO         chamada_golpe_tts-69d5 janela 34 -> nó 1 (tentativa 1)
+[nó 4 | L=722  | 13:08:44.077] RESULTADO        chamada_golpe_tts-69d5 janela 34 <- nó 1: P(sintética)=1.00
+[nó 4 | L=728  | 13:08:44.079] VEREDITO         chamada_golpe_tts-69d5 janela 34: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=740  | 13:08:44.673] DESPACHO         chamada_golpe_tts-69d5 janela 35 -> nó 2 (tentativa 1)
+[nó 4 | L=743  | 13:08:44.977] RESULTADO        chamada_golpe_tts-69d5 janela 35 <- nó 2: P(sintética)=1.00
+[nó 4 | L=749  | 13:08:44.979] VEREDITO         chamada_golpe_tts-69d5 janela 35: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=753  | 13:08:45.073] DESPACHO         chamada_golpe_tts-69d5 janela 36 -> nó 3 (tentativa 1)
+[nó 4 | L=756  | 13:08:45.076] RESULTADO        chamada_golpe_tts-69d5 janela 36 <- nó 3: P(sintética)=1.00
+[nó 4 | L=763  | 13:08:45.078] VEREDITO         chamada_golpe_tts-69d5 janela 36: risco 1.00 -> ALERTA (réplica: 3/3)
+[nó 4 | L=776  | 13:08:45.674] DESPACHO         chamada_golpe_tts-69d5 janela 37 -> nó 1 (tentativa 1)
+[nó 4 | L=779  | 13:08:45.677] RESULTADO        chamada_golpe_tts-69d5 janela 37 <- nó 1: P(sintética)=1.00
+[nó 4 | L=784  | 13:08:45.678] VEREDITO         chamada_golpe_tts-69d5 janela 37: risco 1.00 -> ALERTA (réplica: 1/3)
+[nó 4 | L=789  | 13:08:46.074] DESPACHO         chamada_golpe_tts-69d5 janela 38 -> nó 2 (tentativa 1)
+[nó 4 | L=792  | 13:08:46.378] RESULTADO        chamada_golpe_tts-69d5 janela 38 <- nó 2: P(sintética)=1.00
+[nó 4 | L=799  | 13:08:46.380] VEREDITO         chamada_golpe_tts-69d5 janela 38: risco 1.00 -> ALERTA (réplica: 2/3)
+[nó 4 | L=806  | 13:08:46.382] CHAMADA_FIM      chamada_golpe_tts-69d5: nível final ALERTA
+[nó 4 | L=841  | 13:08:48.548] BERKELEY_RODADA  #5: dispersão antes 6.4 ms; média -1.0 ms; ajustes {1: -1.9 ms, 2: -1.6 ms, 3: +4.5 ms, 4: -1.0 ms}
+[nó 4 | L=849  | 13:08:49.429] NO_ENCERRADO     desligando

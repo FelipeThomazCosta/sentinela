@@ -1,0 +1,88 @@
+{
+  "experiment": "escala",
+  "cost_ms": 20.0,
+  "model_mode": "espera",
+  "machine": {
+    "cpus": 2,
+    "python": "3.13.18",
+    "system": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39"
+  },
+  "rows": [
+    {
+      "config": "local 1p",
+      "workers": 0,
+      "procs": 1,
+      "windows": 200,
+      "seconds": 4.376500761999978,
+      "throughput": 45.698609660153195
+    },
+    {
+      "config": "local 2p",
+      "workers": 0,
+      "procs": 2,
+      "windows": 200,
+      "seconds": 2.663835772000084,
+      "throughput": 75.07970352460366
+    },
+    {
+      "config": "cluster 1w",
+      "workers": 1,
+      "windows": 952,
+      "seconds": 19.53278133599997,
+      "throughput": 48.73857868082579,
+      "throughput_reps": [
+        48.49212000604947,
+        48.73857868082579,
+        48.954305998227284
+      ]
+    },
+    {
+      "config": "cluster 2w",
+      "workers": 2,
+      "windows": 952,
+      "seconds": 9.802145266999787,
+      "throughput": 97.12159675954133,
+      "throughput_reps": [
+        97.63211914845299,
+        97.01164459730889,
+        97.12159675954133
+      ]
+    },
+    {
+      "config": "cluster 4w",
+      "workers": 4,
+      "windows": 952,
+      "seconds": 5.308371350000016,
+      "throughput": 179.33937496667357,
+      "throughput_reps": [
+        179.33937496667357,
+        180.33130604689396,
+        176.10536954012767
+      ]
+    },
+    {
+      "config": "cluster 6w",
+      "workers": 6,
+      "windows": 952,
+      "seconds": 5.355383210000127,
+      "throughput": 177.76505670450004,
+      "throughput_reps": [
+        190.27011686147927,
+        177.76505670450004,
+        173.15183394890462
+      ]
+    },
+    {
+      "config": "cluster 8w",
+      "workers": 8,
+      "windows": 952,
+      "seconds": 6.29440354999997,
+      "throughput": 151.2454662999808,
+      "throughput_reps": [
+        151.2454662999808,
+        151.11399393435684,
+        156.45360566873435
+      ]
+    }
+  ]
+}

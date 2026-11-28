@@ -1,5 +1,5 @@
 {
-  "call_id": "chamada_mista_theo-a6db",
+  "call_id": "chamada_mista_theo-a3e2",
   "duration_s": 22.0,
   "windows": 43,
   "speech_windows": 43,
@@ -7,28 +7,28 @@
   "final_level": "ALERTA",
   "first_alert_at_s": 10.0,
   "latency_ms": {
-    "p50": 6.801101999940329,
-    "p95": 1610.154387499971,
-    "max": 2667.7625519999992
+    "p50": 7.331314000111888,
+    "p95": 2515.5527165000412,
+    "max": 3567.6439190001474
   },
   "windows_per_worker": {
-    "1": 14,
-    "2": 19,
+    "1": 16,
+    "2": 17,
     "3": 10
   },
   "failovers": [
     {
-      "at": 11.852457406999974,
+      "at": 11.815844377999838,
       "old_leader": 4,
       "code": "UNAVAILABLE",
-      "reconnected_at": 14.647572099999934,
+      "reconnected_at": 15.552165152999805,
       "new_leader": 3
     },
     {
-      "at": 17.6061409859999,
+      "at": 17.604189891999795,
       "old_leader": 3,
       "code": "UNAVAILABLE",
-      "reconnected_at": 17.609179141999903,
+      "reconnected_at": 17.60702497400007,
       "new_leader": 4
     }
   ]

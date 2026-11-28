@@ -1,0 +1,235 @@
+[
+  {
+    "scenario": "normal",
+    "call": "chamada_golpe_clone_theo.wav",
+    "windows": 39,
+    "expected": 39,
+    "final_level": "ALERTA",
+    "first_alert_s": 2.5,
+    "regressions_after_alert": 0,
+    "levels": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "reference": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 0,
+    "failover_s": [],
+    "lat_p50": 7.211476000065886,
+    "lat_p95": 9.876907600028062,
+    "max_term": 1,
+    "events": {
+      "ANTI_ENTROPIA": 1,
+      "ELEICAO_INICIO": 1
+    }
+  },
+  {
+    "scenario": "queda_lider",
+    "call": "chamada_mista_theo.wav",
+    "windows": 43,
+    "expected": 43,
+    "final_level": "ALERTA",
+    "first_alert_s": 10.0,
+    "regressions_after_alert": 2,
+    "levels": "NSNNNNNNNNNNNNNSSSASSAAAAAAAAAAAAAAAAAAAAAA",
+    "reference": "NSNNNNNNNNNNNNNSSSASSAAAAAAAAAAAAAAAAAAAAAA",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 2,
+    "failover_s": [
+      3.7363207749999674,
+      0.0028350820002742694
+    ],
+    "lat_p50": 7.331314000111888,
+    "lat_p95": 2515.5527165000412,
+    "max_term": 3,
+    "events": {
+      "FALHA_LIDER": 2,
+      "LIDER_ANTIGO": 3,
+      "ANTI_ENTROPIA": 3,
+      "ELEICAO_INICIO": 6
+    }
+  },
+  {
+    "scenario": "queda_lider_sem_replica",
+    "call": "chamada_mista_theo.wav",
+    "windows": 43,
+    "expected": 43,
+    "final_level": "ALERTA",
+    "first_alert_s": 10.0,
+    "regressions_after_alert": 8,
+    "levels": "NSNNNNNNNNNNNNNSSSASSANNNAAAAAAAANSSAAAAAAA",
+    "reference": "NSNNNNNNNNNNNNNSSSASSAAAAAAAAAAAAAAAAAAAAAA",
+    "divergences": 6,
+    "divergent_windows": [
+      22,
+      23,
+      24,
+      33,
+      34,
+      35
+    ],
+    "failovers": 2,
+    "failover_s": [
+      3.7484423339997193,
+      0.00326584799995544
+    ],
+    "lat_p50": 5.379536999953416,
+    "lat_p95": 2561.953886399805,
+    "max_term": 3,
+    "events": {
+      "FALHA_LIDER": 2,
+      "LIDER_ANTIGO": 3,
+      "ELEICAO_INICIO": 6
+    }
+  },
+  {
+    "scenario": "queda_cascata",
+    "call": "chamada_golpe_clone_theo.wav",
+    "windows": 39,
+    "expected": 39,
+    "final_level": "ALERTA",
+    "first_alert_s": 2.5,
+    "regressions_after_alert": 0,
+    "levels": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "reference": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 2,
+    "failover_s": [
+      3.744596607999938,
+      3.716373324000415
+    ],
+    "lat_p50": 7.9767329998503556,
+    "lat_p95": 3033.6449506996823,
+    "max_term": 3,
+    "events": {
+      "FALHA_LIDER": 2,
+      "ANTI_ENTROPIA": 3,
+      "ELEICAO_INICIO": 8
+    }
+  },
+  {
+    "scenario": "queda_worker",
+    "call": "chamada_golpe_tts.wav",
+    "windows": 39,
+    "expected": 39,
+    "final_level": "ALERTA",
+    "first_alert_s": 2.5,
+    "regressions_after_alert": 0,
+    "levels": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "reference": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 0,
+    "failover_s": [],
+    "lat_p50": 7.051387000046816,
+    "lat_p95": 309.81117749997793,
+    "max_term": 1,
+    "events": {
+      "FALHA_WORKER": 1,
+      "ANTI_ENTROPIA": 1,
+      "ELEICAO_INICIO": 2
+    }
+  },
+  {
+    "scenario": "worker_lento",
+    "call": "chamada_legitima_yweweler.wav",
+    "windows": 39,
+    "expected": 39,
+    "final_level": "NORMAL",
+    "first_alert_s": null,
+    "regressions_after_alert": 0,
+    "levels": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "reference": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 0,
+    "failover_s": [],
+    "lat_p50": 7.1772539999983564,
+    "lat_p95": 2010.4560521998792,
+    "max_term": 1,
+    "events": {
+      "FALHA_WORKER": 3,
+      "QUARENTENA": 3,
+      "ANTI_ENTROPIA": 1,
+      "ELEICAO_INICIO": 3
+    }
+  },
+  {
+    "scenario": "rede_com_perda",
+    "call": "chamada_golpe_clone_theo.wav",
+    "windows": 39,
+    "expected": 39,
+    "final_level": "ALERTA",
+    "first_alert_s": 2.5,
+    "regressions_after_alert": 0,
+    "levels": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "reference": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 0,
+    "failover_s": [],
+    "lat_p50": 6.860948999928951,
+    "lat_p95": 10.230329000023632,
+    "max_term": 1,
+    "events": {
+      "FALHA_WORKER": 5,
+      "PROCESSO_LOCAL": 1,
+      "MENSAGEM_DESCARTADA": 40,
+      "ANTI_ENTROPIA": 1,
+      "ELEICAO_INICIO": 4
+    }
+  },
+  {
+    "scenario": "particao",
+    "call": "chamada_golpe_clone_theo.wav",
+    "windows": 39,
+    "expected": 39,
+    "final_level": "ALERTA",
+    "first_alert_s": 2.5,
+    "regressions_after_alert": 0,
+    "levels": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "reference": "NSSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 1,
+    "failover_s": [
+      0.002333184000235633
+    ],
+    "lat_p50": 6.465408000167372,
+    "lat_p95": 10.133063499870334,
+    "max_term": 3,
+    "events": {
+      "FALHA_LIDER": 1,
+      "FALHA_WORKER": 3,
+      "PROCESSO_LOCAL": 15,
+      "MENSAGEM_DESCARTADA": 7,
+      "FALHA_INJETADA": 1,
+      "LIDER_ANTIGO": 2,
+      "ANTI_ENTROPIA": 3,
+      "JANELA_DA_REPLICA": 1,
+      "ELEICAO_INICIO": 5
+    }
+  },
+  {
+    "scenario": "relogios",
+    "call": "chamada_golpe_clone_yweweler.wav",
+    "windows": 39,
+    "expected": 39,
+    "final_level": "SUSPEITA",
+    "first_alert_s": 5.0,
+    "regressions_after_alert": 13,
+    "levels": "NSSSSSSSASSSSSSSSSAAAAAAAAAAAASAAAAASSS",
+    "reference": "NSSSSSSSASSSSSSSSSAAAAAAAAAAAASAAAAASSS",
+    "divergences": 0,
+    "divergent_windows": [],
+    "failovers": 0,
+    "failover_s": [],
+    "lat_p50": 7.606333000239829,
+    "lat_p95": 10.12638000001971,
+    "max_term": 1,
+    "events": {
+      "ANTI_ENTROPIA": 1,
+      "ELEICAO_INICIO": 1
+    }
+  }
+]
