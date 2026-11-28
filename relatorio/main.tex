@@ -1,0 +1,326 @@
+% =============================================================================
+%  Relatório final (Entrega 2) — Computação Distribuída — PUC Minas, 2026.2
+%  Modelo oficial: SBC Conferences Template (sbc-template.sty, sbc.bst, caption2.sty).
+%  Limite: 6 páginas. Figuras geradas por tools/make_figures.py a partir dos logs reais;
+%  números das tabelas em experimentos/resumo_falhas.json e experimentos/desempenho/*.json.
+%  Compilar: pdflatex main && bibtex main && pdflatex main && pdflatex main
+% =============================================================================
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,array}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+
+% Endereço do repositório do grupo (troque aqui, num lugar só)
+\newcommand{\repositorio}{\url{https://github.com/USUARIO/sentinela}}
+
+\sloppy
+
+\title{Sentinela: detecção distribuída de voz sintética\\em chamadas telefônicas em tempo real}
+
+\author{Felipe Thomaz\inst{1}, Raphael Rezende\inst{1}, Yuri Martins\inst{1}}
+
+\address{Instituto de Ciências Exatas e Informática -- Pontifícia Universidade Católica de Minas Gerais\\
+  Belo Horizonte -- MG -- Brasil
+  \email{felipe1430382@pucminas.edu.br, raphael.reis.1362404@sga.pucminas.br,}\\
+  {\footnotesize\texttt{yurimartinsdes@gmail.com}}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Voice-cloning scams require a decision while the victim is still on the line. In Sentinela, a
+leader splits each call into 1-second windows analyzed in parallel by workers running a synthetic
+speech detector, using gRPC, Bully election and Berkeley and Lamport clocks. The final version adds
+fault injection and primary-backup replication of the call state, fenced by leader terms. In nine
+fault scenarios no window was lost and every verdict matched a fault-free reference; without
+replication, 6 verdicts were wrong. Emulating independent machines, four workers analyzed 3.9
+times more windows per second than a single machine.
+\end{abstract}
+
+\begin{resumo}
+Golpes com voz clonada exigem uma decisão enquanto a vítima ainda está na linha. No Sentinela, um
+líder divide cada chamada em janelas de 1\,s analisadas em paralelo por nós com um detector de voz
+sintética, usando gRPC, eleição pelo Valentão e relógios de Berkeley e Lamport. A versão final
+acrescenta injeção de falhas e replicação primário-backup do estado das chamadas, protegida por
+mandatos. Em nove cenários de falha nenhuma janela foi perdida e todos os vereditos coincidiram com
+uma referência sem falhas; sem réplicas, 6 vereditos saíram errados. Emulando máquinas
+independentes, quatro workers analisaram 3,9 vezes mais janelas por segundo que uma máquina única.
+\end{resumo}
+
+% -----------------------------------------------------------------------------
+\section{Introdução}
+
+No golpe da voz clonada, poucos segundos de áudio bastam para imitar a voz de um parente pedindo
+uma transferência urgente, e o aviso só é útil se sair \emph{durante} a ligação. Detectar a voz
+sintética é o tema do TCC do grupo \cite{wang2020asvspoof}; este trabalho trata do sistema em volta
+do detector. Um banco ou operadora acompanha milhares de chamadas ao mesmo tempo, cada uma gera
+duas janelas de análise por segundo e cada janela pode ir para qualquer máquina. Daí vêm os
+requisitos: latência baixa, não perder a chamada quando uma máquina falha e ordenar eventos de
+máquinas diferentes. A Entrega~1 implementou RPC, eleição de líder e relógios físicos e lógicos;
+esta versão acrescenta tratamento de falhas, controle de réplicas e análise de desempenho. Código,
+logs e instruções de execução estão em \repositorio.
+
+% -----------------------------------------------------------------------------
+\section{Arquitetura do sistema}
+
+Todos os nós executam o mesmo programa, com seis serviços gRPC na mesma porta, e o papel de cada
+um é decidido em execução pela eleição (Figura~\ref{fig:arq}). A central telefônica envia pedaços
+de 200\,ms por \emph{streaming} bidirecional. O líder monta janelas de 1\,s com salto de 0,5\,s e
+entrega cada uma ao worker com menos tarefas em andamento. O worker executa o detector (LFCC e um
+MLP, cerca de 1\,ms por janela \cite{sahidullah2015comparison}) e devolve $P$(sintética).
+O líder calcula o risco (média das últimas 8 janelas com fala) e responde NORMAL, SUSPEITA ou
+ALERTA; também envia \emph{heartbeats}, coordena o Berkeley e replica o estado das chamadas
+(Tabela~\ref{tab:msgs}).
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}[font=\footnotesize\sffamily, >={Stealth[length=2mm]},
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=8mm, inner sep=3pt},
+  lbl/.style={font=\scriptsize\sffamily, align=center}]
+  \node[box, minimum width=18mm] (cen) {Central\\telefônica};
+  \node[box, fill=blue!6, minimum width=34mm, right=20mm of cen] (lid)
+    {\textbf{Nó líder} (maior id vivo)\\coordena as janelas\\agrega o risco (primário)\\\emph{time daemon} (Berkeley)};
+  \node[box, minimum width=30mm, right=24mm of lid, yshift=10mm] (w1) {Nó 1: worker + réplica};
+  \node[box, minimum width=30mm, right=24mm of lid] (w2) {Nó 2: worker + réplica};
+  \node[box, minimum width=30mm, right=24mm of lid, yshift=-10mm] (w3) {Nó 3: worker + réplica};
+  \draw[->] ([yshift=2mm]cen.east) -- node[lbl, above]{AudioChunk\\200 ms} ([yshift=2mm]lid.west);
+  \draw[<-] ([yshift=-2mm]cen.east) -- node[lbl, below]{Verdict\\a cada 0,5 s} ([yshift=-2mm]lid.west);
+  \draw[<->] (lid.east) -- (w1.west);
+  \draw[<->] (lid.east) -- (w2.west);
+  \draw[<->] (lid.east) -- (w3.west);
+  \node[lbl, fill=white, inner sep=1pt] at ($(lid.east)!0.55!(w2.west)$) {WindowTask\\Result\\Replicate};
+  \node[lbl, anchor=north] (ctl) at ($(lid.south |- w3.south)+(16mm,-2mm)$)
+    {controle: Heartbeat (1\,s) \textbullet{} Election/Coordinator (Bully) \textbullet{}
+     GetTime/AdjustTime (Berkeley) \textbullet{} PullState (novo líder)\\
+     toda mensagem leva Header\{sender\_id, lamport, phys\_ts\}; tarefas e réplicas levam o \textbf{mandato}};
+  \draw[dashed, gray] (lid.south) -- (lid.south |- ctl.north);
+\end{tikzpicture}
+\caption{Arquitetura com 4 nós (o nó 4 é o líder). Se o líder cair, outro nó assume com o estado
+das chamadas que já recebeu por réplica.}
+\label{fig:arq}
+\end{figure}
+
+\begin{table}[tb]
+\centering
+\caption{Principais mensagens gRPC (\texttt{proto/sentinela.proto}); as de controle estão na
+Figura~\ref{fig:arq}. Em negrito, as da Entrega~2.}
+\label{tab:msgs}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Mensagem & Quem $\rightarrow$ quem & Conteúdo principal & Requisito \\
+\midrule
+AudioChunk / Verdict & central $\leftrightarrow$ líder & 200\,ms de PCM / janela, risco, nível & RPC (stream) \\
+WindowTask / WindowResult & líder $\leftrightarrow$ worker & 1\,s de PCM, \textbf{mandato} / $P$, tempos & RPC \\
+Heartbeat / CoordinatorAck & líder $\leftrightarrow$ todos & mandato, vivos / \textbf{aceito}, maior mandato & falhas \\
+\textbf{Replicate / ReplicateAck} & líder $\rightarrow$ todos & mandato, janelas, alerta / aceito & réplicas \\
+\textbf{PullState / StateSnapshot} & novo líder $\rightarrow$ todos & --- / estado das chamadas & réplicas \\
+\textbf{Fault.Inject} & ferramenta $\rightarrow$ nó & taxa de perda, isolamento & testes \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% -----------------------------------------------------------------------------
+\section{Implementação dos requisitos}
+\subsection{Comunicação por RPC (gRPC)}
+
+O contrato único em \texttt{.proto} define os serviços CallAnalysis, Worker, Cluster, Clock,
+Replica e Fault; os algoritmos foram escritos à mão e o gRPC \cite{grpc} só transporta as
+mensagens. Ele foi escolhido pela tipagem forte, pelo \emph{streaming} bidirecional e pelo
+\emph{deadline} por chamada, base da detecção de falhas.
+
+\subsection{Eleição de líder: algoritmo do Valentão (Bully) com mandatos}
+
+O líder é o maior id vivo \cite{garciamolina1982elections}. Quem fica 3\,s sem \emph{heartbeat}
+envia ELECTION aos ids maiores; sem resposta em 1\,s, declara-se líder e anuncia COORDINATOR com
+um \emph{mandato} maior que todos os que conhece. Na Entrega~2 o mandato virou uma
+\emph{fencing token}, como o \emph{term} do Raft \cite{ongaro2014raft}: um nó recusa anúncio de
+mandato menor, ou de mesmo mandato com outro líder; quem descobre um mandato maior deixa o cargo;
+e workers recusam tarefas de mandato vencido.
+
+\subsection{Relógios físicos (Berkeley) e lógicos (Lamport)}
+
+Cada nó simula um relógio com deslocamento e deriva próprios, já que processos da mesma máquina
+compartilham o relógio do SO. A cada 5\,s o líder lê os relógios compensando metade do RTT,
+calcula a média tolerante a falhas e envia a cada nó o \emph{ajuste}, não a hora
+\cite{gusella1989tempo}; ajustes abaixo de 128\,ms são aplicados aos poucos, para o relógio nunca
+voltar \cite{rfc5905}. No experimento \texttt{relogios}, a dispersão caiu de 42,6\,s para cerca de
+13\,ms antes de cada rodada seguinte. Para ordenar eventos, cada envio ou evento local faz
+$L \leftarrow L+1$ e cada recebimento faz $L \leftarrow \max(L, L_{msg})+1$
+\cite{lamport1978time}; o valor viaja no \texttt{Header} e ordena o log de auditoria. Nos nove
+cenários conferimos 1.051 pares envio$\rightarrow$recebimento: pelo relógio físico, 21,7\% dos
+pares entre nós já sincronizados ficaram invertidos (50,3\% antes da 1ª rodada; 80,2\% com a
+central, fora do Berkeley), porque o erro residual supera o tempo de rede local. Por Lamport,
+nenhuma inversão: Berkeley serve para medir duração e Lamport, para ordenar.
+
+\subsection{Controle de réplicas}
+\label{sec:replicas}
+
+Na Entrega~1, o histórico da chamada vivia só no líder: quando ele caía, o novo líder recomeçava o
+risco do zero. Agora usamos replicação primário-backup \cite{budhiraja1993primary}: o líder é o
+primário e os outros nós vivos são backups. O estado replicado é, por chamada, o conjunto das
+janelas já decididas (índice, fala, $P$, worker) e o indicador de ALERTA já emitido; o áudio não,
+porque a central guarda o que ainda não teve veredito e o reenvia. Depois de cada janela e \emph{antes} de
+responder à central, o líder envia Replicate e espera a primeira confirmação por até 300\,ms. Se o
+prazo estoura, responde mesmo assim e registra o evento, preferindo a disponibilidade à
+consistência \cite{gilbert2002cap}. Três decisões tornam a recuperação exata:
+\begin{itemize}
+\item \textbf{Fusão sem conflito:} o estado só cresce (união de janelas e ``ou'' do alerta). A fusão
+é idempotente, comutativa e associativa, como num CRDT \cite{shapiro2011crdt}, e réplicas
+duplicadas, atrasadas ou fora de ordem não causam erro.
+\item \textbf{Risco determinístico:} o risco da janela $i$ usa só janelas de índice $\le i$. Qualquer
+líder com essas janelas devolve o mesmo veredito, sem reprocessá-las.
+\item \textbf{Proteção por mandato:} um backup recusa escritas de mandato antigo e responde com o
+atual, o que faz o líder deposto deixar o cargo.
+\end{itemize}
+Ao assumir, o novo líder executa \emph{anti-entropia}: pede o estado de todos (PullState), funde e
+devolve a fusão, atualizando também quem volta de uma queda.
+
+% -----------------------------------------------------------------------------
+\section{Tratamento de falhas e testes}
+\label{sec:falhas}
+
+\textbf{Métodos.} Queda do líder: 3\,s sem \emph{heartbeat}, eleição, réplicas e reconexão da
+central, que reenvia o áudio guardado. Queda de worker: \emph{deadline} de 2\,s por janela, reenvio
+a outro worker e, após 3 falhas, processamento no próprio líder. Worker lento: quarentena
+exponencial (2, 4 e 8\,s). Perda de mensagens: operações idempotentes e repetidas. Partição: os
+mandatos da Seção~\ref{sec:replicas}.
+\textbf{Injeção.} Quedas são SIGKILL no processo. Perda e partição são injetadas por
+\emph{interceptors} que descartam uma fração das mensagens vindas de outros nós ou isolam o nó dos
+demais, mantendo só o enlace com a central. O comando é enviado em execução pelo RPC Fault.Inject
+(\texttt{python -m sentinela.faults --node 4 --isolate 7}).
+\textbf{Testes.} Cada cenário é um roteiro automático (\texttt{tools/run\_scenario.py}) que sobe o
+cluster, toca uma chamada real e injeta a falha no instante marcado. Cada veredito é comparado com
+um \emph{gabarito}: o mesmo áudio processado numa máquina só, sem falhas. Como o risco é
+determinístico, um sistema que não perde estado reproduz o gabarito janela a janela
+(Tabela~\ref{tab:falhas}). Há ainda 10 testes unitários, como a fusão em todas as ordens.
+
+\begin{table}[tb]
+\centering
+\caption{Cenários de falha. Jan.: vereditos recebidos / janelas do áudio. Div.: vereditos
+diferentes do gabarito. p95: latência do veredito (ms).}
+\label{tab:falhas}
+\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{47mm}>{\raggedright\arraybackslash}p{75mm}rrr@{}}
+\toprule
+Cenário e falha injetada & Reação observada nos logs & Jan. & Div. & p95 \\
+\midrule
+\texttt{normal}: nenhuma & referência; ALERTA aos 2,5\,s & 39/39 & 0 & 10 \\
+\texttt{queda\_lider}: nó 4 morto aos 11,8\,s, religado aos 17\,s & nó 3 assume em 3,7\,s com 22 janelas e o ALERTA; nó 4 volta, corrige o mandato e recupera 33 janelas & 43/43 & 0 & 2516 \\
+\texttt{queda\_lider\_sem\_replica}: o mesmo, sem réplicas & líderes novos sem histórico: NORMAL no meio do golpe e ALERTA emitido 3 vezes & 43/43 & 6 & 2562 \\
+\texttt{queda\_cascata}: líder 4 aos 5,8\,s e líder 3 aos 12,8\,s & nós 3 e 2 assumem em sequência, com 10 e 24 janelas recuperadas & 39/39 & 0 & 3034 \\
+\texttt{queda\_worker}: worker ocupado morto aos 5,6\,s & janela reenviada a outro worker & 39/39 & 0 & 310 \\
+\texttt{worker\_lento}: nó 1 com 2,5\,s por janela & 3 prazos estourados; quarentena de 2, 4 e 8\,s & 39/39 & 0 & 2010 \\
+\texttt{rede\_com\_perda}: 20\% de perda nos nós 1 a 3 & 40 mensagens perdidas; 5 janelas reenviadas, 1 processada pelo líder & 39/39 & 0 & 10 \\
+\texttt{particao}: líder isolado por 7\,s & nó 4 processa 15 janelas sozinho; a maioria elege o nó 3 (mandato 2); na volta, o nó 4 passa ao mandato 3 & 39/39 & 0 & 10 \\
+\texttt{relogios}: até 40\,s de diferença & Berkeley corrige até o nó fora da média & 39/39 & 0 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_replicas.pdf}
+\caption{Nível devolvido à central em cada janela da chamada mista (voz humana e depois o clone)
+quando o líder 4 cai, com e sem controle de réplicas.}
+\label{fig:replicas}
+\end{figure}
+
+Com réplicas, nenhuma janela foi perdida e todos os vereditos coincidiram com o gabarito. Cada
+troca de líder levou cerca de 3,7\,s (3\,s sem \emph{heartbeat} mais a eleição), o que explica o
+p95 alto nos cenários de queda. Sem réplicas, o mesmo roteiro produziu 6 vereditos errados
+(Figura~\ref{fig:replicas}). Na partição houve dois líderes: o nó 4 isolado continuou atendendo a
+central e a maioria elegeu o nó 3. Na volta, o nó 4 adotou o mandato mais novo e reconciliou o
+estado por anti-entropia; como a fusão não tem conflitos, nenhum veredito divergiu.
+
+% -----------------------------------------------------------------------------
+\section{Análise de desempenho}
+
+\textbf{Metodologia.} Medimos a vazão (janelas por segundo) com a fila sempre cheia: 8 a 24
+chamadas simultâneas, aceleradas de 40 a 60 vezes. A máquina única roda o mesmo detector sem rede,
+com 1 ou 2 processos; o cluster tem 1 líder e $N$ workers, com gRPC e réplicas síncronas. Cada
+configuração foi repetida 3 vezes (mediana e faixa na Figura~\ref{fig:desempenho}). Para
+representar o modelo do TCC, cada janela custa 20\,ms a mais. Como a máquina tem só 2
+núcleos, o custo foi emulado de duas formas: (a)~como espera, uma inferência por vez, como se cada
+worker fosse uma máquina com processador próprio; e (b)~como CPU, com todos disputando os 2 núcleos.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_desempenho.pdf}
+\caption{Vazão da máquina única (linhas pontilhadas) e do cluster com $N$ workers.}
+\label{fig:desempenho}
+\end{figure}
+
+\textbf{Resultados.} Com máquinas independentes, a vazão dobrou de 1 para 2 workers e chegou a 179
+janelas/s com 4, 3,9 vezes a máquina única (46): cerca de 90 chamadas em tempo real contra 23. Com
+6 e 8 workers parou de crescer, limitada pela parte serial, o coordenador \cite{amdahl1967validity}. Com custo zero, a máquina única analisa
+1.174 janelas/s e o cluster, 295, ou 3,4\,ms por janela contra 0,85\,ms: receber, despachar,
+replicar e responder pela rede é o preço da distribuição. Com 8 workers, 9 processos disputam 2
+núcleos com o coordenador e a vazão cai. Em (b), o cluster satura em 2 workers (72) e perde para 2
+processos locais (80): distribuir só compensa quando cada worker traz um processador novo. Já as
+réplicas síncronas (Tabela~\ref{tab:replicacao}) somam só 2,8\,ms à mediana, diante de 500\,ms
+entre vereditos.
+
+\begin{table}[tb]
+\centering
+\caption{Latência do veredito por modo de replicação (4 chamadas em tempo real, 3 workers).}
+\label{tab:replicacao}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Modo de replicação & Desligada & Assíncrona & Síncrona, $k=1$ & Síncrona, todos \\
+\midrule
+Latência, mediana (ms) & 9,9 & 11,4 & 12,7 & 14,8 \\
+Latência, p95 (ms) & 17,4 & 18,5 & 17,8 & 22,4 \\
+Espera pela réplica, mediana (ms) & 0,02 & 0,06 & 3,4 & 5,4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% -----------------------------------------------------------------------------
+\section{Desafios e problemas encontrados}
+
+Na Entrega~1: a central reconectava em laço no líder recém-caído, o líder que voltava ignorava o
+mandato atual, o worker lento voltava a receber janelas e o relógio podia andar para trás
+(resolvidos com confirmação, CoordinatorAck, quarentena e \emph{slew}). Na Entrega~2:
+(1)~na partição, o mandato chegou a 25, por \emph{heartbeats} de ex-líder com mandato
+novo, dois líderes no mesmo mandato, nós recusando o próprio anúncio e respostas ``sem líder''
+contadas como mandato; corrigidas as causas, o maior mandato passou a ser 3;
+(2)~o primeiro teste sem réplicas ainda recuperava o estado do ex-líder vivo pela anti-entropia, o
+que escondia a perda; a anti-entropia agora é desligada nesse modo; (3)~com só 2 núcleos, medir o
+cluster misturava o efeito da distribuição com o limite do hardware, daí as duas emulações.
+
+% -----------------------------------------------------------------------------
+\section{Conclusão e melhorias futuras}
+
+O Sentinela implementa RPC, eleição de líder, relógios físicos e lógicos, tratamento de falhas,
+controle de réplicas e análise de desempenho. Mandatos, fusão sem conflito e risco determinístico
+permitem que qualquer líder retome uma chamada de onde o anterior parou, inclusive após uma
+partição, e o sistema escala com o número de máquinas até o limite do coordenador. Como
+melhorias: (1)~usar o modelo do TCC; (2)~dividir as chamadas entre vários coordenadores por
+\emph{hash} do id, removendo o gargalo serial; (3)~exigir confirmação da maioria nas escritas
+\cite{ongaro2014raft}; (4)~reduzir os 3,7\,s de troca com detecção de falhas adaptativa; e
+(5)~medir numa rede local com várias máquinas e TLS mútuo.
+
+% -----------------------------------------------------------------------------
+\section{Papel de cada integrante}
+
+\textbf{Felipe Thomaz:} arquitetura, contrato gRPC, central telefônica, coordenador de janelas,
+detector (ponte com o TCC) e análise de desempenho.
+\textbf{Raphael Rezende:} eleição Bully com mandatos, \emph{heartbeat}, tratamento e injeção de
+falhas e cenários de teste.
+\textbf{Yuri Martins:} relógio simulado, Berkeley, Lamport, análise causal dos logs e controle de
+réplicas.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}
