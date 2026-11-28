@@ -7,6 +7,7 @@ import numpy as np
 from sentinela.clocks import STEP_THRESHOLD, LamportClock, PhysicalClock
 from sentinela.config import Params
 from sentinela.coordinator import CallSession
+from sentinela.replication import ReplicaStore
 
 
 class TestLamport(unittest.TestCase):
@@ -44,20 +45,20 @@ class TestJanelas(unittest.TestCase):
         return (np.arange(1600, dtype="<i2") + seq).tobytes()
 
     def test_janelas_de_1s_com_salto_de_meio_segundo(self):
-        s = CallSession("c", 8000, self.p)
+        s = CallSession("c", 8000, self.p, ReplicaStore())
         wins = [w for seq in range(10) for w in s.add_chunk(seq, self.chunk(seq))]   # 2 s de áudio
         self.assertEqual([idx for idx, _, _ in wins], [0, 1, 2])   # [0-1 s], [0,5-1,5 s], [1-2 s]
         self.assertTrue(all(len(pcm) == 8000 * 2 for _, pcm, _ in wins))
         self.assertEqual(wins[0][2], 4)             # janela 0 termina no pedaço 4
 
     def test_reenvio_duplicado_e_ignorado(self):
-        s = CallSession("c", 8000, self.p)
+        s = CallSession("c", 8000, self.p, ReplicaStore())
         for seq in range(6):
             s.add_chunk(seq, self.chunk(seq))
         self.assertEqual(s.add_chunk(3, self.chunk(3)), [])
 
     def test_retomada_no_meio_da_chamada(self):
-        s = CallSession("c", 8000, self.p)          # novo líder recebe a partir do pedaço 30 (6 s)
+        s = CallSession("c", 8000, self.p, ReplicaStore())          # novo líder recebe a partir do pedaço 30 (6 s)
         wins = [w for seq in range(30, 36) for w in s.add_chunk(seq, self.chunk(seq))]
         self.assertEqual(wins[0][0], 12)            # índice absoluto: 6 s / 0,5 s
 

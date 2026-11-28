@@ -1,0 +1,7 @@
+Lamport   nó  evento               relógio físico do nó
+    533    3  DESPACHO                   1795880916.849
+    534    1  TAREFA_RECEBIDA            1795880916.863
+    535    1  RESULTADO_ENVIADO          1795880916.865
+    558    3  RESULTADO                  1795880916.862
+    583    3  VEREDITO                   1795880916.872
+    584    0  VEREDITO_RECEBIDO          1795880916.836

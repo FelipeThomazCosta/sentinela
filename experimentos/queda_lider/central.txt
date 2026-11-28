@@ -1,0 +1,58 @@
+Chamada chamada_mista_theo-a6db (22.0 s) — enviando em tempo real...
+[central | L=1    | 12:47:29.782] CHAMADA_INICIO   chamada_mista_theo-a6db: 22.0 s de áudio
+[central | L=43   | 12:47:29.792] CONECTADO        líder: nó 4 (127.0.0.1:50104)
+  [  1.0 s] janela   0 | nó 2 (líder 4) | P=0.78   | risco 0.78 ████████·· | NORMAL   | latência    11 ms
+  [  1.5 s] janela   1 | nó 3 (líder 4) | P=0.36   | risco 0.57 ██████···· | SUSPEITA | latência     7 ms
+  [  2.0 s] janela   2 | nó 1 (líder 4) | P=0.00   | risco 0.38 ████······ | NORMAL   | latência     7 ms
+  [  2.5 s] janela   3 | nó 2 (líder 4) | P=0.01   | risco 0.29 ███······· | NORMAL   | latência     7 ms
+  [  3.0 s] janela   4 | nó 3 (líder 4) | P=0.50   | risco 0.33 ███······· | NORMAL   | latência     6 ms
+  [  3.5 s] janela   5 | nó 1 (líder 4) | P=0.08   | risco 0.29 ███······· | NORMAL   | latência     6 ms
+  [  4.0 s] janela   6 | nó 2 (líder 4) | P=0.14   | risco 0.27 ███······· | NORMAL   | latência     6 ms
+  [  4.5 s] janela   7 | nó 3 (líder 4) | P=0.32   | risco 0.28 ███······· | NORMAL   | latência     6 ms
+  [  5.0 s] janela   8 | nó 1 (líder 4) | P=0.98   | risco 0.30 ███······· | NORMAL   | latência     6 ms
+  [  5.5 s] janela   9 | nó 2 (líder 4) | P=0.13   | risco 0.27 ███······· | NORMAL   | latência     6 ms
+  [  6.0 s] janela  10 | nó 3 (líder 4) | P=0.03   | risco 0.27 ███······· | NORMAL   | latência     7 ms
+  [  6.5 s] janela  11 | nó 1 (líder 4) | P=0.98   | risco 0.40 ████······ | NORMAL   | latência     5 ms
+  [  7.0 s] janela  12 | nó 2 (líder 4) | P=0.99   | risco 0.46 █████····· | NORMAL   | latência     6 ms
+  [  7.5 s] janela  13 | nó 3 (líder 4) | P=0.20   | risco 0.47 █████····· | NORMAL   | latência     6 ms
+  [  8.0 s] janela  14 | nó 1 (líder 4) | P=0.00   | risco 0.45 █████····· | NORMAL   | latência     6 ms
+  [  8.5 s] janela  15 | nó 2 (líder 4) | P=0.99   | risco 0.54 █████····· | SUSPEITA | latência     6 ms
+  [  9.0 s] janela  16 | nó 3 (líder 4) | P=1.00   | risco 0.54 █████····· | SUSPEITA | latência     8 ms
+  [  9.5 s] janela  17 | nó 1 (líder 4) | P=0.86   | risco 0.63 ██████···· | SUSPEITA | latência     8 ms
+  [ 10.0 s] janela  18 | nó 2 (líder 4) | P=0.90   | risco 0.74 ███████··· | ALERTA   | latência    11 ms
+  [ 10.5 s] janela  19 | nó 3 (líder 4) | P=0.57   | risco 0.69 ███████··· | SUSPEITA | latência     6 ms
+  [ 11.0 s] janela  20 | nó 1 (líder 4) | P=1.00   | risco 0.69 ███████··· | SUSPEITA | latência     6 ms
+  [ 11.5 s] janela  21 | nó 2 (líder 4) | P=1.00   | risco 0.79 ████████·· | ALERTA   | latência     6 ms
+[central | L=493  | 12:47:41.635] FALHA_LIDER      conexão com o líder 4 perdida (UNAVAILABLE: Stream removed (Socket closed)) aos 11.9 s da chamada
+[central | L=679  | 12:47:44.430] RECONECTADO      novo líder: nó 3 após 2.8 s; reenviando a partir do pedaço 55
+  [ 12.0 s] janela  22 | nó 2 (líder 3) | P=1.00   | risco 0.91 █████████· | ALERTA   | latência  2668 ms
+  [ 13.5 s] janela  25 | nó 1 (líder 3) | P=1.00   | risco 0.92 █████████· | ALERTA   | latência  1069 ms
+  [ 13.0 s] janela  24 | nó 2 (líder 3) | P=1.00   | risco 0.92 █████████· | ALERTA   | latência  1670 ms
+  [ 14.0 s] janela  26 | nó 2 (líder 3) | P=1.00   | risco 0.95 █████████· | ALERTA   | latência   670 ms
+  [ 12.5 s] janela  23 | nó 1 (líder 3) | P=1.00   | risco 0.92 █████████· | ALERTA   | latência  2071 ms
+  [ 14.5 s] janela  27 | nó 2 (líder 3) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência    72 ms
+  [ 15.0 s] janela  28 | nó 2 (líder 3) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
+  [ 15.5 s] janela  29 | nó 1 (líder 3) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 16.0 s] janela  30 | nó 2 (líder 3) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 16.5 s] janela  31 | nó 1 (líder 3) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
+  [ 17.0 s] janela  32 | nó 2 (líder 3) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência    12 ms
+[central | L=823  | 12:47:47.388] FALHA_LIDER      conexão com o líder 3 perdida (UNAVAILABLE: liderança mudou; reconecte ao novo líder) aos 17.6 s da chamada
+[central | L=878  | 12:47:47.391] RECONECTADO      novo líder: nó 4 após 0.0 s; reenviando a partir do pedaço 82
+  [ 17.5 s] janela  33 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência    19 ms
+  [ 18.0 s] janela  34 | nó 3 (líder 4) | P=0.99   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 18.5 s] janela  35 | nó 1 (líder 4) | P=0.98   | risco 1.00 ██████████ | ALERTA   | latência     8 ms
+  [ 19.0 s] janela  36 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 19.5 s] janela  37 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     6 ms
+  [ 20.0 s] janela  38 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 20.5 s] janela  39 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência    12 ms
+  [ 21.0 s] janela  40 | nó 3 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     9 ms
+  [ 21.5 s] janela  41 | nó 1 (líder 4) | P=1.00   | risco 1.00 ██████████ | ALERTA   | latência     7 ms
+  [ 22.0 s] janela  42 | nó 2 (líder 4) | P=0.90   | risco 0.98 ██████████ | ALERTA   | latência     9 ms
+[central | L=1059 | 12:47:51.803] CHAMADA_FIM      chamada_mista_theo-a6db: 43 janelas, nível final ALERTA
+
+=== Resumo da chamada ===
+  nível final: ALERTA   risco máximo: 1.00   1º ALERTA: 10.0 s
+  janelas: 43 (43 com fala)   por nó: {'1': 14, '2': 19, '3': 10}
+  latência ponta a ponta: mediana 7 ms | p95 1610 ms | máx 2668 ms
+  troca de líder: nó 4 caiu aos 11.9 s -> nó 3 assumiu aos 14.6 s
+  troca de líder: nó 3 caiu aos 17.6 s -> nó 4 assumiu aos 17.6 s

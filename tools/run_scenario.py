@@ -5,12 +5,17 @@ Sobe os nós como processos separados (cada um com seu relógio simulado), esper
 líder ser eleito, transmite uma chamada pela central e injeta falhas nos instantes
 definidos (kill = queda abrupta do processo, como se a máquina desligasse).
 
-Cenários:
-  normal        4 nós, chamada com voz clonada, sem falhas
-  queda_lider   o líder (nó 4) cai no meio da chamada e volta depois (Bully: retoma a liderança)
-  queda_worker  um worker (nó 2) cai no meio do processamento de uma janela e volta depois
-  worker_lento  nó 1 responde depois do prazo (deadline): janelas são reenviadas a outro nó
-  relogios      5 nós com relógios bem dessincronizados, um deles defeituoso (+40 s)
+Cenários (E1 = Entrega 1, E2 = Entrega 2):
+  normal                   4 nós, chamada com voz clonada, sem falhas
+  queda_lider              o líder (nó 4) cai no meio da chamada e volta depois (Bully: retoma)
+  queda_lider_sem_replica  igual, com a replicação desligada (comparação, E2)
+  queda_cascata            o líder cai, e o líder seguinte também (E2: réplica em todos os nós)
+  queda_worker             um worker (nó 2) cai no meio do processamento de uma janela e volta
+  worker_lento             nó 1 responde depois do prazo: reenvio + quarentena
+  rede_com_perda           nós 1 a 3 perdem 20% das mensagens que recebem (E2)
+  particao                 o líder fica isolado dos outros nós por 7 s; a central segue com ele;
+                           ao fim, o mandato resolve quem manda (E2: fencing + anti-entropia)
+  relogios                 5 nós com relógios bem dessincronizados, um deles defeituoso (+40 s)
 
 Uso: python tools/run_scenario.py <cenario> [--out experimentos]
 """
@@ -30,6 +35,7 @@ sys.path.insert(0, ROOT)
 
 import grpc  # noqa: E402
 
+from sentinela.faults import send_fault  # noqa: E402
 from sentinela.pb import sentinela_pb2 as pb  # noqa: E402
 from sentinela.pb import sentinela_pb2_grpc as rpc  # noqa: E402
 
@@ -37,7 +43,16 @@ FOUR = {1: {}, 2: {}, 3: {}, 4: {}}
 SCENARIOS = {
     "normal": dict(nodes=FOUR, call="chamada_golpe_clone_theo.wav", events=[]),
     "queda_lider": dict(nodes=FOUR, call="chamada_mista_theo.wav",
-                        events=[(7.0, "kill", 4), (15.0, "start", 4)]),
+                        events=[(12.0, "kill", 4), (17.0, "start", 4)]),
+    "queda_lider_sem_replica": dict(nodes=FOUR, call="chamada_mista_theo.wav",
+                                    events=[(12.0, "kill", 4), (17.0, "start", 4)],
+                                    params={"replication_mode": "off"}),
+    "queda_cascata": dict(nodes=FOUR, call="chamada_golpe_clone_theo.wav",
+                          events=[(6.0, "kill", 4), (13.0, "kill", 3)]),
+    "rede_com_perda": dict(nodes={1: {"drop": 0.2}, 2: {"drop": 0.2}, 3: {"drop": 0.2}, 4: {}},
+                           call="chamada_golpe_clone_theo.wav", events=[]),
+    "particao": dict(nodes=FOUR, call="chamada_golpe_clone_theo.wav",
+                     events=[(6.0, "isolate", 4, 7.0)]),
     # nó 2 é uma máquina mais lenta (300 ms por janela): assim ele cai COM janela em andamento
     "queda_worker": dict(nodes={1: {}, 2: {"delay": 300}, 3: {}, 4: {}}, call="chamada_golpe_tts.wav",
                          events=[(5.0, "kill_busy", 2), (12.0, "start", 2)]),
@@ -59,6 +74,8 @@ def node_cmd(nid: int, spec: dict, cluster: str, logs: str) -> list[str]:
         cmd += ["--clock-drift-ppm", str(spec["drift"])]
     if "delay" in spec:
         cmd += ["--inject-delay-ms", str(spec["delay"])]
+    if "drop" in spec:
+        cmd += ["--drop-rate", str(spec["drop"])]
     return cmd
 
 
@@ -124,8 +141,14 @@ def main() -> None:
     t.start()
 
     t0 = time.time()
-    for at, action, nid in sc["events"]:
+    for ev in sc["events"]:
+        at, action, nid = ev[:3]
         time.sleep(max(0.0, t0 + at - time.time()))
+        if action == "isolate":
+            print(f"\n>>> [{time.time() - t0:.1f} s] ISOLANDO o nó {nid} dos outros nós por {ev[3]:.0f} s\n",
+                  flush=True)
+            send_fault(nodes[nid], isolate_seconds=ev[3])
+            continue
         if action == "kill_busy":
             # espera o nó receber uma janela e o derruba enquanto ele a processa
             path = os.path.join(out, f"node{nid}.out")

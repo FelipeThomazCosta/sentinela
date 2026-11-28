@@ -1,0 +1,144 @@
+[nó 4 | L=1    | 12:49:19.995] NO_INICIADO      relógio: deriva +555 ppm; pares: [1, 2, 3]
+[nó 4 | L=8    | 12:49:20.264] ELEICAO_RECEBIDA do nó 1; respondo OK
+[nó 4 | L=9    | 12:49:20.264] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 1; enviando ELEICAO para ninguém
+[nó 4 | L=10   | 12:49:20.264] LIDER_ELEITO     sou o novo líder (mandato 1)
+[nó 4 | L=19   | 12:49:20.268] ELEICAO_RECEBIDA do nó 3; respondo OK
+[nó 4 | L=26   | 12:49:20.270] ELEICAO_RECEBIDA do nó 2; respondo OK
+[nó 4 | L=34   | 12:49:20.273] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 1)
+[nó 4 | L=36   | 12:49:20.273] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 1)
+[nó 4 | L=45   | 12:49:20.277] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 1)
+[nó 4 | L=47   | 12:49:20.277] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 0 chamada(s) ativa(s) sincronizada(s)
+[nó 4 | L=67   | 12:49:22.723] CHAMADA_INICIO   chamada_legitima_yweweler-fa1b (a partir do pedaço 0)
+[nó 4 | L=78   | 12:49:23.524] DESPACHO         chamada_legitima_yweweler-fa1b janela 0 -> nó 2 (tentativa 1)
+[nó 4 | L=81   | 12:49:23.529] RESULTADO        chamada_legitima_yweweler-fa1b janela 0 <- nó 2: P(sintética)=0.04
+[nó 4 | L=86   | 12:49:23.532] VEREDITO         chamada_legitima_yweweler-fa1b janela 0: risco 0.04 -> NORMAL (réplica: 1/3)
+[nó 4 | L=99   | 12:49:24.124] DESPACHO         chamada_legitima_yweweler-fa1b janela 1 -> nó 3 (tentativa 1)
+[nó 4 | L=102  | 12:49:24.128] RESULTADO        chamada_legitima_yweweler-fa1b janela 1 <- nó 3: P(sintética)=0.31
+[nó 4 | L=107  | 12:49:24.131] VEREDITO         chamada_legitima_yweweler-fa1b janela 1: risco 0.18 -> NORMAL (réplica: 1/3)
+[nó 4 | L=112  | 12:49:24.524] DESPACHO         chamada_legitima_yweweler-fa1b janela 2 -> nó 1 (tentativa 1)
+[nó 4 | L=133  | 12:49:23.370] BERKELEY_RODADA  #1: dispersão antes 3776.3 ms; média -1635.4 ms; ajustes {1: -795.7 ms, 2: +2140.9 ms, 3: +290.2 ms, 4: -1635.4 ms}
+[nó 4 | L=143  | 12:49:23.489] DESPACHO         chamada_legitima_yweweler-fa1b janela 3 -> nó 2 (tentativa 1)
+[nó 4 | L=146  | 12:49:23.492] RESULTADO        chamada_legitima_yweweler-fa1b janela 3 <- nó 2: P(sintética)=0.05
+[nó 4 | L=151  | 12:49:23.494] VEREDITO         chamada_legitima_yweweler-fa1b janela 3: risco 0.13 -> NORMAL (réplica: 1/3)
+[nó 4 | L=156  | 12:49:23.889] DESPACHO         chamada_legitima_yweweler-fa1b janela 4 -> nó 3 (tentativa 1)
+[nó 4 | L=159  | 12:49:23.892] RESULTADO        chamada_legitima_yweweler-fa1b janela 4 <- nó 3: P(sintética)=0.02
+[nó 4 | L=164  | 12:49:23.894] VEREDITO         chamada_legitima_yweweler-fa1b janela 4: risco 0.11 -> NORMAL (réplica: 1/3)
+[nó 4 | L=177  | 12:49:24.490] DESPACHO         chamada_legitima_yweweler-fa1b janela 5 -> nó 2 (tentativa 1)
+[nó 4 | L=180  | 12:49:24.493] RESULTADO        chamada_legitima_yweweler-fa1b janela 5 <- nó 2: P(sintética)=0.43
+[nó 4 | L=185  | 12:49:24.495] VEREDITO         chamada_legitima_yweweler-fa1b janela 5: risco 0.17 -> NORMAL (réplica: 1/3)
+[nó 4 | L=190  | 12:49:24.890] DESPACHO         chamada_legitima_yweweler-fa1b janela 6 -> nó 2 (tentativa 1)
+[nó 4 | L=191  | 12:49:24.893] FALHA_WORKER     nó 1 falhou na janela 2 (DEADLINE_EXCEEDED); reenviando
+[nó 4 | L=192  | 12:49:24.893] QUARENTENA       nó 1 lento: sem janelas por 2 s
+[nó 4 | L=193  | 12:49:24.893] DESPACHO         chamada_legitima_yweweler-fa1b janela 2 -> nó 3 (tentativa 2)
+[nó 4 | L=194  | 12:49:24.894] RESULTADO        chamada_legitima_yweweler-fa1b janela 6 <- nó 2: P(sintética)=0.00
+[nó 4 | L=199  | 12:49:24.896] VEREDITO         chamada_legitima_yweweler-fa1b janela 6: risco 0.14 -> NORMAL (réplica: 1/3)
+[nó 4 | L=202  | 12:49:24.898] RESULTADO        chamada_legitima_yweweler-fa1b janela 2 <- nó 3: P(sintética)=0.04
+[nó 4 | L=209  | 12:49:24.900] VEREDITO         chamada_legitima_yweweler-fa1b janela 2: risco 0.13 -> NORMAL (réplica: 1/3)
+[nó 4 | L=222  | 12:49:25.490] DESPACHO         chamada_legitima_yweweler-fa1b janela 7 -> nó 3 (tentativa 1)
+[nó 4 | L=225  | 12:49:25.493] RESULTADO        chamada_legitima_yweweler-fa1b janela 7 <- nó 3: P(sintética)=0.00
+[nó 4 | L=233  | 12:49:25.496] VEREDITO         chamada_legitima_yweweler-fa1b janela 7: risco 0.11 -> NORMAL (réplica: 3/3)
+[nó 4 | L=238  | 12:49:25.890] DESPACHO         chamada_legitima_yweweler-fa1b janela 8 -> nó 2 (tentativa 1)
+[nó 4 | L=241  | 12:49:25.893] RESULTADO        chamada_legitima_yweweler-fa1b janela 8 <- nó 2: P(sintética)=0.00
+[nó 4 | L=247  | 12:49:25.896] VEREDITO         chamada_legitima_yweweler-fa1b janela 8: risco 0.11 -> NORMAL (réplica: 1/3)
+[nó 4 | L=260  | 12:49:26.491] DESPACHO         chamada_legitima_yweweler-fa1b janela 9 -> nó 3 (tentativa 1)
+[nó 4 | L=263  | 12:49:26.494] RESULTADO        chamada_legitima_yweweler-fa1b janela 9 <- nó 3: P(sintética)=0.00
+[nó 4 | L=268  | 12:49:26.496] VEREDITO         chamada_legitima_yweweler-fa1b janela 9: risco 0.07 -> NORMAL (réplica: 1/3)
+[nó 4 | L=273  | 12:49:26.891] DESPACHO         chamada_legitima_yweweler-fa1b janela 10 -> nó 2 (tentativa 1)
+[nó 4 | L=276  | 12:49:26.894] RESULTADO        chamada_legitima_yweweler-fa1b janela 10 <- nó 2: P(sintética)=0.02
+[nó 4 | L=281  | 12:49:26.896] VEREDITO         chamada_legitima_yweweler-fa1b janela 10: risco 0.06 -> NORMAL (réplica: 1/3)
+[nó 4 | L=293  | 12:49:27.491] DESPACHO         chamada_legitima_yweweler-fa1b janela 11 -> nó 2 (tentativa 1)
+[nó 4 | L=296  | 12:49:27.494] RESULTADO        chamada_legitima_yweweler-fa1b janela 11 <- nó 2: P(sintética)=0.26
+[nó 4 | L=303  | 12:49:27.496] VEREDITO         chamada_legitima_yweweler-fa1b janela 11: risco 0.09 -> NORMAL (réplica: 2/3)
+[nó 4 | L=308  | 12:49:27.891] DESPACHO         chamada_legitima_yweweler-fa1b janela 12 -> nó 3 (tentativa 1)
+[nó 4 | L=311  | 12:49:27.895] RESULTADO        chamada_legitima_yweweler-fa1b janela 12 <- nó 3: P(sintética)=0.01
+[nó 4 | L=317  | 12:49:27.897] VEREDITO         chamada_legitima_yweweler-fa1b janela 12: risco 0.09 -> NORMAL (réplica: 1/3)
+[nó 4 | L=341  | 12:49:28.378] BERKELEY_RODADA  #2: dispersão antes 6.6 ms; média -1.1 ms; ajustes {1: -1.9 ms, 2: -1.7 ms, 3: +4.7 ms, 4: -1.1 ms}
+[nó 4 | L=350  | 12:49:28.491] DESPACHO         chamada_legitima_yweweler-fa1b janela 13 -> nó 1 (tentativa 1)
+[nó 4 | L=353  | 12:49:28.891] DESPACHO         chamada_legitima_yweweler-fa1b janela 14 -> nó 2 (tentativa 1)
+[nó 4 | L=356  | 12:49:28.895] RESULTADO        chamada_legitima_yweweler-fa1b janela 14 <- nó 2: P(sintética)=0.00
+[nó 4 | L=361  | 12:49:28.897] VEREDITO         chamada_legitima_yweweler-fa1b janela 14: risco 0.04 -> NORMAL (réplica: 1/3)
+[nó 4 | L=373  | 12:49:29.492] DESPACHO         chamada_legitima_yweweler-fa1b janela 15 -> nó 3 (tentativa 1)
+[nó 4 | L=376  | 12:49:29.495] RESULTADO        chamada_legitima_yweweler-fa1b janela 15 <- nó 3: P(sintética)=0.00
+[nó 4 | L=382  | 12:49:29.497] VEREDITO         chamada_legitima_yweweler-fa1b janela 15: risco 0.04 -> NORMAL (réplica: 2/3)
+[nó 4 | L=387  | 12:49:29.892] DESPACHO         chamada_legitima_yweweler-fa1b janela 16 -> nó 2 (tentativa 1)
+[nó 4 | L=390  | 12:49:29.894] RESULTADO        chamada_legitima_yweweler-fa1b janela 16 <- nó 2: P(sintética)=0.03
+[nó 4 | L=395  | 12:49:29.897] VEREDITO         chamada_legitima_yweweler-fa1b janela 16: risco 0.04 -> NORMAL (réplica: 1/3)
+[nó 4 | L=407  | 12:49:30.492] DESPACHO         chamada_legitima_yweweler-fa1b janela 17 -> nó 2 (tentativa 1)
+[nó 4 | L=408  | 12:49:30.495] FALHA_WORKER     nó 1 falhou na janela 13 (DEADLINE_EXCEEDED); reenviando
+[nó 4 | L=409  | 12:49:30.495] QUARENTENA       nó 1 lento: sem janelas por 4 s
+[nó 4 | L=410  | 12:49:30.495] DESPACHO         chamada_legitima_yweweler-fa1b janela 13 -> nó 3 (tentativa 2)
+[nó 4 | L=411  | 12:49:30.495] RESULTADO        chamada_legitima_yweweler-fa1b janela 17 <- nó 2: P(sintética)=0.81
+[nó 4 | L=415  | 12:49:30.498] RESULTADO        chamada_legitima_yweweler-fa1b janela 13 <- nó 3: P(sintética)=0.00
+[nó 4 | L=421  | 12:49:30.500] VEREDITO         chamada_legitima_yweweler-fa1b janela 17: risco 0.14 -> NORMAL (réplica: 2/3)
+[nó 4 | L=424  | 12:49:30.501] VEREDITO         chamada_legitima_yweweler-fa1b janela 13: risco 0.04 -> NORMAL (réplica: 1/3)
+[nó 4 | L=429  | 12:49:30.892] DESPACHO         chamada_legitima_yweweler-fa1b janela 18 -> nó 3 (tentativa 1)
+[nó 4 | L=432  | 12:49:30.895] RESULTADO        chamada_legitima_yweweler-fa1b janela 18 <- nó 3: P(sintética)=0.39
+[nó 4 | L=437  | 12:49:30.897] VEREDITO         chamada_legitima_yweweler-fa1b janela 18: risco 0.19 -> NORMAL (réplica: 1/3)
+[nó 4 | L=450  | 12:49:31.492] DESPACHO         chamada_legitima_yweweler-fa1b janela 19 -> nó 2 (tentativa 1)
+[nó 4 | L=453  | 12:49:31.496] RESULTADO        chamada_legitima_yweweler-fa1b janela 19 <- nó 2: P(sintética)=0.26
+[nó 4 | L=460  | 12:49:31.497] VEREDITO         chamada_legitima_yweweler-fa1b janela 19: risco 0.19 -> NORMAL (réplica: 1/3)
+[nó 4 | L=465  | 12:49:31.893] DESPACHO         chamada_legitima_yweweler-fa1b janela 20 -> nó 3 (tentativa 1)
+[nó 4 | L=468  | 12:49:31.896] RESULTADO        chamada_legitima_yweweler-fa1b janela 20 <- nó 3: P(sintética)=0.19
+[nó 4 | L=474  | 12:49:31.898] VEREDITO         chamada_legitima_yweweler-fa1b janela 20: risco 0.21 -> NORMAL (réplica: 1/3)
+[nó 4 | L=486  | 12:49:32.493] DESPACHO         chamada_legitima_yweweler-fa1b janela 21 -> nó 2 (tentativa 1)
+[nó 4 | L=489  | 12:49:32.496] RESULTADO        chamada_legitima_yweweler-fa1b janela 21 <- nó 2: P(sintética)=0.04
+[nó 4 | L=494  | 12:49:32.498] VEREDITO         chamada_legitima_yweweler-fa1b janela 21: risco 0.22 -> NORMAL (réplica: 1/3)
+[nó 4 | L=499  | 12:49:32.893] DESPACHO         chamada_legitima_yweweler-fa1b janela 22 -> nó 3 (tentativa 1)
+[nó 4 | L=502  | 12:49:32.897] RESULTADO        chamada_legitima_yweweler-fa1b janela 22 <- nó 3: P(sintética)=0.11
+[nó 4 | L=507  | 12:49:32.899] VEREDITO         chamada_legitima_yweweler-fa1b janela 22: risco 0.23 -> NORMAL (réplica: 1/3)
+[nó 4 | L=530  | 12:49:33.385] BERKELEY_RODADA  #3: dispersão antes 6.7 ms; média -1.0 ms; ajustes {1: -2.0 ms, 2: -1.7 ms, 3: +4.6 ms, 4: -1.0 ms}
+[nó 4 | L=538  | 12:49:33.493] DESPACHO         chamada_legitima_yweweler-fa1b janela 23 -> nó 2 (tentativa 1)
+[nó 4 | L=541  | 12:49:33.496] RESULTADO        chamada_legitima_yweweler-fa1b janela 23 <- nó 2: P(sintética)=0.03
+[nó 4 | L=546  | 12:49:33.498] VEREDITO         chamada_legitima_yweweler-fa1b janela 23: risco 0.23 -> NORMAL (réplica: 1/3)
+[nó 4 | L=551  | 12:49:33.893] DESPACHO         chamada_legitima_yweweler-fa1b janela 24 -> nó 3 (tentativa 1)
+[nó 4 | L=554  | 12:49:33.896] RESULTADO        chamada_legitima_yweweler-fa1b janela 24 <- nó 3: P(sintética)=0.00
+[nó 4 | L=560  | 12:49:33.899] VEREDITO         chamada_legitima_yweweler-fa1b janela 24: risco 0.23 -> NORMAL (réplica: 1/3)
+[nó 4 | L=573  | 12:49:34.493] DESPACHO         chamada_legitima_yweweler-fa1b janela 25 -> nó 2 (tentativa 1)
+[nó 4 | L=576  | 12:49:34.496] RESULTADO        chamada_legitima_yweweler-fa1b janela 25 <- nó 2: P(sintética)=0.00
+[nó 4 | L=583  | 12:49:34.498] VEREDITO         chamada_legitima_yweweler-fa1b janela 25: risco 0.13 -> NORMAL (réplica: 1/3)
+[nó 4 | L=588  | 12:49:34.894] DESPACHO         chamada_legitima_yweweler-fa1b janela 26 -> nó 3 (tentativa 1)
+[nó 4 | L=591  | 12:49:34.896] RESULTADO        chamada_legitima_yweweler-fa1b janela 26 <- nó 3: P(sintética)=0.11
+[nó 4 | L=596  | 12:49:34.898] VEREDITO         chamada_legitima_yweweler-fa1b janela 26: risco 0.09 -> NORMAL (réplica: 1/3)
+[nó 4 | L=608  | 12:49:35.494] DESPACHO         chamada_legitima_yweweler-fa1b janela 27 -> nó 1 (tentativa 1)
+[nó 4 | L=611  | 12:49:35.894] DESPACHO         chamada_legitima_yweweler-fa1b janela 28 -> nó 2 (tentativa 1)
+[nó 4 | L=614  | 12:49:35.898] RESULTADO        chamada_legitima_yweweler-fa1b janela 28 <- nó 2: P(sintética)=0.84
+[nó 4 | L=619  | 12:49:35.900] VEREDITO         chamada_legitima_yweweler-fa1b janela 28: risco 0.17 -> NORMAL (réplica: 1/3)
+[nó 4 | L=631  | 12:49:36.494] DESPACHO         chamada_legitima_yweweler-fa1b janela 29 -> nó 3 (tentativa 1)
+[nó 4 | L=634  | 12:49:36.497] RESULTADO        chamada_legitima_yweweler-fa1b janela 29 <- nó 3: P(sintética)=0.48
+[nó 4 | L=641  | 12:49:36.499] VEREDITO         chamada_legitima_yweweler-fa1b janela 29: risco 0.20 -> NORMAL (réplica: 2/3)
+[nó 4 | L=646  | 12:49:36.895] DESPACHO         chamada_legitima_yweweler-fa1b janela 30 -> nó 2 (tentativa 1)
+[nó 4 | L=649  | 12:49:36.897] RESULTADO        chamada_legitima_yweweler-fa1b janela 30 <- nó 2: P(sintética)=0.00 (sem fala)
+[nó 4 | L=656  | 12:49:36.899] VEREDITO         chamada_legitima_yweweler-fa1b janela 30: risco 0.20 -> NORMAL (réplica: 1/3)
+[nó 4 | L=669  | 12:49:37.495] DESPACHO         chamada_legitima_yweweler-fa1b janela 31 -> nó 2 (tentativa 1)
+[nó 4 | L=670  | 12:49:37.497] FALHA_WORKER     nó 1 falhou na janela 27 (DEADLINE_EXCEEDED); reenviando
+[nó 4 | L=671  | 12:49:37.497] QUARENTENA       nó 1 lento: sem janelas por 8 s
+[nó 4 | L=672  | 12:49:37.497] DESPACHO         chamada_legitima_yweweler-fa1b janela 27 -> nó 3 (tentativa 2)
+[nó 4 | L=673  | 12:49:37.500] RESULTADO        chamada_legitima_yweweler-fa1b janela 31 <- nó 2: P(sintética)=0.72
+[nó 4 | L=675  | 12:49:37.500] RESULTADO        chamada_legitima_yweweler-fa1b janela 27 <- nó 3: P(sintética)=0.21
+[nó 4 | L=682  | 12:49:37.502] VEREDITO         chamada_legitima_yweweler-fa1b janela 31: risco 0.29 -> NORMAL (réplica: 2/3)
+[nó 4 | L=687  | 12:49:37.504] VEREDITO         chamada_legitima_yweweler-fa1b janela 27: risco 0.09 -> NORMAL (réplica: 1/3)
+[nó 4 | L=692  | 12:49:37.895] DESPACHO         chamada_legitima_yweweler-fa1b janela 32 -> nó 2 (tentativa 1)
+[nó 4 | L=695  | 12:49:37.898] RESULTADO        chamada_legitima_yweweler-fa1b janela 32 <- nó 2: P(sintética)=0.55
+[nó 4 | L=701  | 12:49:37.900] VEREDITO         chamada_legitima_yweweler-fa1b janela 32: risco 0.37 -> NORMAL (réplica: 1/3)
+[nó 4 | L=725  | 12:49:38.394] BERKELEY_RODADA  #4: dispersão antes 6.8 ms; média -1.1 ms; ajustes {1: -1.8 ms, 2: -1.9 ms, 3: +4.8 ms, 4: -1.1 ms}
+[nó 4 | L=733  | 12:49:38.494] DESPACHO         chamada_legitima_yweweler-fa1b janela 33 -> nó 3 (tentativa 1)
+[nó 4 | L=736  | 12:49:38.497] RESULTADO        chamada_legitima_yweweler-fa1b janela 33 <- nó 3: P(sintética)=0.00 (sem fala)
+[nó 4 | L=741  | 12:49:38.499] VEREDITO         chamada_legitima_yweweler-fa1b janela 33: risco 0.37 -> NORMAL (réplica: 1/3)
+[nó 4 | L=746  | 12:49:38.896] DESPACHO         chamada_legitima_yweweler-fa1b janela 34 -> nó 2 (tentativa 1)
+[nó 4 | L=749  | 12:49:38.899] RESULTADO        chamada_legitima_yweweler-fa1b janela 34 <- nó 2: P(sintética)=0.00
+[nó 4 | L=757  | 12:49:38.901] VEREDITO         chamada_legitima_yweweler-fa1b janela 34: risco 0.37 -> NORMAL (réplica: 2/3)
+[nó 4 | L=769  | 12:49:39.495] DESPACHO         chamada_legitima_yweweler-fa1b janela 35 -> nó 3 (tentativa 1)
+[nó 4 | L=772  | 12:49:39.498] RESULTADO        chamada_legitima_yweweler-fa1b janela 35 <- nó 3: P(sintética)=0.00
+[nó 4 | L=781  | 12:49:39.501] VEREDITO         chamada_legitima_yweweler-fa1b janela 35: risco 0.37 -> NORMAL (réplica: 3/3)
+[nó 4 | L=786  | 12:49:39.895] DESPACHO         chamada_legitima_yweweler-fa1b janela 36 -> nó 2 (tentativa 1)
+[nó 4 | L=789  | 12:49:39.899] RESULTADO        chamada_legitima_yweweler-fa1b janela 36 <- nó 2: P(sintética)=0.14
+[nó 4 | L=794  | 12:49:39.900] VEREDITO         chamada_legitima_yweweler-fa1b janela 36: risco 0.37 -> NORMAL (réplica: 1/3)
+[nó 4 | L=807  | 12:49:40.495] DESPACHO         chamada_legitima_yweweler-fa1b janela 37 -> nó 3 (tentativa 1)
+[nó 4 | L=810  | 12:49:40.499] RESULTADO        chamada_legitima_yweweler-fa1b janela 37 <- nó 3: P(sintética)=0.00
+[nó 4 | L=815  | 12:49:40.501] VEREDITO         chamada_legitima_yweweler-fa1b janela 37: risco 0.34 -> NORMAL (réplica: 1/3)
+[nó 4 | L=820  | 12:49:40.896] DESPACHO         chamada_legitima_yweweler-fa1b janela 38 -> nó 2 (tentativa 1)
+[nó 4 | L=823  | 12:49:40.900] RESULTADO        chamada_legitima_yweweler-fa1b janela 38 <- nó 2: P(sintética)=0.00
+[nó 4 | L=830  | 12:49:40.902] VEREDITO         chamada_legitima_yweweler-fa1b janela 38: risco 0.24 -> NORMAL (réplica: 1/3)
+[nó 4 | L=840  | 12:49:40.905] CHAMADA_FIM      chamada_legitima_yweweler-fa1b: nível final NORMAL
+[nó 4 | L=874  | 12:49:43.402] BERKELEY_RODADA  #5: dispersão antes 7.0 ms; média -0.9 ms; ajustes {1: -2.1 ms, 2: -1.9 ms, 3: +4.9 ms, 4: -0.9 ms}
+[nó 4 | L=883  | 12:49:43.956] NO_ENCERRADO     desligando

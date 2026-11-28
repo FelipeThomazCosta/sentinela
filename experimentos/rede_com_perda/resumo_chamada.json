@@ -1,0 +1,21 @@
+{
+  "call_id": "chamada_golpe_clone_theo-8649",
+  "duration_s": 20.0,
+  "windows": 39,
+  "speech_windows": 39,
+  "max_risk": 0.998994767665863,
+  "final_level": "ALERTA",
+  "first_alert_at_s": 2.5,
+  "latency_ms": {
+    "p50": 7.162220000054731,
+    "p95": 10.524963899956676,
+    "max": 11.866953999970065
+  },
+  "windows_per_worker": {
+    "1": 10,
+    "2": 16,
+    "3": 11,
+    "4": 2
+  },
+  "failovers": []
+}

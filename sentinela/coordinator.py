@@ -15,7 +15,14 @@ Tratamento de falhas de comunicação com os workers:
   - worker lento (DEADLINE_EXCEEDED: responde heartbeat mas estoura o prazo): fica de
     QUARENTENA por 2, 4, 8... até 30 s sem receber janelas; depois recebe uma janela de
     teste e, se acertar o prazo, a quarentena é zerada;
-  - depois de `max_attempts` falhas, o próprio líder processa a janela (degradação graciosa).
+  - depois de `max_attempts` falhas, o próprio líder processa a janela (degradação graciosa);
+  - worker que recusa a tarefa por mandato antigo (FAILED_PRECONDITION): este líder caducou.
+
+Controle de réplicas (Entrega 2, ver replication.py):
+  - o estado da chamada (janelas decididas + ALERTA) fica no ReplicaStore, não na sessão;
+  - antes de devolver o veredito à central, o líder replica a janela nos backups;
+  - janela que já está no estado replicado (decidida por um líder anterior) não é
+    reprocessada: o veredito sai direto da réplica (idempotência na retomada).
 """
 from __future__ import annotations
 
@@ -38,9 +45,10 @@ LEVEL_NAME = {pb.NORMAL: "NORMAL", pb.SUSPEITA: "SUSPEITA", pb.ALERTA: "ALERTA"}
 
 
 class CallSession:
-    """Estado de UMA chamada no líder: buffer de áudio, janelas e risco agregado."""
+    """Uma chamada no líder: buffer de áudio e montagem das janelas. O estado que importa
+    para o risco (janelas decididas e ALERTA) fica no ReplicaStore, replicado nos backups."""
 
-    def __init__(self, call_id: str, sample_rate: int, params):
+    def __init__(self, call_id: str, sample_rate: int, params, store):
         self.call_id = call_id
         self.sr = sample_rate
         self.win = int(params.window_s * sample_rate)
@@ -50,10 +58,8 @@ class CallSession:
         self.buf = np.zeros(0, dtype="<i2")
         self.buf_start = None          # posição absoluta (em amostras) de buf[0]
         self.next_win = None           # início absoluto da próxima janela
-        self.lock = threading.Lock()
-        self.scores: dict[int, float] = {}   # janela -> P(sintética), só janelas com fala
+        self.store = store
         self.level = pb.NORMAL
-        self.alerted = False
 
     def add_chunk(self, seq: int, pcm: bytes) -> list[tuple[int, bytes, int]]:
         """Acrescenta um pedaço; devolve as janelas completas [(idx, pcm, último seq)]."""
@@ -79,23 +85,20 @@ class CallSession:
             self.buf, self.buf_start = self.buf[cut:], self.buf_start + cut
         return out
 
-    def update_risk(self, idx: int, speech: bool, p: float) -> tuple[float, int, bool]:
-        """Risco = média das últimas N janelas com fala (independe da ordem de chegada)."""
-        with self.lock:
-            if speech:
-                self.scores[idx] = p
-            recent = [self.scores[k] for k in sorted(self.scores)[-self.params.risk_windows:]]
-            risk = float(np.mean(recent)) if recent else 0.0
-            if risk >= self.params.alert_threshold and len(self.scores) >= self.params.min_windows_alert:
-                level = pb.ALERTA
-            elif risk >= self.params.suspect_threshold and len(self.scores) >= 2:
-                level = pb.SUSPEITA
-            else:
-                level = pb.NORMAL
-            first_alert = level == pb.ALERTA and not self.alerted
-            self.alerted |= level == pb.ALERTA
-            self.level = level
-            return risk, level, first_alert
+    def update_risk(self, idx: int, speech: bool, p: float, worker: int) -> tuple[float, int, bool]:
+        """Grava a janela e calcula o risco nela: média das últimas N janelas com fala de
+        índice <= idx. Só depende do áudio até ali, então qualquer líder chega ao mesmo valor."""
+        self.store.record(self.call_id, idx, speech, p, worker)
+        risk, n_speech = self.store.risk_at(self.call_id, idx, self.params.risk_windows)
+        if risk >= self.params.alert_threshold and n_speech >= self.params.min_windows_alert:
+            level = pb.ALERTA
+        elif risk >= self.params.suspect_threshold and n_speech >= 2:
+            level = pb.SUSPEITA
+        else:
+            level = pb.NORMAL
+        first_alert = level == pb.ALERTA and self.store.mark_alert(self.call_id, idx)
+        self.level = level
+        return risk, level, first_alert
 
 
 class CallCoordinator:
@@ -145,7 +148,19 @@ class CallCoordinator:
         node = self.node
         tried: set[int] = set()
         result, worker, dispatch_ts = None, None, None
+        known = node.replicas.window(session.call_id, idx)
+        if known is not None:
+            # janela já decidida (por um líder anterior) e guardada na réplica: não reprocessa
+            speech, p, worker = known
+            now = node.clock.now()
+            result = pb.WindowResult(call_id=session.call_id, window_idx=idx, speech=speech, p_spoof=p,
+                                     started_ts=now, finished_ts=now)
+            dispatch_ts = now
+            node.log.event("JANELA_DA_REPLICA", f"{session.call_id} janela {idx} já estava na réplica "
+                           f"(nó {worker}); veredito sem reprocessar", call=session.call_id, win=idx, worker=worker)
         for attempt in range(1, self.params.max_attempts + 1):
+            if result is not None:
+                break
             worker = self._pick_worker(tried)
             if worker is None:
                 break
@@ -156,7 +171,7 @@ class CallCoordinator:
             try:
                 result = node.stub(worker, "worker").AnalyzeWindow(
                     pb.WindowTask(header=h, call_id=session.call_id, window_idx=idx,
-                                  sample_rate=session.sr, pcm16=pcm, attempt=attempt),
+                                  sample_rate=session.sr, pcm16=pcm, attempt=attempt, term=node.term),
                     timeout=self.params.window_deadline)
                 L = node.on_receive(result.header)
                 node.log.event("RESULTADO", f"{session.call_id} janela {idx} <- nó {worker}: "
@@ -172,6 +187,9 @@ class CallCoordinator:
                     period = self._too_slow(worker)
                     node.log.event("QUARENTENA", f"nó {worker} lento: sem janelas por {period:.0f} s",
                                    worker=worker, period=period)
+                elif e.code() == grpc.StatusCode.FAILED_PRECONDITION:
+                    node.log.event("TAREFA_RECUSADA", f"nó {worker} recusou: {e.details()}",
+                                   call=session.call_id, win=idx, worker=worker)
                 else:
                     node.suspect(worker)
                 tried.add(worker)
@@ -189,7 +207,11 @@ class CallCoordinator:
                                      started_ts=started, finished_ts=node.clock.now())
             dispatch_ts = started
 
-        risk, level, first_alert = session.update_risk(idx, result.speech, result.p_spoof)
+        risk, level, first_alert = session.update_risk(idx, result.speech, result.p_spoof, worker)
+        # réplica ANTES do veredito: o que a central recebe já está em pelo menos um backup
+        t_rep = time.perf_counter()
+        acks, targets = node.replicator.replicate(node.replicas.to_pb(session.call_id, only=[idx]))
+        rep_ms = (time.perf_counter() - t_rep) * 1000
         h = node.header()
         verdict = pb.Verdict(
             header=h, call_id=session.call_id, window_idx=idx, speech=result.speech,
@@ -197,14 +219,15 @@ class CallCoordinator:
             last_chunk_seq=last_seq,
             network_queue_ms=(result.started_ts - dispatch_ts) * 1000,
             processing_ms=(result.finished_ts - result.started_ts) * 1000)
-        node.log.event("VEREDITO", f"{session.call_id} janela {idx}: risco {risk:.2f} -> {LEVEL_NAME[level]}",
+        node.log.event("VEREDITO", f"{session.call_id} janela {idx}: risco {risk:.2f} -> {LEVEL_NAME[level]}"
+                       f" (réplica: {acks}/{targets})",
                        lamport=h.lamport, call=session.call_id, win=idx, risk=risk, level=LEVEL_NAME[level],
-                       worker=worker, net_ms=verdict.network_queue_ms, proc_ms=verdict.processing_ms)
+                       worker=worker, net_ms=verdict.network_queue_ms, proc_ms=verdict.processing_ms,
+                       rep_acks=acks, rep_targets=targets, rep_ms=rep_ms)
         if first_alert:
-            contributing = sorted(session.scores)[-self.params.risk_windows:]
+            node.replicator.replicate(node.replicas.to_pb(session.call_id, only=[]))   # propaga o ALERTA
             node.log.event("ALERTA_GOLPE", f"{session.call_id}: provável voz sintética (risco {risk:.2f}) "
-                           f"com base nas janelas {contributing}",
-                           call=session.call_id, win=idx, risk=risk, based_on=contributing)
+                           f"na janela {idx}", call=session.call_id, win=idx, risk=risk)
         return verdict
 
     # ---------------------------------------------------------------- streaming da chamada
@@ -223,9 +246,14 @@ class CallCoordinator:
                 for chunk in request_iterator:
                     L = node.on_receive(chunk.header)
                     if state["session"] is None:
-                        state["session"] = CallSession(chunk.call_id, chunk.sample_rate, self.params)
-                        node.log.event("CHAMADA_INICIO", f"{chunk.call_id} (a partir do pedaço {chunk.seq})",
-                                       lamport=L, call=chunk.call_id, seq=chunk.seq)
+                        node.replicator.ready.wait(2.0)       # anti-entropia de quem acabou de assumir
+                        state["session"] = CallSession(chunk.call_id, chunk.sample_rate, self.params, node.replicas)
+                        known, alerted = node.replicas.summary(chunk.call_id)
+                        node.log.event("CHAMADA_INICIO", f"{chunk.call_id} (a partir do pedaço {chunk.seq})"
+                                       + (f"; estado recuperado da réplica: {known} janelas"
+                                          + (", ALERTA já emitido" if alerted else "") if known else ""),
+                                       lamport=L, call=chunk.call_id, seq=chunk.seq,
+                                       recovered=known, alerted=alerted)
                     for idx, pcm, last_seq in state["session"].add_chunk(chunk.seq, chunk.pcm16):
                         fut = self._pool.submit(self._process_window, state["session"], idx, pcm, last_seq)
                         fut.add_done_callback(lambda f: out.put(f))
@@ -251,6 +279,8 @@ class CallCoordinator:
             if item is DONE:
                 s = state["session"]
                 if s is not None:
+                    node.replicas.mark_ended(s.call_id)
+                    node.replicator.replicate(node.replicas.to_pb(s.call_id, only=[]))
                     node.log.event("CHAMADA_FIM", f"{s.call_id}: nível final {LEVEL_NAME[s.level]}",
                                    call=s.call_id, level=LEVEL_NAME[s.level])
                 return

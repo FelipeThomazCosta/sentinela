@@ -1,0 +1,48 @@
+Chamada chamada_legitima_yweweler-fa1b (20.0 s) — enviando em tempo real...
+[central | L=1    | 12:49:20.844] CHAMADA_INICIO   chamada_legitima_yweweler-fa1b: 20.0 s de áudio
+[central | L=65   | 12:49:20.860] CONECTADO        líder: nó 4 (127.0.0.1:50104)
+  [  1.0 s] janela   0 | nó 2 (líder 4) | P=0.04   | risco 0.04 ·········· | NORMAL   | latência    10 ms
+  [  1.5 s] janela   1 | nó 3 (líder 4) | P=0.31   | risco 0.18 ██········ | NORMAL   | latência     8 ms
+  [  2.5 s] janela   3 | nó 2 (líder 4) | P=0.05   | risco 0.13 █········· | NORMAL   | latência     7 ms
+  [  3.0 s] janela   4 | nó 3 (líder 4) | P=0.02   | risco 0.11 █········· | NORMAL   | latência     6 ms
+  [  3.5 s] janela   5 | nó 2 (líder 4) | P=0.43   | risco 0.17 ██········ | NORMAL   | latência     7 ms
+  [  4.0 s] janela   6 | nó 2 (líder 4) | P=0.00   | risco 0.14 █········· | NORMAL   | latência     8 ms
+  [  2.0 s] janela   2 | nó 3 (líder 4) | P=0.04   | risco 0.13 █········· | NORMAL   | latência  2012 ms
+  [  4.5 s] janela   7 | nó 3 (líder 4) | P=0.00   | risco 0.11 █········· | NORMAL   | latência     7 ms
+  [  5.0 s] janela   8 | nó 2 (líder 4) | P=0.00   | risco 0.11 █········· | NORMAL   | latência     7 ms
+  [  5.5 s] janela   9 | nó 3 (líder 4) | P=0.00   | risco 0.07 █········· | NORMAL   | latência     6 ms
+  [  6.0 s] janela  10 | nó 2 (líder 4) | P=0.02   | risco 0.06 █········· | NORMAL   | latência     6 ms
+  [  6.5 s] janela  11 | nó 2 (líder 4) | P=0.26   | risco 0.09 █········· | NORMAL   | latência     6 ms
+  [  7.0 s] janela  12 | nó 3 (líder 4) | P=0.01   | risco 0.09 █········· | NORMAL   | latência     7 ms
+  [  8.0 s] janela  14 | nó 2 (líder 4) | P=0.00   | risco 0.04 ·········· | NORMAL   | latência     8 ms
+  [  8.5 s] janela  15 | nó 3 (líder 4) | P=0.00   | risco 0.04 ·········· | NORMAL   | latência     8 ms
+  [  9.0 s] janela  16 | nó 2 (líder 4) | P=0.03   | risco 0.04 ·········· | NORMAL   | latência     7 ms
+  [  9.5 s] janela  17 | nó 2 (líder 4) | P=0.81   | risco 0.14 █········· | NORMAL   | latência    10 ms
+  [  7.5 s] janela  13 | nó 3 (líder 4) | P=0.00   | risco 0.04 ·········· | NORMAL   | latência  2011 ms
+  [ 10.0 s] janela  18 | nó 3 (líder 4) | P=0.39   | risco 0.19 ██········ | NORMAL   | latência     6 ms
+  [ 10.5 s] janela  19 | nó 2 (líder 4) | P=0.26   | risco 0.19 ██········ | NORMAL   | latência     6 ms
+  [ 11.0 s] janela  20 | nó 3 (líder 4) | P=0.19   | risco 0.21 ██········ | NORMAL   | latência     7 ms
+  [ 11.5 s] janela  21 | nó 2 (líder 4) | P=0.04   | risco 0.22 ██········ | NORMAL   | latência     7 ms
+  [ 12.0 s] janela  22 | nó 3 (líder 4) | P=0.11   | risco 0.23 ██········ | NORMAL   | latência     7 ms
+  [ 12.5 s] janela  23 | nó 2 (líder 4) | P=0.03   | risco 0.23 ██········ | NORMAL   | latência     7 ms
+  [ 13.0 s] janela  24 | nó 3 (líder 4) | P=0.00   | risco 0.23 ██········ | NORMAL   | latência     7 ms
+  [ 13.5 s] janela  25 | nó 2 (líder 4) | P=0.00   | risco 0.13 █········· | NORMAL   | latência     6 ms
+  [ 14.0 s] janela  26 | nó 3 (líder 4) | P=0.11   | risco 0.09 █········· | NORMAL   | latência     6 ms
+  [ 15.0 s] janela  28 | nó 2 (líder 4) | P=0.84   | risco 0.17 ██········ | NORMAL   | latência     8 ms
+  [ 15.5 s] janela  29 | nó 3 (líder 4) | P=0.48   | risco 0.20 ██········ | NORMAL   | latência     6 ms
+  [ 16.0 s] janela  30 | nó 2 (líder 4) | silêncio | risco 0.20 ██········ | NORMAL   | latência     6 ms
+  [ 16.5 s] janela  31 | nó 2 (líder 4) | P=0.72   | risco 0.29 ███······· | NORMAL   | latência    10 ms
+  [ 14.5 s] janela  27 | nó 3 (líder 4) | P=0.21   | risco 0.09 █········· | NORMAL   | latência  2011 ms
+  [ 17.0 s] janela  32 | nó 2 (líder 4) | P=0.55   | risco 0.37 ████······ | NORMAL   | latência     6 ms
+  [ 17.5 s] janela  33 | nó 3 (líder 4) | silêncio | risco 0.37 ████······ | NORMAL   | latência     6 ms
+  [ 18.0 s] janela  34 | nó 2 (líder 4) | P=0.00   | risco 0.37 ████······ | NORMAL   | latência     8 ms
+  [ 18.5 s] janela  35 | nó 3 (líder 4) | P=0.00   | risco 0.37 ████······ | NORMAL   | latência     7 ms
+  [ 19.0 s] janela  36 | nó 2 (líder 4) | P=0.14   | risco 0.37 ████······ | NORMAL   | latência     7 ms
+  [ 19.5 s] janela  37 | nó 3 (líder 4) | P=0.00   | risco 0.34 ███······· | NORMAL   | latência     7 ms
+  [ 20.0 s] janela  38 | nó 2 (líder 4) | P=0.00   | risco 0.24 ██········ | NORMAL   | latência     8 ms
+[central | L=832  | 12:49:40.864] CHAMADA_FIM      chamada_legitima_yweweler-fa1b: 39 janelas, nível final NORMAL
+
+=== Resumo da chamada ===
+  nível final: NORMAL   risco máximo: 0.37   1º ALERTA: nunca
+  janelas: 39 (37 com fala)   por nó: {'2': 21, '3': 18}
+  latência ponta a ponta: mediana 7 ms | p95 2011 ms | máx 2012 ms

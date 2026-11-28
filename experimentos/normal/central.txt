@@ -1,0 +1,48 @@
+Chamada chamada_golpe_clone_theo-719f (20.0 s) — enviando em tempo real...
+[central | L=1    | 12:52:42.319] CHAMADA_INICIO   chamada_golpe_clone_theo-719f: 20.0 s de áudio
+[central | L=54   | 12:52:42.328] CONECTADO        líder: nó 4 (127.0.0.1:50104)
+  [  1.0 s] janela   0 | nó 2 (líder 4) | P=1.00   | risco 1.00 ██████████ | NORMAL   | latência    10 ms
+  [  1.5 s] janela   1 | nó 3 (líder 4) | P=0.99   | risco 1.00 ██████████ | SUSPEITA | latência     8 ms
+  [  2.0 s] janela   2 | nó 1 (líder 4) | P=0.99   | risco 1.00 ██████████ | SUSPEITA | latência     7 ms
+  [  2.5 s] janela   3 | nó 2 (líder 4) | P=0.97   | risco 0.99 ██████████ | ALERTA   | latência     9 ms
+  [  3.0 s] janela   4 | nó 3 (líder 4) | P=0.59   | risco 0.91 █████████· | ALERTA   | latência     7 ms
+  [  3.5 s] janela   5 | nó 1 (líder 4) | P=0.98   | risco 0.92 █████████· | ALERTA   | latência     6 ms
+  [  4.0 s] janela   6 | nó 2 (líder 4) | P=1.00   | risco 0.93 █████████· | ALERTA   | latência     8 ms
+  [  4.5 s] janela   7 | nó 3 (líder 4) | P=1.00   | risco 0.94 █████████· | ALERTA   | latência     7 ms
+  [  5.0 s] janela   8 | nó 1 (líder 4) | P=0.99   | risco 0.94 █████████· | ALERTA   | latência     7 ms
+  [  5.5 s] janela   9 | nó 2 (líder 4) | P=1.00   | risco 0.94 █████████· | ALERTA   | latência     7 ms
+  [  6.0 s] janela  10 | nó 3 (líder 4) | P=1.00   | risco 0.94 █████████· | ALERTA   | latência     6 ms
+  [  6.5 s] janela  11 | nó 1 (líder 4) | P=1.00   | risco 0.94 █████████· | ALERTA   | latência     9 ms
+  [  7.0 s] janela  12 | nó 2 (líder 4) | P=0.43   | risco 0.92 █████████· | ALERTA   | latência    13 ms
+  [  7.5 s] janela  13 | nó 3 (líder 4) | P=0.74   | risco 0.89 █████████· | ALERTA   | latência     8 ms
+  [  8.0 s] janela  14 | nó 1 (líder 4) | P=1.00   | risco 0.89 █████████· | ALERTA   | latência     7 ms
+  [  8.5 s] janela  15 | nó 2 (líder 4) | P=0.98   | risco 0.89 █████████· | ALERTA   | latência     7 ms
+  [  9.0 s] janela  16 | nó 3 (líder 4) | P=0.64   | risco 0.85 ████████·· | ALERTA   | latência     7 ms
+  [  9.5 s] janela  17 | nó 1 (líder 4) | P=0.86   | risco 0.83 ████████·· | ALERTA   | latência     8 ms
+  [ 10.0 s] janela  18 | nó 2 (líder 4) | P=0.97   | risco 0.83 ████████·· | ALERTA   | latência     7 ms
+  [ 10.5 s] janela  19 | nó 3 (líder 4) | P=1.00   | risco 0.83 ████████·· | ALERTA   | latência     8 ms
+  [ 11.0 s] janela  20 | nó 1 (líder 4) | P=0.96   | risco 0.89 █████████· | ALERTA   | latência     8 ms
+  [ 11.5 s] janela  21 | nó 2 (líder 4) | P=0.49   | risco 0.86 █████████· | ALERTA   | latência     8 ms
+  [ 12.0 s] janela  22 | nó 3 (líder 4) | P=0.96   | risco 0.86 █████████· | ALERTA   | latência     6 ms
+  [ 12.5 s] janela  23 | nó 1 (líder 4) | P=1.00   | risco 0.86 █████████· | ALERTA   | latência     7 ms
+  [ 13.0 s] janela  24 | nó 2 (líder 4) | P=0.78   | risco 0.88 █████████· | ALERTA   | latência     7 ms
+  [ 13.5 s] janela  25 | nó 3 (líder 4) | P=0.87   | risco 0.88 █████████· | ALERTA   | latência     8 ms
+  [ 14.0 s] janela  26 | nó 1 (líder 4) | P=0.99   | risco 0.88 █████████· | ALERTA   | latência     8 ms
+  [ 14.5 s] janela  27 | nó 2 (líder 4) | P=1.00   | risco 0.88 █████████· | ALERTA   | latência     8 ms
+  [ 15.0 s] janela  28 | nó 3 (líder 4) | P=1.00   | risco 0.88 █████████· | ALERTA   | latência     7 ms
+  [ 15.5 s] janela  29 | nó 1 (líder 4) | P=0.96   | risco 0.94 █████████· | ALERTA   | latência     6 ms
+  [ 16.0 s] janela  30 | nó 2 (líder 4) | P=0.99   | risco 0.95 █████████· | ALERTA   | latência     8 ms
+  [ 16.5 s] janela  31 | nó 3 (líder 4) | P=0.99   | risco 0.95 █████████· | ALERTA   | latência     7 ms
+  [ 17.0 s] janela  32 | nó 1 (líder 4) | P=0.94   | risco 0.97 ██████████ | ALERTA   | latência     7 ms
+  [ 17.5 s] janela  33 | nó 2 (líder 4) | P=0.98   | risco 0.98 ██████████ | ALERTA   | latência     6 ms
+  [ 18.0 s] janela  34 | nó 3 (líder 4) | P=1.00   | risco 0.98 ██████████ | ALERTA   | latência     8 ms
+  [ 18.5 s] janela  35 | nó 1 (líder 4) | P=1.00   | risco 0.98 ██████████ | ALERTA   | latência     8 ms
+  [ 19.0 s] janela  36 | nó 2 (líder 4) | P=1.00   | risco 0.98 ██████████ | ALERTA   | latência     7 ms
+  [ 19.5 s] janela  37 | nó 3 (líder 4) | P=1.00   | risco 0.99 ██████████ | ALERTA   | latência     7 ms
+  [ 20.0 s] janela  38 | nó 1 (líder 4) | P=0.84   | risco 0.97 ██████████ | ALERTA   | latência     9 ms
+[central | L=850  | 12:53:02.340] CHAMADA_FIM      chamada_golpe_clone_theo-719f: 39 janelas, nível final ALERTA
+
+=== Resumo da chamada ===
+  nível final: ALERTA   risco máximo: 1.00   1º ALERTA: 2.5 s
+  janelas: 39 (39 com fala)   por nó: {'1': 13, '2': 13, '3': 13}
+  latência ponta a ponta: mediana 7 ms | p95 9 ms | máx 13 ms

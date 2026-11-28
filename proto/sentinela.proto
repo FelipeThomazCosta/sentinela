@@ -1,8 +1,12 @@
 // Sentinela — detecção distribuída de voz sintética em chamadas telefônicas.
 // Contrato gRPC entre: central telefônica (gateway) <-> nó líder <-> nós de análise.
 //
-// Todo nó roda os 4 serviços abaixo na MESMA porta. O papel (líder ou seguidor)
+// Todo nó roda os 6 serviços abaixo na MESMA porta. O papel (líder ou seguidor)
 // é decidido em tempo de execução pela eleição Bully.
+//
+// Entrega 1: CallAnalysis, Worker, Cluster (Bully), Clock (Berkeley); Lamport no Header.
+// Entrega 2: Replica (controle de réplicas primário-backup) e Fault (injeção de falhas
+//            para os testes); mandato (term) usado como "fencing" em tarefas e escritas.
 //
 // Gerar código:  python -m grpc_tools.protoc -I proto --python_out=sentinela/pb \
 //                  --grpc_python_out=sentinela/pb proto/sentinela.proto
@@ -70,6 +74,7 @@ message WindowTask {
   uint32 sample_rate = 4;
   bytes pcm16 = 5;          // 1 s de áudio (8000 amostras)
   uint32 attempt = 6;       // 1 = primeira tentativa; >1 = reenvio após falha de outro nó
+  uint64 term = 7;          // mandato do líder que despachou: worker recusa mandato antigo
 }
 
 message WindowResult {
@@ -105,11 +110,14 @@ message CoordinatorMsg {
   uint64 term = 3;          // mandato: cresce a cada eleição vencida e nunca volta atrás
 }
 
+// Resposta a COORDENADOR e a HEARTBEAT.
 message CoordinatorAck {
   Header header = 1;
   uint64 known_term = 2;    // maior mandato que o nó já viu (um líder recém-religado
                             // não sabe o mandato atual; aprende por aqui e pula para o seguinte)
   int32 known_leader = 3;   // de qual líder veio esse mandato (-1 = nenhum)
+  bool accepted = 4;        // false = o remetente é um líder de mandato antigo (ex.: voltou de
+                            // uma partição de rede): ele deve deixar a liderança
 }
 
 message HeartbeatMsg {
@@ -145,7 +153,7 @@ message NodeStatus {
 service Cluster {
   rpc Election(ElectionMsg) returns (ElectionReply);
   rpc Coordinator(CoordinatorMsg) returns (CoordinatorAck);
-  rpc Heartbeat(HeartbeatMsg) returns (Ack);
+  rpc Heartbeat(HeartbeatMsg) returns (CoordinatorAck);
   rpc GetLeader(LeaderQuery) returns (LeaderInfo);
   rpc GetStatus(LeaderQuery) returns (NodeStatus);
 }
@@ -172,4 +180,69 @@ message TimeAdjust {
 service Clock {
   rpc GetTime(TimeRequest) returns (TimeReply);
   rpc AdjustTime(TimeAdjust) returns (Ack);
+}
+
+// ============================================================================
+// 5) Controle de réplicas (Entrega 2): primário-backup do estado de cada chamada
+// ============================================================================
+// O estado de uma chamada é o conjunto de janelas já decididas (com a P(sintética) de
+// cada uma) e o indicador de ALERTA já emitido. As duas partes só crescem, então
+// replicar a mesma janela duas vezes, ou fora de ordem, dá o mesmo resultado.
+message WindowRecord {
+  uint32 window_idx = 1;
+  bool speech = 2;
+  float p_spoof = 3;
+  int32 worker_id = 4;
+}
+
+message CallState {
+  string call_id = 1;
+  repeated WindowRecord windows = 2;
+  bool alerted = 3;          // o ALERTA de golpe já foi emitido nesta chamada
+  int32 alert_window = 4;    // janela em que o ALERTA saiu (-1 = ainda não)
+  bool ended = 5;            // a chamada terminou
+}
+
+message ReplicateMsg {
+  Header header = 1;
+  uint64 term = 2;           // mandato do líder que escreve: escrita de mandato antigo é recusada
+  int32 leader_id = 3;
+  CallState state = 4;       // só o que mudou (normalmente 1 janela)
+}
+
+message ReplicateAck {
+  Header header = 1;
+  bool accepted = 2;
+  uint64 known_term = 3;     // mandato que o backup conhece (para o líder antigo descobrir que caducou)
+  int32 known_leader = 4;
+}
+
+message StateQuery {
+  Header header = 1;
+  uint64 term = 2;
+  int32 leader_id = 3;
+}
+
+message StateSnapshot {
+  Header header = 1;
+  repeated CallState calls = 2;
+}
+
+service Replica {
+  rpc Replicate(ReplicateMsg) returns (ReplicateAck);   // líder -> backups, a cada janela decidida
+  rpc PullState(StateQuery) returns (StateSnapshot);    // novo líder <- todos, ao assumir
+}
+
+// ============================================================================
+// 6) Injeção de falhas para os testes (Entrega 2). Nunca sofre a própria injeção.
+// ============================================================================
+message FaultCmd {
+  Header header = 1;
+  float drop_rate = 2;          // fração das mensagens recebidas de outros nós que é descartada
+  float isolate_seconds = 3;    // > 0: isola o nó dos outros nós por N segundos (partição de rede);
+                                // a central continua falando com ele
+}
+
+service Fault {
+  rpc Inject(FaultCmd) returns (Ack);
 }

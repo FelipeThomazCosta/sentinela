@@ -1,0 +1,29 @@
+{
+  "call_id": "chamada_golpe_clone_theo-9d06",
+  "duration_s": 20.0,
+  "windows": 39,
+  "speech_windows": 39,
+  "max_risk": 0.998994767665863,
+  "final_level": "ALERTA",
+  "first_alert_at_s": 2.5,
+  "latency_ms": {
+    "p50": 6.3503679998575535,
+    "p95": 9.23434309984259,
+    "max": 12.954643000057331
+  },
+  "windows_per_worker": {
+    "1": 8,
+    "2": 8,
+    "3": 8,
+    "4": 15
+  },
+  "failovers": [
+    {
+      "at": 13.504348342999947,
+      "old_leader": 4,
+      "code": "UNAVAILABLE",
+      "reconnected_at": 13.507041444999913,
+      "new_leader": 4
+    }
+  ]
+}

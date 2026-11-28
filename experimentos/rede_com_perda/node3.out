@@ -1,0 +1,81 @@
+[nó 3 | L=1    | 12:53:22.396] NO_INICIADO      relógio: deriva -594 ppm; pares: [1, 2, 4]
+[nó 3 | L=4    | 12:53:22.610] ELEICAO_INICIO   motivo: nó iniciado; enviando ELEICAO para [4]
+[nó 3 | L=10   | 12:53:22.613] ELEICAO_AGUARDA  OK recebido de [4]; aguardando COORDENADOR
+[nó 3 | L=13   | 12:53:22.616] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 3 | L=14   | 12:53:22.616] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 3 | L=20   | 12:53:22.620] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
+[nó 3 | L=22   | 12:53:22.878] ELEICAO_RECEBIDA do nó 1; respondo OK
+[nó 3 | L=23   | 12:53:22.878] LIDER_DESCARTADO deixo de seguir o líder 4 (recebi ELEICAO do nó 1)
+[nó 3 | L=24   | 12:53:22.878] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 1; enviando ELEICAO para [4]
+[nó 3 | L=30   | 12:53:22.882] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 3 | L=31   | 12:53:22.882] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 3 | L=38   | 12:53:22.884] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 3 | L=40   | 12:53:23.365] MENSAGEM_DESCARTADA Heartbeat: mensagem perdida (injetada)
+[nó 3 | L=41   | 12:53:24.368] MENSAGEM_DESCARTADA Heartbeat: mensagem perdida (injetada)
+[nó 3 | L=79   | 12:53:25.968] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=96   | 12:53:26.562] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 1 (tentativa 1)
+[nó 3 | L=97   | 12:53:26.564] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 1: P(sintética)=0.99
+[nó 3 | L=100  | 12:53:26.566] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=117  | 12:53:26.971] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=136  | 12:53:27.368] RELOGIO_AJUSTADO rodada 1: +24.9 ms (slew)
+[nó 3 | L=138  | 12:53:27.373] MENSAGEM_DESCARTADA Heartbeat: mensagem perdida (injetada)
+[nó 3 | L=196  | 12:53:28.590] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=205  | 12:53:28.985] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 6 (tentativa 1)
+[nó 3 | L=206  | 12:53:28.987] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 6: P(sintética)=1.00
+[nó 3 | L=210  | 12:53:28.989] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=220  | 12:53:29.589] MENSAGEM_DESCARTADA Replicate: mensagem perdida (injetada)
+[nó 3 | L=239  | 12:53:29.985] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 8 (tentativa 1)
+[nó 3 | L=240  | 12:53:29.986] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 8: P(sintética)=0.99
+[nó 3 | L=243  | 12:53:29.988] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=254  | 12:53:30.589] MENSAGEM_DESCARTADA Replicate: mensagem perdida (injetada)
+[nó 3 | L=278  | 12:53:30.987] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=295  | 12:53:31.584] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 11 (tentativa 1)
+[nó 3 | L=296  | 12:53:31.586] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 11: P(sintética)=1.00
+[nó 3 | L=301  | 12:53:31.588] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=316  | 12:53:31.988] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=339  | 12:53:32.665] RELOGIO_AJUSTADO rodada 2: +269.8 ms (step)
+[nó 3 | L=358  | 12:53:32.857] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=367  | 12:53:33.253] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 14 (tentativa 1)
+[nó 3 | L=368  | 12:53:33.255] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 14: P(sintética)=1.00
+[nó 3 | L=371  | 12:53:33.256] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=373  | 12:53:33.681] MENSAGEM_DESCARTADA Heartbeat: mensagem perdida (injetada)
+[nó 3 | L=374  | 12:53:34.683] MENSAGEM_DESCARTADA Heartbeat: mensagem perdida (injetada)
+[nó 3 | L=375  | 12:53:35.685] LIDER_DESCARTADO deixo de seguir o líder 4 (líder 4 sem heartbeat há 3.0 s)
+[nó 3 | L=376  | 12:53:35.686] ELEICAO_INICIO   motivo: líder 4 sem heartbeat há 3.0 s; enviando ELEICAO para [4]
+[nó 3 | L=453  | 12:53:35.687] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 3 | L=460  | 12:53:35.689] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 3 | L=475  | 12:53:35.855] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=484  | 12:53:36.251] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 20 (tentativa 1)
+[nó 3 | L=485  | 12:53:36.253] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 20: P(sintética)=0.96
+[nó 3 | L=488  | 12:53:36.255] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=514  | 12:53:36.855] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=527  | 12:53:37.255] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=550  | 12:53:37.668] RELOGIO_AJUSTADO rodada 3: +5.1 ms (slew)
+[nó 3 | L=563  | 12:53:37.855] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 23 (tentativa 1)
+[nó 3 | L=564  | 12:53:37.857] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 23: P(sintética)=1.00
+[nó 3 | L=567  | 12:53:37.859] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=582  | 12:53:38.258] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=605  | 12:53:38.858] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=607  | 12:53:39.256] MENSAGEM_DESCARTADA AnalyzeWindow: mensagem perdida (injetada)
+[nó 3 | L=642  | 12:53:39.854] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 27 (tentativa 1)
+[nó 3 | L=643  | 12:53:39.856] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 27: P(sintética)=1.00
+[nó 3 | L=648  | 12:53:39.858] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=659  | 12:53:40.257] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=682  | 12:53:40.857] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=689  | 12:53:41.253] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 30 (tentativa 1)
+[nó 3 | L=690  | 12:53:41.255] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 30: P(sintética)=0.99
+[nó 3 | L=693  | 12:53:41.258] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=704  | 12:53:41.857] MENSAGEM_DESCARTADA Replicate: mensagem perdida (injetada)
+[nó 3 | L=729  | 12:53:42.256] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=742  | 12:53:42.678] MENSAGEM_DESCARTADA AdjustTime: mensagem perdida (injetada)
+[nó 3 | L=762  | 12:53:42.853] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 33 (tentativa 1)
+[nó 3 | L=763  | 12:53:42.854] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 33: P(sintética)=0.98
+[nó 3 | L=764  | 12:53:42.856] MENSAGEM_DESCARTADA Replicate: mensagem perdida (injetada)
+[nó 3 | L=785  | 12:53:43.258] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=804  | 12:53:43.851] TAREFA_RECEBIDA  chamada_golpe_clone_theo-8649 janela 35 (tentativa 1)
+[nó 3 | L=805  | 12:53:43.853] RESULTADO_ENVIADO chamada_golpe_clone_theo-8649 janela 35: P(sintética)=1.00
+[nó 3 | L=806  | 12:53:43.854] MENSAGEM_DESCARTADA Replicate: mensagem perdida (injetada)
+[nó 3 | L=821  | 12:53:44.256] REPLICA_GRAVADA  chamada_golpe_clone_theo-8649: +1 janela(s) do líder 4
+[nó 3 | L=823  | 12:53:44.708] MENSAGEM_DESCARTADA Heartbeat: mensagem perdida (injetada)
+[nó 3 | L=886  | 12:53:47.680] RELOGIO_AJUSTADO rodada 5: +7.3 ms (slew)
+[nó 3 | L=894  | 12:53:48.305] NO_ENCERRADO     desligando

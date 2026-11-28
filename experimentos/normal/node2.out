@@ -1,0 +1,80 @@
+[nó 2 | L=1    | 12:52:37.514] NO_INICIADO      relógio: deriva +714 ppm; pares: [1, 3, 4]
+[nó 2 | L=6    | 12:52:37.858] ELEICAO_INICIO   motivo: nó iniciado; enviando ELEICAO para [3, 4]
+[nó 2 | L=15   | 12:52:37.863] ELEICAO_AGUARDA  OK recebido de [3, 4]; aguardando COORDENADOR
+[nó 2 | L=16   | 12:52:37.866] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 2 | L=17   | 12:52:37.866] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 2 | L=22   | 12:52:37.868] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 2 | L=29   | 12:52:37.869] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
+[nó 2 | L=68   | 12:52:41.223] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 0 (tentativa 1)
+[nó 2 | L=69   | 12:52:41.226] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 0: P(sintética)=1.00
+[nó 2 | L=74   | 12:52:41.229] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=94   | 12:52:41.828] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=109  | 12:52:42.228] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=125  | 12:52:44.684] RELOGIO_AJUSTADO rodada 1: +2141.4 ms (step)
+[nó 2 | L=144  | 12:52:44.966] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 3 (tentativa 1)
+[nó 2 | L=145  | 12:52:44.967] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 3: P(sintética)=0.97
+[nó 2 | L=150  | 12:52:44.970] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=154  | 12:52:44.972] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +0 janela(s) do líder 4
+[nó 2 | L=169  | 12:52:45.369] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=191  | 12:52:45.969] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=199  | 12:52:46.366] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 6 (tentativa 1)
+[nó 2 | L=200  | 12:52:46.368] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 6: P(sintética)=1.00
+[nó 2 | L=204  | 12:52:46.370] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=226  | 12:52:46.970] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=241  | 12:52:47.370] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=260  | 12:52:47.967] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 9 (tentativa 1)
+[nó 2 | L=261  | 12:52:47.969] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 9: P(sintética)=1.00
+[nó 2 | L=264  | 12:52:47.971] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=278  | 12:52:48.370] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=300  | 12:52:48.974] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=308  | 12:52:49.369] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 12 (tentativa 1)
+[nó 2 | L=309  | 12:52:49.376] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 12: P(sintética)=0.43
+[nó 2 | L=312  | 12:52:49.378] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=333  | 12:52:49.694] RELOGIO_AJUSTADO rodada 2: -2.2 ms (slew)
+[nó 2 | L=355  | 12:52:49.971] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=370  | 12:52:50.371] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=385  | 12:52:50.967] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 15 (tentativa 1)
+[nó 2 | L=386  | 12:52:50.969] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 15: P(sintética)=0.98
+[nó 2 | L=391  | 12:52:50.971] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=404  | 12:52:51.371] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=426  | 12:52:51.973] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=437  | 12:52:52.368] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 18 (tentativa 1)
+[nó 2 | L=438  | 12:52:52.369] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 18: P(sintética)=0.97
+[nó 2 | L=442  | 12:52:52.372] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=464  | 12:52:52.973] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=476  | 12:52:53.373] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=492  | 12:52:53.970] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 21 (tentativa 1)
+[nó 2 | L=493  | 12:52:53.972] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 21: P(sintética)=0.49
+[nó 2 | L=497  | 12:52:53.974] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=513  | 12:52:54.373] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=530  | 12:52:54.701] RELOGIO_AJUSTADO rodada 3: -1.8 ms (slew)
+[nó 2 | L=551  | 12:52:54.972] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=563  | 12:52:55.369] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 24 (tentativa 1)
+[nó 2 | L=564  | 12:52:55.370] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 24: P(sintética)=0.78
+[nó 2 | L=569  | 12:52:55.373] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=590  | 12:52:55.973] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=604  | 12:52:56.373] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=624  | 12:52:56.970] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 27 (tentativa 1)
+[nó 2 | L=625  | 12:52:56.972] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 27: P(sintética)=1.00
+[nó 2 | L=629  | 12:52:56.974] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=646  | 12:52:57.374] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=666  | 12:52:57.974] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=674  | 12:52:58.371] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 30 (tentativa 1)
+[nó 2 | L=675  | 12:52:58.373] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 30: P(sintética)=0.99
+[nó 2 | L=678  | 12:52:58.374] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=700  | 12:52:58.975] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=716  | 12:52:59.375] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=736  | 12:52:59.709] RELOGIO_AJUSTADO rodada 4: -1.9 ms (slew)
+[nó 2 | L=754  | 12:52:59.970] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 33 (tentativa 1)
+[nó 2 | L=755  | 12:52:59.971] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 33: P(sintética)=0.98
+[nó 2 | L=758  | 12:52:59.972] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=772  | 12:53:00.375] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=795  | 12:53:00.975] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=802  | 12:53:01.371] TAREFA_RECEBIDA  chamada_golpe_clone_theo-719f janela 36 (tentativa 1)
+[nó 2 | L=803  | 12:53:01.372] RESULTADO_ENVIADO chamada_golpe_clone_theo-719f janela 36: P(sintética)=1.00
+[nó 2 | L=808  | 12:53:01.375] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=829  | 12:53:01.975] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=845  | 12:53:02.375] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +1 janela(s) do líder 4
+[nó 2 | L=852  | 12:53:02.379] REPLICA_GRAVADA  chamada_golpe_clone_theo-719f: +0 janela(s) do líder 4
+[nó 2 | L=882  | 12:53:04.716] RELOGIO_AJUSTADO rodada 5: -1.8 ms (slew)
+[nó 2 | L=893  | 12:53:05.432] NO_ENCERRADO     desligando

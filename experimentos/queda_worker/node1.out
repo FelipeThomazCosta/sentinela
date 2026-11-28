@@ -1,0 +1,86 @@
+[nó 1 | L=1    | 12:51:46.955] NO_INICIADO      relógio: deriva +732 ppm; pares: [2, 3, 4]
+[nó 1 | L=11   | 12:51:47.176] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=12   | 12:51:47.176] NOVO_LIDER       líder agora é o nó 4 (mandato 1)
+[nó 1 | L=16   | 12:51:47.176] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=28   | 12:51:47.181] ESTADO_ENVIADO   0 chamada(s) para o novo líder 4
+[nó 1 | L=73   | 12:51:50.810] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=91   | 12:51:51.110] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=101  | 12:51:51.505] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 2 (tentativa 1)
+[nó 1 | L=102  | 12:51:51.507] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 2: P(sintética)=1.00
+[nó 1 | L=107  | 12:51:51.510] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=120  | 12:51:51.202] RELOGIO_AJUSTADO rodada 1: -795.6 ms (step)
+[nó 1 | L=146  | 12:51:51.615] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=151  | 12:51:51.617] REPLICA_GRAVADA  chamada_golpe_tts-e896: +0 janela(s) do líder 4
+[nó 1 | L=166  | 12:51:51.714] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=184  | 12:51:52.310] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 5 (tentativa 1)
+[nó 1 | L=185  | 12:51:52.312] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 5: P(sintética)=1.00
+[nó 1 | L=190  | 12:51:52.314] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=203  | 12:51:53.015] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=224  | 12:51:53.315] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=232  | 12:51:53.711] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 8 (tentativa 1)
+[nó 1 | L=233  | 12:51:53.713] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 8: P(sintética)=1.00
+[nó 1 | L=237  | 12:51:53.715] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=262  | 12:51:54.330] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=272  | 12:51:54.713] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 10 (tentativa 1)
+[nó 1 | L=273  | 12:51:54.714] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 10: P(sintética)=1.00
+[nó 1 | L=276  | 12:51:54.716] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=295  | 12:51:55.316] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=304  | 12:51:55.713] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 12 (tentativa 1)
+[nó 1 | L=305  | 12:51:55.714] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 12: P(sintética)=1.00
+[nó 1 | L=309  | 12:51:55.717] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=323  | 12:51:56.211] RELOGIO_AJUSTADO rodada 2: -2.6 ms (slew)
+[nó 1 | L=343  | 12:51:56.313] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=352  | 12:51:56.711] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 14 (tentativa 1)
+[nó 1 | L=353  | 12:51:56.712] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 14: P(sintética)=1.00
+[nó 1 | L=357  | 12:51:56.714] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=377  | 12:51:57.314] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=387  | 12:51:57.711] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 16 (tentativa 1)
+[nó 1 | L=388  | 12:51:57.714] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 16: P(sintética)=1.00
+[nó 1 | L=392  | 12:51:57.716] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=413  | 12:51:58.315] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=422  | 12:51:58.712] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 18 (tentativa 1)
+[nó 1 | L=423  | 12:51:58.714] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 18: P(sintética)=1.00
+[nó 1 | L=426  | 12:51:58.715] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=447  | 12:51:59.316] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=455  | 12:51:59.713] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 20 (tentativa 1)
+[nó 1 | L=456  | 12:51:59.714] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 20: P(sintética)=1.00
+[nó 1 | L=460  | 12:51:59.716] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=481  | 12:52:00.317] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=491  | 12:52:00.715] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 22 (tentativa 1)
+[nó 1 | L=492  | 12:52:00.717] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 22: P(sintética)=1.00
+[nó 1 | L=496  | 12:52:00.719] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=511  | 12:52:01.157] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=512  | 12:52:01.157] COORDENADOR_RECEBIDO nó 4 anuncia liderança (mandato 1)
+[nó 1 | L=526  | 12:52:01.217] RELOGIO_AJUSTADO rodada 3: -2.6 ms (slew)
+[nó 1 | L=545  | 12:52:01.315] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=554  | 12:52:01.712] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 24 (tentativa 1)
+[nó 1 | L=555  | 12:52:01.713] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 24: P(sintética)=1.00
+[nó 1 | L=559  | 12:52:01.715] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=576  | 12:52:02.312] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 25 (tentativa 1)
+[nó 1 | L=577  | 12:52:02.314] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 25: P(sintética)=1.00
+[nó 1 | L=581  | 12:52:02.316] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=597  | 12:52:03.018] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=617  | 12:52:03.316] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=627  | 12:52:03.713] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 28 (tentativa 1)
+[nó 1 | L=628  | 12:52:03.715] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 28: P(sintética)=1.00
+[nó 1 | L=631  | 12:52:03.717] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=653  | 12:52:04.619] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=667  | 12:52:04.717] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=682  | 12:52:05.314] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 31 (tentativa 1)
+[nó 1 | L=683  | 12:52:05.316] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 31: P(sintética)=1.00
+[nó 1 | L=688  | 12:52:05.318] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=701  | 12:52:06.019] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=717  | 12:52:05.683] RELOGIO_AJUSTADO rodada 4: -538.6 ms (step)
+[nó 1 | L=743  | 12:52:05.780] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=750  | 12:52:06.177] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 34 (tentativa 1)
+[nó 1 | L=751  | 12:52:06.178] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 34: P(sintética)=1.00
+[nó 1 | L=754  | 12:52:06.180] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=776  | 12:52:07.081] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=788  | 12:52:07.182] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=805  | 12:52:07.778] TAREFA_RECEBIDA  chamada_golpe_tts-e896 janela 37 (tentativa 1)
+[nó 1 | L=806  | 12:52:07.779] RESULTADO_ENVIADO chamada_golpe_tts-e896 janela 37: P(sintética)=1.00
+[nó 1 | L=809  | 12:52:07.781] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=822  | 12:52:08.483] REPLICA_GRAVADA  chamada_golpe_tts-e896: +1 janela(s) do líder 4
+[nó 1 | L=831  | 12:52:08.486] REPLICA_GRAVADA  chamada_golpe_tts-e896: +0 janela(s) do líder 4
+[nó 1 | L=860  | 12:52:10.692] RELOGIO_AJUSTADO rodada 5: -1.8 ms (slew)
+[nó 1 | L=876  | 12:52:11.537] NO_ENCERRADO     desligando

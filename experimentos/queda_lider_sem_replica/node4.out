@@ -1,0 +1,116 @@
+[nó 4 | L=1    | 12:47:57.650] NO_INICIADO      relógio: deriva +555 ppm; pares: [1, 2, 3]
+[nó 4 | L=9    | 12:47:57.819] ELEICAO_RECEBIDA do nó 2; respondo OK
+[nó 4 | L=10   | 12:47:57.819] ELEICAO_INICIO   motivo: recebi ELEICAO do nó 2; enviando ELEICAO para ninguém
+[nó 4 | L=12   | 12:47:57.820] LIDER_ELEITO     sou o novo líder (mandato 1)
+[nó 4 | L=19   | 12:47:57.825] ELEICAO_RECEBIDA do nó 3; respondo OK
+[nó 4 | L=25   | 12:47:57.827] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 1)
+[nó 4 | L=30   | 12:47:57.828] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 1)
+[nó 4 | L=36   | 12:47:57.831] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 0 janelas novas; 0 chamada(s) ativa(s) sincronizada(s)
+[nó 4 | L=56   | 12:48:00.349] CHAMADA_INICIO   chamada_mista_theo-ec6b (a partir do pedaço 0)
+[nó 4 | L=68   | 12:48:01.150] DESPACHO         chamada_mista_theo-ec6b janela 0 -> nó 2 (tentativa 1)
+[nó 4 | L=71   | 12:48:01.155] RESULTADO        chamada_mista_theo-ec6b janela 0 <- nó 2: P(sintética)=0.78
+[nó 4 | L=72   | 12:48:01.155] VEREDITO         chamada_mista_theo-ec6b janela 0: risco 0.78 -> NORMAL (réplica: 0/0)
+[nó 4 | L=84   | 12:48:01.750] DESPACHO         chamada_mista_theo-ec6b janela 1 -> nó 3 (tentativa 1)
+[nó 4 | L=87   | 12:48:01.754] RESULTADO        chamada_mista_theo-ec6b janela 1 <- nó 3: P(sintética)=0.36
+[nó 4 | L=88   | 12:48:01.754] VEREDITO         chamada_mista_theo-ec6b janela 1: risco 0.57 -> SUSPEITA (réplica: 0/0)
+[nó 4 | L=93   | 12:48:02.150] DESPACHO         chamada_mista_theo-ec6b janela 2 -> nó 1 (tentativa 1)
+[nó 4 | L=96   | 12:48:02.154] RESULTADO        chamada_mista_theo-ec6b janela 2 <- nó 1: P(sintética)=0.00
+[nó 4 | L=97   | 12:48:02.154] VEREDITO         chamada_mista_theo-ec6b janela 2: risco 0.38 -> NORMAL (réplica: 0/0)
+[nó 4 | L=120  | 12:48:01.023] BERKELEY_RODADA  #1: dispersão antes 3776.4 ms; média -1635.3 ms; ajustes {1: -795.9 ms, 2: +2141.1 ms, 3: +290.2 ms, 4: -1635.3 ms}
+[nó 4 | L=129  | 12:48:01.115] DESPACHO         chamada_mista_theo-ec6b janela 3 -> nó 2 (tentativa 1)
+[nó 4 | L=132  | 12:48:01.118] RESULTADO        chamada_mista_theo-ec6b janela 3 <- nó 2: P(sintética)=0.01
+[nó 4 | L=133  | 12:48:01.118] VEREDITO         chamada_mista_theo-ec6b janela 3: risco 0.29 -> NORMAL (réplica: 0/0)
+[nó 4 | L=138  | 12:48:01.515] DESPACHO         chamada_mista_theo-ec6b janela 4 -> nó 3 (tentativa 1)
+[nó 4 | L=141  | 12:48:01.518] RESULTADO        chamada_mista_theo-ec6b janela 4 <- nó 3: P(sintética)=0.50
+[nó 4 | L=142  | 12:48:01.518] VEREDITO         chamada_mista_theo-ec6b janela 4: risco 0.33 -> NORMAL (réplica: 0/0)
+[nó 4 | L=155  | 12:48:02.115] DESPACHO         chamada_mista_theo-ec6b janela 5 -> nó 1 (tentativa 1)
+[nó 4 | L=158  | 12:48:02.119] RESULTADO        chamada_mista_theo-ec6b janela 5 <- nó 1: P(sintética)=0.08
+[nó 4 | L=159  | 12:48:02.119] VEREDITO         chamada_mista_theo-ec6b janela 5: risco 0.29 -> NORMAL (réplica: 0/0)
+[nó 4 | L=164  | 12:48:02.516] DESPACHO         chamada_mista_theo-ec6b janela 6 -> nó 2 (tentativa 1)
+[nó 4 | L=167  | 12:48:02.519] RESULTADO        chamada_mista_theo-ec6b janela 6 <- nó 2: P(sintética)=0.14
+[nó 4 | L=168  | 12:48:02.519] VEREDITO         chamada_mista_theo-ec6b janela 6: risco 0.27 -> NORMAL (réplica: 0/0)
+[nó 4 | L=182  | 12:48:03.116] DESPACHO         chamada_mista_theo-ec6b janela 7 -> nó 3 (tentativa 1)
+[nó 4 | L=185  | 12:48:03.119] RESULTADO        chamada_mista_theo-ec6b janela 7 <- nó 3: P(sintética)=0.32
+[nó 4 | L=186  | 12:48:03.119] VEREDITO         chamada_mista_theo-ec6b janela 7: risco 0.28 -> NORMAL (réplica: 0/0)
+[nó 4 | L=191  | 12:48:03.516] DESPACHO         chamada_mista_theo-ec6b janela 8 -> nó 1 (tentativa 1)
+[nó 4 | L=194  | 12:48:03.519] RESULTADO        chamada_mista_theo-ec6b janela 8 <- nó 1: P(sintética)=0.98
+[nó 4 | L=195  | 12:48:03.519] VEREDITO         chamada_mista_theo-ec6b janela 8: risco 0.30 -> NORMAL (réplica: 0/0)
+[nó 4 | L=208  | 12:48:04.117] DESPACHO         chamada_mista_theo-ec6b janela 9 -> nó 2 (tentativa 1)
+[nó 4 | L=211  | 12:48:04.120] RESULTADO        chamada_mista_theo-ec6b janela 9 <- nó 2: P(sintética)=0.13
+[nó 4 | L=212  | 12:48:04.120] VEREDITO         chamada_mista_theo-ec6b janela 9: risco 0.27 -> NORMAL (réplica: 0/0)
+[nó 4 | L=217  | 12:48:04.517] DESPACHO         chamada_mista_theo-ec6b janela 10 -> nó 3 (tentativa 1)
+[nó 4 | L=220  | 12:48:04.520] RESULTADO        chamada_mista_theo-ec6b janela 10 <- nó 3: P(sintética)=0.03
+[nó 4 | L=221  | 12:48:04.520] VEREDITO         chamada_mista_theo-ec6b janela 10: risco 0.27 -> NORMAL (réplica: 0/0)
+[nó 4 | L=234  | 12:48:05.117] DESPACHO         chamada_mista_theo-ec6b janela 11 -> nó 1 (tentativa 1)
+[nó 4 | L=237  | 12:48:05.120] RESULTADO        chamada_mista_theo-ec6b janela 11 <- nó 1: P(sintética)=0.98
+[nó 4 | L=238  | 12:48:05.120] VEREDITO         chamada_mista_theo-ec6b janela 11: risco 0.40 -> NORMAL (réplica: 0/0)
+[nó 4 | L=243  | 12:48:05.518] DESPACHO         chamada_mista_theo-ec6b janela 12 -> nó 2 (tentativa 1)
+[nó 4 | L=246  | 12:48:05.521] RESULTADO        chamada_mista_theo-ec6b janela 12 <- nó 2: P(sintética)=0.99
+[nó 4 | L=247  | 12:48:05.522] VEREDITO         chamada_mista_theo-ec6b janela 12: risco 0.46 -> NORMAL (réplica: 0/0)
+[nó 4 | L=272  | 12:48:06.032] BERKELEY_RODADA  #2: dispersão antes 6.7 ms; média -1.2 ms; ajustes {1: -1.8 ms, 2: -1.8 ms, 3: +4.8 ms, 4: -1.2 ms}
+[nó 4 | L=281  | 12:48:06.116] DESPACHO         chamada_mista_theo-ec6b janela 13 -> nó 3 (tentativa 1)
+[nó 4 | L=284  | 12:48:06.119] RESULTADO        chamada_mista_theo-ec6b janela 13 <- nó 3: P(sintética)=0.20
+[nó 4 | L=285  | 12:48:06.119] VEREDITO         chamada_mista_theo-ec6b janela 13: risco 0.47 -> NORMAL (réplica: 0/0)
+[nó 4 | L=290  | 12:48:06.517] DESPACHO         chamada_mista_theo-ec6b janela 14 -> nó 1 (tentativa 1)
+[nó 4 | L=293  | 12:48:06.520] RESULTADO        chamada_mista_theo-ec6b janela 14 <- nó 1: P(sintética)=0.00
+[nó 4 | L=294  | 12:48:06.520] VEREDITO         chamada_mista_theo-ec6b janela 14: risco 0.45 -> NORMAL (réplica: 0/0)
+[nó 4 | L=306  | 12:48:07.117] DESPACHO         chamada_mista_theo-ec6b janela 15 -> nó 2 (tentativa 1)
+[nó 4 | L=309  | 12:48:07.120] RESULTADO        chamada_mista_theo-ec6b janela 15 <- nó 2: P(sintética)=0.99
+[nó 4 | L=310  | 12:48:07.120] VEREDITO         chamada_mista_theo-ec6b janela 15: risco 0.54 -> SUSPEITA (réplica: 0/0)
+[nó 4 | L=315  | 12:48:07.517] DESPACHO         chamada_mista_theo-ec6b janela 16 -> nó 3 (tentativa 1)
+[nó 4 | L=318  | 12:48:07.520] RESULTADO        chamada_mista_theo-ec6b janela 16 <- nó 3: P(sintética)=1.00
+[nó 4 | L=319  | 12:48:07.520] VEREDITO         chamada_mista_theo-ec6b janela 16: risco 0.54 -> SUSPEITA (réplica: 0/0)
+[nó 4 | L=332  | 12:48:08.117] DESPACHO         chamada_mista_theo-ec6b janela 17 -> nó 1 (tentativa 1)
+[nó 4 | L=335  | 12:48:08.120] RESULTADO        chamada_mista_theo-ec6b janela 17 <- nó 1: P(sintética)=0.86
+[nó 4 | L=336  | 12:48:08.120] VEREDITO         chamada_mista_theo-ec6b janela 17: risco 0.63 -> SUSPEITA (réplica: 0/0)
+[nó 4 | L=341  | 12:48:08.518] DESPACHO         chamada_mista_theo-ec6b janela 18 -> nó 2 (tentativa 1)
+[nó 4 | L=344  | 12:48:08.521] RESULTADO        chamada_mista_theo-ec6b janela 18 <- nó 2: P(sintética)=0.90
+[nó 4 | L=345  | 12:48:08.521] VEREDITO         chamada_mista_theo-ec6b janela 18: risco 0.74 -> ALERTA (réplica: 0/0)
+[nó 4 | L=346  | 12:48:08.521] ALERTA_GOLPE     chamada_mista_theo-ec6b: provável voz sintética (risco 0.74) na janela 18
+[nó 4 | L=357  | 12:48:09.118] DESPACHO         chamada_mista_theo-ec6b janela 19 -> nó 3 (tentativa 1)
+[nó 4 | L=360  | 12:48:09.121] RESULTADO        chamada_mista_theo-ec6b janela 19 <- nó 3: P(sintética)=0.57
+[nó 4 | L=361  | 12:48:09.121] VEREDITO         chamada_mista_theo-ec6b janela 19: risco 0.69 -> SUSPEITA (réplica: 0/0)
+[nó 4 | L=366  | 12:48:09.518] DESPACHO         chamada_mista_theo-ec6b janela 20 -> nó 1 (tentativa 1)
+[nó 4 | L=369  | 12:48:09.521] RESULTADO        chamada_mista_theo-ec6b janela 20 <- nó 1: P(sintética)=1.00
+[nó 4 | L=370  | 12:48:09.521] VEREDITO         chamada_mista_theo-ec6b janela 20: risco 0.69 -> SUSPEITA (réplica: 0/0)
+[nó 4 | L=384  | 12:48:10.118] DESPACHO         chamada_mista_theo-ec6b janela 21 -> nó 2 (tentativa 1)
+[nó 4 | L=387  | 12:48:10.122] RESULTADO        chamada_mista_theo-ec6b janela 21 <- nó 2: P(sintética)=1.00
+[nó 4 | L=388  | 12:48:10.123] VEREDITO         chamada_mista_theo-ec6b janela 21: risco 0.79 -> ALERTA (réplica: 0/0)
+[nó 4 | L=1    | 12:48:17.366] NO_INICIADO      relógio: deriva +555 ppm; pares: [1, 2, 3]
+[nó 4 | L=2    | 12:48:17.770] ELEICAO_INICIO   motivo: nó iniciado; enviando ELEICAO para ninguém
+[nó 4 | L=3    | 12:48:17.770] LIDER_ELEITO     sou o novo líder (mandato 1)
+[nó 4 | L=722  | 12:48:17.776] COORDENADOR_ENVIADO anunciado para [1, 2, 3] (mandato 1); recusado por [1, 2, 3]
+[nó 4 | L=723  | 12:48:17.777] MANDATO_CORRIGIDO mandato 2 já existia; passo para 3
+[nó 4 | L=732  | 12:48:17.779] COORDENADOR_ENVIADO reanunciado para [1, 2, 3] (mandato 3)
+[nó 4 | L=739  | 12:48:17.782] ANTI_ENTROPIA    estado puxado de [1, 2, 3]: 12 janelas novas; 1 chamada(s) ativa(s) sincronizada(s)
+[nó 4 | L=745  | 12:48:18.012] CHAMADA_INICIO   chamada_mista_theo-ec6b (a partir do pedaço 85); estado recuperado da réplica: 12 janelas, ALERTA já emitido
+[nó 4 | L=750  | 12:48:18.148] DESPACHO         chamada_mista_theo-ec6b janela 34 -> nó 2 (tentativa 1)
+[nó 4 | L=753  | 12:48:18.152] RESULTADO        chamada_mista_theo-ec6b janela 34 <- nó 2: P(sintética)=0.99
+[nó 4 | L=754  | 12:48:18.152] VEREDITO         chamada_mista_theo-ec6b janela 34: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=767  | 12:48:18.748] DESPACHO         chamada_mista_theo-ec6b janela 35 -> nó 3 (tentativa 1)
+[nó 4 | L=770  | 12:48:18.751] RESULTADO        chamada_mista_theo-ec6b janela 35 <- nó 3: P(sintética)=0.98
+[nó 4 | L=771  | 12:48:18.752] VEREDITO         chamada_mista_theo-ec6b janela 35: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=776  | 12:48:19.148] DESPACHO         chamada_mista_theo-ec6b janela 36 -> nó 1 (tentativa 1)
+[nó 4 | L=779  | 12:48:19.152] RESULTADO        chamada_mista_theo-ec6b janela 36 <- nó 1: P(sintética)=1.00
+[nó 4 | L=780  | 12:48:19.152] VEREDITO         chamada_mista_theo-ec6b janela 36: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=793  | 12:48:19.749] DESPACHO         chamada_mista_theo-ec6b janela 37 -> nó 2 (tentativa 1)
+[nó 4 | L=796  | 12:48:19.752] RESULTADO        chamada_mista_theo-ec6b janela 37 <- nó 2: P(sintética)=1.00
+[nó 4 | L=797  | 12:48:19.753] VEREDITO         chamada_mista_theo-ec6b janela 37: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=802  | 12:48:20.149] DESPACHO         chamada_mista_theo-ec6b janela 38 -> nó 3 (tentativa 1)
+[nó 4 | L=805  | 12:48:20.153] RESULTADO        chamada_mista_theo-ec6b janela 38 <- nó 3: P(sintética)=1.00
+[nó 4 | L=806  | 12:48:20.153] VEREDITO         chamada_mista_theo-ec6b janela 38: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=819  | 12:48:20.749] DESPACHO         chamada_mista_theo-ec6b janela 39 -> nó 1 (tentativa 1)
+[nó 4 | L=822  | 12:48:20.753] RESULTADO        chamada_mista_theo-ec6b janela 39 <- nó 1: P(sintética)=1.00
+[nó 4 | L=823  | 12:48:20.753] VEREDITO         chamada_mista_theo-ec6b janela 39: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=828  | 12:48:21.149] DESPACHO         chamada_mista_theo-ec6b janela 40 -> nó 2 (tentativa 1)
+[nó 4 | L=831  | 12:48:21.153] RESULTADO        chamada_mista_theo-ec6b janela 40 <- nó 2: P(sintética)=1.00
+[nó 4 | L=832  | 12:48:21.153] VEREDITO         chamada_mista_theo-ec6b janela 40: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=845  | 12:48:21.750] DESPACHO         chamada_mista_theo-ec6b janela 41 -> nó 3 (tentativa 1)
+[nó 4 | L=848  | 12:48:21.753] RESULTADO        chamada_mista_theo-ec6b janela 41 <- nó 3: P(sintética)=1.00
+[nó 4 | L=849  | 12:48:21.753] VEREDITO         chamada_mista_theo-ec6b janela 41: risco 1.00 -> ALERTA (réplica: 0/0)
+[nó 4 | L=854  | 12:48:22.150] DESPACHO         chamada_mista_theo-ec6b janela 42 -> nó 1 (tentativa 1)
+[nó 4 | L=857  | 12:48:22.154] RESULTADO        chamada_mista_theo-ec6b janela 42 <- nó 1: P(sintética)=0.90
+[nó 4 | L=858  | 12:48:22.155] VEREDITO         chamada_mista_theo-ec6b janela 42: risco 0.98 -> ALERTA (réplica: 0/0)
+[nó 4 | L=859  | 12:48:22.155] CHAMADA_FIM      chamada_mista_theo-ec6b: nível final ALERTA
+[nó 4 | L=879  | 12:48:21.153] BERKELEY_RODADA  #1: dispersão antes 1633.2 ms; média -1222.0 ms; ajustes {1: +405.4 ms, 2: +405.3 ms, 3: +411.2 ms, 4: -1222.0 ms}
+[nó 4 | L=900  | 12:48:23.990] NO_ENCERRADO     desligando

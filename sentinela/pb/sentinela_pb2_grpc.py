@@ -192,7 +192,7 @@ class ClusterStub:
         self.Heartbeat = channel.unary_unary(
                 '/sentinela.Cluster/Heartbeat',
                 request_serializer=sentinela__pb2.HeartbeatMsg.SerializeToString,
-                response_deserializer=sentinela__pb2.Ack.FromString,
+                response_deserializer=sentinela__pb2.CoordinatorAck.FromString,
                 _registered_method=True)
         self.GetLeader = channel.unary_unary(
                 '/sentinela.Cluster/GetLeader',
@@ -255,7 +255,7 @@ def add_ClusterServicer_to_server(servicer, server):
             'Heartbeat': grpc.unary_unary_rpc_method_handler(
                     servicer.Heartbeat,
                     request_deserializer=sentinela__pb2.HeartbeatMsg.FromString,
-                    response_serializer=sentinela__pb2.Ack.SerializeToString,
+                    response_serializer=sentinela__pb2.CoordinatorAck.SerializeToString,
             ),
             'GetLeader': grpc.unary_unary_rpc_method_handler(
                     servicer.GetLeader,
@@ -348,7 +348,7 @@ class Cluster:
             target,
             '/sentinela.Cluster/Heartbeat',
             sentinela__pb2.HeartbeatMsg.SerializeToString,
-            sentinela__pb2.Ack.FromString,
+            sentinela__pb2.CoordinatorAck.FromString,
             options,
             channel_credentials,
             insecure,
@@ -517,6 +517,195 @@ class Clock:
             target,
             '/sentinela.Clock/AdjustTime',
             sentinela__pb2.TimeAdjust.SerializeToString,
+            sentinela__pb2.Ack.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+
+class ReplicaStub:
+    """Missing associated documentation comment in .proto file."""
+
+    def __init__(self, channel):
+        """Constructor.
+
+        Args:
+            channel: A grpc.Channel.
+        """
+        self.Replicate = channel.unary_unary(
+                '/sentinela.Replica/Replicate',
+                request_serializer=sentinela__pb2.ReplicateMsg.SerializeToString,
+                response_deserializer=sentinela__pb2.ReplicateAck.FromString,
+                _registered_method=True)
+        self.PullState = channel.unary_unary(
+                '/sentinela.Replica/PullState',
+                request_serializer=sentinela__pb2.StateQuery.SerializeToString,
+                response_deserializer=sentinela__pb2.StateSnapshot.FromString,
+                _registered_method=True)
+
+
+class ReplicaServicer:
+    """Missing associated documentation comment in .proto file."""
+
+    def Replicate(self, request, context):
+        """líder -> backups, a cada janela decidida
+        """
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def PullState(self, request, context):
+        """novo líder <- todos, ao assumir
+        """
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+
+def add_ReplicaServicer_to_server(servicer, server):
+    rpc_method_handlers = {
+            'Replicate': grpc.unary_unary_rpc_method_handler(
+                    servicer.Replicate,
+                    request_deserializer=sentinela__pb2.ReplicateMsg.FromString,
+                    response_serializer=sentinela__pb2.ReplicateAck.SerializeToString,
+            ),
+            'PullState': grpc.unary_unary_rpc_method_handler(
+                    servicer.PullState,
+                    request_deserializer=sentinela__pb2.StateQuery.FromString,
+                    response_serializer=sentinela__pb2.StateSnapshot.SerializeToString,
+            ),
+    }
+    generic_handler = grpc.method_handlers_generic_handler(
+            'sentinela.Replica', rpc_method_handlers)
+    server.add_generic_rpc_handlers((generic_handler,))
+    server.add_registered_method_handlers('sentinela.Replica', rpc_method_handlers)
+
+
+ # This class is part of an EXPERIMENTAL API.
+class Replica:
+    """Missing associated documentation comment in .proto file."""
+
+    @staticmethod
+    def Replicate(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/sentinela.Replica/Replicate',
+            sentinela__pb2.ReplicateMsg.SerializeToString,
+            sentinela__pb2.ReplicateAck.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def PullState(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/sentinela.Replica/PullState',
+            sentinela__pb2.StateQuery.SerializeToString,
+            sentinela__pb2.StateSnapshot.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+
+class FaultStub:
+    """Missing associated documentation comment in .proto file."""
+
+    def __init__(self, channel):
+        """Constructor.
+
+        Args:
+            channel: A grpc.Channel.
+        """
+        self.Inject = channel.unary_unary(
+                '/sentinela.Fault/Inject',
+                request_serializer=sentinela__pb2.FaultCmd.SerializeToString,
+                response_deserializer=sentinela__pb2.Ack.FromString,
+                _registered_method=True)
+
+
+class FaultServicer:
+    """Missing associated documentation comment in .proto file."""
+
+    def Inject(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+
+def add_FaultServicer_to_server(servicer, server):
+    rpc_method_handlers = {
+            'Inject': grpc.unary_unary_rpc_method_handler(
+                    servicer.Inject,
+                    request_deserializer=sentinela__pb2.FaultCmd.FromString,
+                    response_serializer=sentinela__pb2.Ack.SerializeToString,
+            ),
+    }
+    generic_handler = grpc.method_handlers_generic_handler(
+            'sentinela.Fault', rpc_method_handlers)
+    server.add_generic_rpc_handlers((generic_handler,))
+    server.add_registered_method_handlers('sentinela.Fault', rpc_method_handlers)
+
+
+ # This class is part of an EXPERIMENTAL API.
+class Fault:
+    """Missing associated documentation comment in .proto file."""
+
+    @staticmethod
+    def Inject(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/sentinela.Fault/Inject',
+            sentinela__pb2.FaultCmd.SerializeToString,
             sentinela__pb2.Ack.FromString,
             options,
             channel_credentials,

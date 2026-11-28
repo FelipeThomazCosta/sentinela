@@ -1,0 +1,36 @@
+{
+  "eventos": 434,
+  "pares_causais": 120,
+  "causalidade": {
+    "nos_ainda_nao_sincronizados": {
+      "pares": 5,
+      "violacoes_relogio_fisico": 3,
+      "violacoes_lamport": 0,
+      "violacoes_relogio_real": 0
+    },
+    "nos_sincronizados": {
+      "pares": 76,
+      "violacoes_relogio_fisico": 17,
+      "violacoes_lamport": 0,
+      "violacoes_relogio_real": 0
+    },
+    "com_central_nao_sincronizada": {
+      "pares": 39,
+      "violacoes_relogio_fisico": 39,
+      "violacoes_lamport": 0,
+      "violacoes_relogio_real": 0
+    }
+  },
+  "atraso_lider_worker_ms": {
+    "nos_ainda_nao_sincronizados": {
+      "n": 2,
+      "min_ms": -3775.470495223999,
+      "max_ms": -1923.8028526306152
+    },
+    "nos_sincronizados": {
+      "n": 37,
+      "min_ms": -4.378795623779297,
+      "max_ms": 1.7473697662353516
+    }
+  }
+}

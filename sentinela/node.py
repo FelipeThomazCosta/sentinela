@@ -6,6 +6,8 @@ Todos os nós rodam o MESMO programa e expõem os mesmos serviços gRPC numa ún
   Worker        -> analisa janelas de áudio (qualquer nó)
   Cluster       -> eleição Bully, heartbeat, consulta de líder e status
   Clock         -> leitura/ajuste do relógio físico (Berkeley)
+  Replica       -> cópia do estado das chamadas (Entrega 2, primário-backup)
+  Fault         -> injeção de falhas de rede para os testes (Entrega 2)
 
 Papéis decididos em tempo de execução:
   LIDER    : distribui janelas, agrega risco, envia heartbeats, sincroniza relógios
@@ -14,7 +16,7 @@ Papéis decididos em tempo de execução:
 
 Uso:
   python -m sentinela.node --id 1 --cluster cluster.json
-  (opcionais: --clock-offset 2.5 --clock-drift-ppm 300 --log-dir logs)
+  (opcionais: --clock-offset 2.5 --clock-drift-ppm 300 --log-dir logs --drop-rate 0.2)
 """
 from __future__ import annotations
 
@@ -35,8 +37,10 @@ from .coordinator import CallCoordinator
 from .detector import Detector, pcm16_to_float
 from .election import BullyElection
 from .eventlog import EventLog
+from .faults import FaultClientInterceptor, FaultInjector, FaultServerInterceptor, FaultService
 from .pb import sentinela_pb2 as pb
 from .pb import sentinela_pb2_grpc as rpc
+from .replication import ReplicaService, ReplicaStore, Replicator
 
 CHANNEL_OPTIONS = [
     # reconecta rápido quando um nó volta (o padrão do gRPC chega a 120 s de espera)
@@ -49,7 +53,8 @@ CHANNEL_OPTIONS = [
 
 class Node:
     def __init__(self, node_id: int, cfg: ClusterConfig, clock: PhysicalClock, detector: Detector,
-                 log_dir: str = "logs", inject_delay_ms: float = 0.0, quiet: bool = False):
+                 log_dir: str = "logs", inject_delay_ms: float = 0.0, quiet: bool = False,
+                 faults: FaultInjector | None = None):
         self.id = node_id
         self.cfg = cfg
         self.params = cfg.params
@@ -58,7 +63,8 @@ class Node:
         self.lamport = LamportClock()
         self.detector = detector
         self.inject_delay_ms = inject_delay_ms
-        quiet_events = {"DESPACHO", "RESULTADO", "TAREFA_RECEBIDA", "RESULTADO_ENVIADO", "VEREDITO"} if quiet else set()
+        quiet_events = {"DESPACHO", "RESULTADO", "TAREFA_RECEBIDA", "RESULTADO_ENVIADO", "VEREDITO",
+                        "REPLICA_GRAVADA", "MENSAGEM_DESCARTADA"} if quiet else set()
         self.log = EventLog(node_id, clock, self.lamport, log_dir, quiet=quiet_events)
         self.stopping = threading.Event()
 
@@ -69,11 +75,20 @@ class Node:
         self._alive: set[int] = set()            # visão do líder: seguidores que responderam
         self.windows_processed = 0
 
-        self._channels = {p: grpc.insecure_channel(a, options=CHANNEL_OPTIONS) for p, a in self.peers.items()}
-        self._stubs = {p: {"cluster": rpc.ClusterStub(ch), "clock": rpc.ClockStub(ch), "worker": rpc.WorkerStub(ch)}
+        self.faults = faults or FaultInjector()
+        self.faults.on_drop = lambda method, reason: self.log.event(
+            "MENSAGEM_DESCARTADA", f"{method.rsplit('/', 1)[-1]}: {reason}", method=method, reason=reason)
+        # todo canal para outro nó passa pelo interceptador de falhas (partição de rede simulada)
+        self._channels = {p: grpc.intercept_channel(grpc.insecure_channel(a, options=CHANNEL_OPTIONS),
+                                                    FaultClientInterceptor(self.faults))
+                          for p, a in self.peers.items()}
+        self._stubs = {p: {"cluster": rpc.ClusterStub(ch), "clock": rpc.ClockStub(ch), "worker": rpc.WorkerStub(ch),
+                           "replica": rpc.ReplicaStub(ch)}
                        for p, ch in self._channels.items()}
         self._bcast = futures.ThreadPoolExecutor(max_workers=16, thread_name_prefix="broadcast")
 
+        self.replicas = ReplicaStore()
+        self.replicator = Replicator(self)
         self.election = BullyElection(self)
         self.berkeley = BerkeleyTimeDaemon(self)
         self.coordinator = CallCoordinator(self)
@@ -128,8 +143,11 @@ class Node:
             self._alive = set()
         self.log.event("LIDER_ELEITO", f"sou o novo líder (mandato {self.term})", term=self.term)
         self.announce_coordinator()
+        # réplicas: antes de atender chamadas, junta o estado que os outros nós guardaram
+        if self.is_leader():
+            self.replicator.anti_entropy()
 
-    def announce_coordinator(self, reannounce: bool = False) -> None:
+    def announce_coordinator(self, reannounce: bool = False, depth: int = 0) -> None:
         """Envia COORDENADOR a todos; quem responde passa a contar como vivo."""
         def send(p):
             h = self.header()
@@ -137,31 +155,57 @@ class Node:
                 ack = self.stub(p, "cluster").Coordinator(
                     pb.CoordinatorMsg(header=h, leader_id=self.id, term=self.term), timeout=self.params.rpc_timeout)
                 self.on_receive(ack.header)
-                return p, ack.known_term, ack.known_leader
+                return p, ack.known_term, ack.known_leader, ack.accepted
             except grpc.RpcError:
                 return None
         replies = [r for r in self._bcast.map(send, sorted(self.peers)) if r is not None]
-        alive = {p for p, _, _ in replies}
+        alive = {r[0] for r in replies}
         # só conta mandato vindo de OUTRO líder (o meu próprio anúncio pode ter chegado antes)
-        highest = max((t for _, t, leader in replies if leader != self.id), default=0)
+        # (resposta "sem líder" = o nó está no meio de uma eleição: não indica mandato concorrente)
+        highest = max((t for _, t, leader, _ in replies if leader not in (self.id, -1)), default=0)
+        refused = sorted(p for p, _, _, ok in replies if not ok)
         with self._state:
             self._alive = alive
         self.log.event("COORDENADOR_ENVIADO", f"{'re' if reannounce else ''}anunciado para {sorted(alive)} "
-                       f"(mandato {self.term})", alive=sorted(alive), term=self.term)
-        if highest >= self.term and not reannounce:
+                       f"(mandato {self.term})" + (f"; recusado por {refused}" if refused else ""),
+                       alive=sorted(alive), term=self.term, refused=refused)
+        if (highest >= self.term or refused) and depth < 2 and self.is_leader():
             # voltei de uma queda sem saber o mandato atual: pulo para o próximo e reanuncio
             with self._state:
-                self.term = highest + 1
+                self.term = max(highest, self.term) + 1
             self.log.event("MANDATO_CORRIGIDO", f"mandato {highest} já existia; passo para {self.term}",
                            term=self.term)
-            self.announce_coordinator(reannounce=True)
+            self.announce_coordinator(reannounce=True, depth=depth + 1)
 
-    def accept_leader(self, leader: int, term: int, via: str) -> None:
-        """Recebeu COORDENADOR/HEARTBEAT de `leader`."""
+    def step_down(self, known_term: int, known_leader: int, reason: str) -> None:
+        """Descobri que existe mandato mais novo que o meu: deixo de ser líder (fencing).
+        Pelo Bully, se meu id for o maior vivo, a eleição que começa aqui me devolve a
+        liderança, mas com mandato novo e depois de juntar o estado dos outros nós."""
+        with self._state:
+            if not self.is_leader() or known_term <= self.term or known_leader == self.id:
+                return
+            old = self.term
+            self.term = known_term
+            self.leader_id = None
+        self.log.event("MANDATO_SUPERADO", f"meu mandato {old} caducou: o nó {known_leader} lidera o mandato "
+                       f"{known_term} ({reason}); deixo a liderança e convoco eleição",
+                       old_term=old, known_term=known_term, known_leader=known_leader)
+        self.election.start("mandato superado")
+
+    def accept_leader(self, leader: int, term: int, via: str) -> bool:
+        """Recebeu COORDENADOR/HEARTBEAT de `leader`. Devolve False se o mandato é antigo."""
         if leader < self.id:
             # Bully: um nó de id menor se declarou líder, mas eu (maior) estou vivo -> desafio
             self.election.start(f"{via} do nó {leader}, que tem id menor")
-            return
+            return True
+        with self._state:
+            # mandato antigo, ou o mesmo mandato reivindicado por outro líder (um mandato tem um líder só)
+            stale = term < self.term or (term == self.term and self.leader_id not in (None, leader, self.id))
+            known, known_leader = self.term, self.leader_id
+        if stale:
+            self.log.event("LIDER_ANTIGO", f"{via} do nó {leader} com mandato {term}, mas o atual é {known} "
+                           f"(líder {known_leader}): recusado", leader=leader, term=term, known_term=known)
+            return False
         with self._state:
             changed = self.leader_id != leader
             was_leader = self.is_leader()
@@ -175,6 +219,7 @@ class Node:
         elif term > old_term:
             self.log.event("MANDATO_ATUALIZADO", f"líder {leader} agora no mandato {term}", leader=leader, term=term)
         self.election.on_coordinator()
+        return True
 
     # ------------------------------------------------------------------ laços em segundo plano
     def _heartbeat_loop(self) -> None:
@@ -188,19 +233,30 @@ class Node:
                     self.election.start(f"{who} sem heartbeat há {silent:.1f} s")
 
     def _send_heartbeats(self) -> None:
+        with self._state:                       # foto do estado: só manda heartbeat do mandato que lidera
+            if not self.is_leader():
+                return
+            term = self.term
         alive_snapshot = sorted(self.alive_peers())
 
         def send(p):
+            if not self.is_leader() or self.term != term:
+                return p, None
             h = self.header()
             try:
                 ack = self.stub(p, "cluster").Heartbeat(
-                    pb.HeartbeatMsg(header=h, leader_id=self.id, term=self.term, alive=alive_snapshot),
+                    pb.HeartbeatMsg(header=h, leader_id=self.id, term=term, alive=alive_snapshot),
                     timeout=self.params.rpc_timeout)
                 self.on_receive(ack.header)
-                return p, True
+                return p, ack
             except grpc.RpcError:
-                return p, False
-        results = dict(self._bcast.map(send, sorted(self.peers)))
+                return p, None
+        acks = dict(self._bcast.map(send, sorted(self.peers)))
+        for p, ack in acks.items():
+            if ack is not None and not ack.accepted and ack.known_term > term and ack.known_leader != self.id:
+                self.step_down(ack.known_term, ack.known_leader, f"heartbeat recusado pelo nó {p}")
+                return
+        results = {p: ack is not None for p, ack in acks.items()}
         if not self.is_leader():
             return
         with self._state:
@@ -252,14 +308,16 @@ class ClusterService(rpc.ClusterServicer):
         self.n.log.event("COORDENADOR_RECEBIDO", f"nó {req.leader_id} anuncia liderança (mandato {req.term})",
                          lamport=L, leader=req.leader_id, term=req.term)
         known, known_leader = self.n.term, self.n.leader_id   # ANTES de aceitar o novo líder
-        self.n.accept_leader(req.leader_id, req.term, "COORDENADOR")
-        return pb.CoordinatorAck(header=self.n.header(), known_term=known,
+        ok = self.n.accept_leader(req.leader_id, req.term, "COORDENADOR")
+        return pb.CoordinatorAck(header=self.n.header(), known_term=known, accepted=ok,
                                  known_leader=-1 if known_leader is None else known_leader)
 
     def Heartbeat(self, req, ctx):
         self.n.on_receive(req.header)
-        self.n.accept_leader(req.leader_id, req.term, "HEARTBEAT")
-        return pb.Ack(header=self.n.header())
+        ok = self.n.accept_leader(req.leader_id, req.term, "HEARTBEAT")
+        lid = self.n.leader_id
+        return pb.CoordinatorAck(header=self.n.header(), known_term=self.n.term, accepted=ok,
+                                 known_leader=-1 if lid is None else lid)
 
     def GetLeader(self, req, ctx):
         self.n.on_receive(req.header)
@@ -300,6 +358,11 @@ class WorkerService(rpc.WorkerServicer):
     def AnalyzeWindow(self, req, ctx):
         n = self.n
         L = n.on_receive(req.header)
+        if req.term < n.term:
+            # fencing: tarefa despachada por um líder de mandato antigo
+            n.log.event("TAREFA_RECUSADA", f"{req.call_id} janela {req.window_idx}: mandato {req.term} "
+                        f"< {n.term}", lamport=L, call=req.call_id, win=req.window_idx, term=req.term)
+            ctx.abort(grpc.StatusCode.FAILED_PRECONDITION, f"mandato {req.term} caducou (atual: {n.term})")
         n.log.event("TAREFA_RECEBIDA", f"{req.call_id} janela {req.window_idx} (tentativa {req.attempt})",
                     lamport=L, call=req.call_id, win=req.window_idx, attempt=req.attempt)
         started = n.clock.now()
@@ -338,6 +401,10 @@ def main() -> None:
     ap.add_argument("--no-clock-skew", action="store_true", help="usa o relógio real, sem simulação")
     ap.add_argument("--inject-delay-ms", type=float, default=0.0, help="atraso artificial por janela (testes)")
     ap.add_argument("--quiet", action="store_true", help="não imprime eventos por janela no terminal")
+    ap.add_argument("--drop-rate", type=float, default=0.0,
+                    help="fração das mensagens de outros nós descartada ao chegar (teste de rede com perda)")
+    ap.add_argument("--replication", choices=["sync", "async", "off"], default=None,
+                    help="sobrescreve replication_mode do cluster.json")
     a = ap.parse_args()
 
     cfg = ClusterConfig.load(a.cluster)
@@ -346,14 +413,21 @@ def main() -> None:
     rng = random.Random(a.id * 7919)
     offset = 0.0 if a.no_clock_skew else (a.clock_offset if a.clock_offset is not None else rng.uniform(-3, 3))
     drift = 0.0 if a.no_clock_skew else (a.clock_drift_ppm if a.clock_drift_ppm is not None else rng.uniform(-800, 800))
-    node = Node(a.id, cfg, PhysicalClock(offset, drift), Detector(a.model), a.log_dir, a.inject_delay_ms, a.quiet)
+    if a.replication:
+        cfg.params.replication_mode = a.replication
+    faults = FaultInjector(drop_rate=a.drop_rate, seed=a.id)
+    node = Node(a.id, cfg, PhysicalClock(offset, drift), Detector(a.model), a.log_dir, a.inject_delay_ms, a.quiet,
+                faults)
 
     server = grpc.server(futures.ThreadPoolExecutor(max_workers=64),
+                         interceptors=[FaultServerInterceptor(faults)],
                          options=[("grpc.max_receive_message_length", 8 * 1024 * 1024)])
     rpc.add_ClusterServicer_to_server(ClusterService(node), server)
     rpc.add_ClockServicer_to_server(ClockService(node), server)
     rpc.add_WorkerServicer_to_server(WorkerService(node), server)
     rpc.add_CallAnalysisServicer_to_server(CallAnalysisService(node), server)
+    rpc.add_ReplicaServicer_to_server(ReplicaService(node), server)
+    rpc.add_FaultServicer_to_server(FaultService(node), server)
     port = cfg.nodes[a.id].rsplit(":", 1)[1]
     server.add_insecure_port(f"0.0.0.0:{port}")
     server.start()

@@ -28,6 +28,10 @@ class Params:
     suspect_threshold: float = 0.5
     alert_threshold: float = 0.7
     min_windows_alert: int = 4          # nº mínimo de janelas com fala para emitir ALERTA
+    # --- controle de réplicas (Entrega 2)
+    replication_mode: str = "sync"      # sync | async | off
+    replication_acks: int = 1           # confirmações de backup exigidas antes do veredito (modo sync)
+    replication_timeout: float = 0.3    # s esperando as confirmações
 
 
 @dataclass
