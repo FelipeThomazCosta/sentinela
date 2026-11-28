@@ -47,7 +47,7 @@ GATEWAY_ID = 0
 
 class Gateway:
     def __init__(self, cfg: ClusterConfig, wav_path: str, call_id: str | None = None,
-                 speed: float = 1.0, log_dir: str = "logs", color: bool = True):
+                 speed: float = 1.0, log_dir: str = "logs", color: bool = True, verbose: bool = True):
         audio, sr = sf.read(wav_path, dtype="int16")
         if audio.ndim > 1:
             audio = audio[:, 0]
@@ -65,6 +65,9 @@ class Gateway:
         self.log = EventLog(GATEWAY_ID, self.clock, self.lamport, log_dir, name="central",
                             quiet={"VEREDITO_RECEBIDO"})
         self.color = color and sys.stdout.isatty()
+        self.verbose = verbose
+        if not verbose:
+            self.log.quiet |= {"CHAMADA_INICIO", "CONECTADO", "CHAMADA_FIM"}
 
         self._captured_at: dict[int, float] = {}   # seq -> instante de captura (monotônico)
         self._cv = threading.Condition()
@@ -165,6 +168,8 @@ class Gateway:
         self.verdicts[v.window_idx] = (v, latency)
         self.log.event("VEREDITO_RECEBIDO", lamport=L, call=v.call_id, win=v.window_idx, level=LEVEL[v.level],
                        risk=v.risk, worker=v.worker_id, leader=v.leader_id, latency_ms=latency * 1000)
+        if not self.verbose:
+            return
         t = (v.window_idx * self.hop) / self.sr + 1.0
         bar = "█" * int(round(v.risk * 10)) + "·" * (10 - int(round(v.risk * 10)))
         score = f"P={v.window_score:.2f}" if v.speech else "silêncio"

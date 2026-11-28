@@ -51,10 +51,29 @@ CHANNEL_OPTIONS = [
 ]
 
 
+def wait_model(ms: float, lock: threading.Lock) -> None:
+    """Emula um modelo que roda num recurso próprio da máquina (GPU/acelerador): a janela espera
+    `ms` sem ocupar os núcleos compartilhados, e a máquina faz uma inferência por vez (lock).
+    Usado só na análise de desempenho para emular workers em máquinas independentes."""
+    with lock:
+        time.sleep(ms / 1000)
+
+
+def burn_cpu(ms: float) -> None:
+    """Gasta `ms` milissegundos de CPU desta thread em Python puro (segura o GIL, como uma
+    inferência de modelo em CPU de 1 núcleo). Usado só na análise de desempenho."""
+    end = time.thread_time() + ms / 1000
+    x = 0
+    while time.thread_time() < end:
+        for i in range(200):
+            x += i * i
+
+
 class Node:
     def __init__(self, node_id: int, cfg: ClusterConfig, clock: PhysicalClock, detector: Detector,
                  log_dir: str = "logs", inject_delay_ms: float = 0.0, quiet: bool = False,
-                 faults: FaultInjector | None = None):
+                 faults: FaultInjector | None = None, model_cost_ms: float = 0.0,
+                 model_mode: str = "cpu"):
         self.id = node_id
         self.cfg = cfg
         self.params = cfg.params
@@ -63,6 +82,9 @@ class Node:
         self.lamport = LamportClock()
         self.detector = detector
         self.inject_delay_ms = inject_delay_ms
+        self.model_cost_ms = model_cost_ms
+        self.model_mode = model_mode
+        self._model_lock = threading.Lock()
         quiet_events = {"DESPACHO", "RESULTADO", "TAREFA_RECEBIDA", "RESULTADO_ENVIADO", "VEREDITO",
                         "REPLICA_GRAVADA", "MENSAGEM_DESCARTADA"} if quiet else set()
         self.log = EventLog(node_id, clock, self.lamport, log_dir, quiet=quiet_events)
@@ -369,6 +391,11 @@ class WorkerService(rpc.WorkerServicer):
         if n.inject_delay_ms:
             time.sleep(n.inject_delay_ms / 1000)      # só para testes de prazo/falha
         p, speech = n.detector.score(pcm16_to_float(req.pcm16), req.sample_rate)
+        if n.model_cost_ms:                 # análise de desempenho: emula um modelo mais pesado
+            if n.model_mode == "espera":
+                wait_model(n.model_cost_ms, n._model_lock)
+            else:
+                burn_cpu(n.model_cost_ms)
         finished = n.clock.now()
         with n._state:
             n.windows_processed += 1
@@ -405,6 +432,11 @@ def main() -> None:
                     help="fração das mensagens de outros nós descartada ao chegar (teste de rede com perda)")
     ap.add_argument("--replication", choices=["sync", "async", "off"], default=None,
                     help="sobrescreve replication_mode do cluster.json")
+    ap.add_argument("--model-cost-ms", type=float, default=0.0,
+                    help="custo extra por janela, emulando um modelo mais pesado (análise de desempenho)")
+    ap.add_argument("--model-mode", choices=["cpu", "espera"], default="cpu",
+                    help="cpu: o custo ocupa um núcleo; espera: o custo roda num recurso próprio da máquina "
+                         "(emula workers em máquinas independentes)")
     a = ap.parse_args()
 
     cfg = ClusterConfig.load(a.cluster)
@@ -417,7 +449,7 @@ def main() -> None:
         cfg.params.replication_mode = a.replication
     faults = FaultInjector(drop_rate=a.drop_rate, seed=a.id)
     node = Node(a.id, cfg, PhysicalClock(offset, drift), Detector(a.model), a.log_dir, a.inject_delay_ms, a.quiet,
-                faults)
+                faults, a.model_cost_ms, a.model_mode)
 
     server = grpc.server(futures.ThreadPoolExecutor(max_workers=64),
                          interceptors=[FaultServerInterceptor(faults)],

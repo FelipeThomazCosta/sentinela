@@ -201,6 +201,8 @@ class Replicator:
     def anti_entropy(self) -> None:
         """Chamado ao vencer a eleição: puxa o estado de todos, une e empurra de volta."""
         n = self.node
+        if self.p.replication_mode == "off":     # comparação "sem réplicas": nada é recuperado
+            return
         self.ready.clear()
         try:
             peers = sorted(n.alive_peers())
