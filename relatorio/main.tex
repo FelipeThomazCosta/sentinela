@@ -1,5 +1,5 @@
 % =============================================================================
-%  Relatório final (Entrega 2) — Computação Distribuída — PUC Minas, 2026.2
+%  Relatório final (Entrega 2), Computação Distribuída, PUC Minas, 2026.2
 %  Modelo oficial: SBC Conferences Template (sbc-template.sty, sbc.bst, caption2.sty).
 %  Limite: 6 páginas. Figuras geradas por tools/make_figures.py a partir dos logs reais;
 %  números das tabelas em experimentos/resumo_falhas.json e experimentos/desempenho/*.json.
@@ -17,18 +17,19 @@
 \usetikzlibrary{positioning,arrows.meta,calc}
 
 % Endereço do repositório do grupo (troque aqui, num lugar só)
-\newcommand{\repositorio}{\url{https://github.com/USUARIO/sentinela}}
+\newcommand{\repositorio}{\url{https://github.com/FelipeThomazCosta/sentinela}}
 
 \sloppy
 
 \title{Sentinela: detecção distribuída de voz sintética\\em chamadas telefônicas em tempo real}
 
-\author{Felipe Thomaz\inst{1}, Raphael Rezende\inst{1}, Yuri Martins\inst{1}}
+\author{Felipe Thomaz\inst{1}, Raphael Rezende Reis\inst{1}, Yuri Martins\inst{1}}
 
-\address{Instituto de Ciências Exatas e Informática -- Pontifícia Universidade Católica de Minas Gerais\\
-  Belo Horizonte -- MG -- Brasil
-  \email{felipe1430382@pucminas.edu.br, raphael.reis.1362404@sga.pucminas.br,}\\
-  {\footnotesize\texttt{yurimartinsdes@gmail.com}}
+\address{Instituto de Ciências Exatas e Informática (ICEI)\\
+  Pontifícia Universidade Católica de Minas Gerais (PUC Minas)\\
+  Belo Horizonte, MG, Brasil
+  \email{felipe1430382@pucminas.edu.br, yurimartinsdes@gmail.com,}\\
+  {\footnotesize\texttt{raphael.reis.1362404@sga.pucminas.br}}
 }
 
 \begin{document}
@@ -118,11 +119,11 @@ Figura~\ref{fig:arq}. Em negrito, as da Entrega~2.}
 \toprule
 Mensagem & Quem $\rightarrow$ quem & Conteúdo principal & Requisito \\
 \midrule
-AudioChunk / Verdict & central $\leftrightarrow$ líder & 200\,ms de PCM / janela, risco, nível & RPC (stream) \\
+AudioChunk / Verdict & central $\leftrightarrow$ líder & 200\,ms de PCM / risco, nível & RPC (stream) \\
 WindowTask / WindowResult & líder $\leftrightarrow$ worker & 1\,s de PCM, \textbf{mandato} / $P$, tempos & RPC \\
-Heartbeat / CoordinatorAck & líder $\leftrightarrow$ todos & mandato, vivos / \textbf{aceito}, maior mandato & falhas \\
+Heartbeat / CoordinatorAck & líder $\leftrightarrow$ todos & mandato, vivos / \textbf{aceito}, mandato & falhas \\
 \textbf{Replicate / ReplicateAck} & líder $\rightarrow$ todos & mandato, janelas, alerta / aceito & réplicas \\
-\textbf{PullState / StateSnapshot} & novo líder $\rightarrow$ todos & --- / estado das chamadas & réplicas \\
+\textbf{PullState / StateSnapshot} & novo líder $\rightarrow$ todos & (vazio) / estado das chamadas & réplicas \\
 \textbf{Fault.Inject} & ferramenta $\rightarrow$ nó & taxa de perda, isolamento & testes \\
 \bottomrule
 \end{tabular}
@@ -195,8 +196,7 @@ exponencial (2, 4 e 8\,s). Perda de mensagens: operações idempotentes e repeti
 mandatos da Seção~\ref{sec:replicas}.
 \textbf{Injeção.} Quedas são SIGKILL no processo. Perda e partição são injetadas por
 \emph{interceptors} que descartam uma fração das mensagens vindas de outros nós ou isolam o nó dos
-demais, mantendo só o enlace com a central. O comando é enviado em execução pelo RPC Fault.Inject
-(\texttt{python -m sentinela.faults --node 4 --isolate 7}).
+demais, mantendo só o enlace com a central. O comando é enviado em execução pelo RPC Fault.Inject.
 \textbf{Testes.} Cada cenário é um roteiro automático (\texttt{tools/run\_scenario.py}) que sobe o
 cluster, toca uma chamada real e injeta a falha no instante marcado. Cada veredito é comparado com
 um \emph{gabarito}: o mesmo áudio processado numa máquina só, sem falhas. Como o risco é
@@ -315,7 +315,7 @@ melhorias: (1)~usar o modelo do TCC; (2)~dividir as chamadas entre vários coord
 
 \textbf{Felipe Thomaz:} arquitetura, contrato gRPC, central telefônica, coordenador de janelas,
 detector (ponte com o TCC) e análise de desempenho.
-\textbf{Raphael Rezende:} eleição Bully com mandatos, \emph{heartbeat}, tratamento e injeção de
+\textbf{Raphael Rezende Reis:} eleição Bully com mandatos, \emph{heartbeat}, tratamento e injeção de
 falhas e cenários de teste.
 \textbf{Yuri Martins:} relógio simulado, Berkeley, Lamport, análise causal dos logs e controle de
 réplicas.

@@ -212,7 +212,7 @@ def main() -> None:
     ap.add_argument("--summary-out", default=None)
     a = ap.parse_args()
     gw = Gateway(ClusterConfig.load(a.cluster), a.call, a.call_id, a.speed, a.log_dir)
-    print(f"Chamada {gw.call_id} ({gw.duration:.1f} s) — enviando em tempo real...", flush=True)
+    print(f"Chamada {gw.call_id} ({gw.duration:.1f} s), enviando em tempo real...", flush=True)
     s = gw.run()
     lat = s["latency_ms"] or {}
     print("\n=== Resumo da chamada ===")

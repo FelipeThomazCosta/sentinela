@@ -1,4 +1,4 @@
-"""Sentinela — detecção distribuída de voz sintética em chamadas telefônicas."""
+"""Sentinela: detecção distribuída de voz sintética em chamadas telefônicas."""
 import os as _os
 import sys as _sys
 

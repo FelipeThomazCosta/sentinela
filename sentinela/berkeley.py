@@ -1,5 +1,5 @@
 """
-Sincronização de relógios físicos — algoritmo de Berkeley (Gusella & Zatti, 1989).
+Sincronização de relógios físicos pelo algoritmo de Berkeley (Gusella & Zatti, 1989).
 
 Não existe um relógio "certo" (UTC) no cluster: o objetivo é que todos os nós
 CONCORDEM entre si. O líder eleito faz o papel de "time daemon":
@@ -9,7 +9,7 @@ CONCORDEM entre si. O líder eleito faz o papel de "time daemon":
      Leituras com RTT muito alto são descartadas (estimativa ruim).
   3. Calcula o deslocamento de cada nó em relação ao seu: offset = estimativa - t_lider.
   4. Média tolerante a falhas: relógios muito distantes da mediana (defeituosos) não
-     entram na média — mas também são corrigidos.
+     entram na média, mas também são corrigidos.
   5. Envia a cada nó o AJUSTE (delta = média - offset_do_nó), e não a hora absoluta:
      assim o atraso da mensagem de ajuste não estraga a correção.
   6. O próprio líder também se ajusta (delta = média - 0).

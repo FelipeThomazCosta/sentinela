@@ -1,7 +1,7 @@
 """
 Gera o dataset do detector baseline e as chamadas de demonstração.
 
-Voz real (bona fide): Free Spoken Digit Dataset (FSDD) — 6 locutores humanos, 8 kHz.
+Voz real (bona fide): Free Spoken Digit Dataset (FSDD), 6 locutores humanos, 8 kHz.
 Voz sintética (spoof), três "ataques" com mecanismos diferentes:
   - world : análise/ressíntese com o vocoder WORLD + mudança de pitch
             (imita conversão de voz / clonagem a partir de áudio da vítima)

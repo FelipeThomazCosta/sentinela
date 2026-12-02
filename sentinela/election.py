@@ -1,5 +1,5 @@
 """
-Eleição de líder — algoritmo do Valentão (Bully), Garcia-Molina (1982).
+Eleição de líder pelo algoritmo do Valentão (Bully), Garcia-Molina (1982).
 
 Regra: o nó VIVO de MAIOR id é o líder.
 

@@ -10,7 +10,7 @@ Campos de tempo em cada evento JSON:
   lamport : relógio lógico do nó no evento
   phys    : relógio físico SIMULADO do nó (o que o sistema "enxerga")
   real    : relógio do sistema operacional (verdade de referência; só é comparável
-            entre nós quando todos rodam na mesma máquina — usado nos experimentos)
+            entre nós quando todos rodam na mesma máquina; usado nos experimentos)
 """
 from __future__ import annotations
 

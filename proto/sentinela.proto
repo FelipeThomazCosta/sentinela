@@ -1,4 +1,4 @@
-// Sentinela — detecção distribuída de voz sintética em chamadas telefônicas.
+// Sentinela: detecção distribuída de voz sintética em chamadas telefônicas.
 // Contrato gRPC entre: central telefônica (gateway) <-> nó líder <-> nós de análise.
 //
 // Todo nó roda os 6 serviços abaixo na MESMA porta. O papel (líder ou seguidor)

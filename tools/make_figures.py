@@ -21,15 +21,19 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib import font_manager  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
 BLUE, ORANGE, INK, MUTED, GRID = "#2a78d6", "#eb6834", "#0b0b0b", "#52514e", "#e4e3df"
 LEVEL_COLOR = {"NORMAL": "#c9c8c2", "SUSPEITA": "#eda100", "ALERTA": "#e34948"}
+# mesma família tipográfica do texto do relatório (Times, pelo template SBC): TeX Gyre Termes
+for _f in glob.glob("/usr/share/texmf/fonts/opentype/public/tex-gyre/texgyretermes-*.otf"):
+    font_manager.fontManager.addfont(_f)
 plt.rcParams.update({
-    "font.family": "serif", "font.size": 8.5, "axes.titlesize": 9, "axes.labelsize": 8.5,
+    "font.family": "serif", "font.serif": ["TeX Gyre Termes", "Times New Roman", "Nimbus Roman", "DejaVu Serif"], "font.size": 8.5, "axes.titlesize": 9, "axes.labelsize": 8.5,
     "axes.edgecolor": MUTED, "axes.labelcolor": INK, "xtick.color": MUTED, "ytick.color": MUTED,
     "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "axes.spines.top": False,
-    "axes.spines.right": False, "legend.frameon": False, "pdf.fonttype": 42,
+    "axes.spines.right": False, "legend.frameon": False, "pdf.fonttype": 3,
 })
 
 
@@ -43,7 +47,6 @@ def load(exp_dir: str) -> list[dict]:
 
 def save(fig, out: str, name: str) -> None:
     fig.savefig(os.path.join(out, f"{name}.pdf"))
-    fig.savefig(os.path.join(out, f"{name}.png"), dpi=200)
     plt.close(fig)
 
 
