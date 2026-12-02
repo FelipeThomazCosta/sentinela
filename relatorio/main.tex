@@ -66,8 +66,8 @@ do detector. Um banco ou operadora acompanha milhares de chamadas ao mesmo tempo
 duas janelas de análise por segundo e cada janela pode ir para qualquer máquina. Daí vêm os
 requisitos: latência baixa, não perder a chamada quando uma máquina falha e ordenar eventos de
 máquinas diferentes. A Entrega~1 implementou RPC, eleição de líder e relógios físicos e lógicos;
-esta versão acrescenta tratamento de falhas, controle de réplicas e análise de desempenho. Código,
-logs e instruções de execução estão em \repositorio.
+esta versão acrescenta tratamento de falhas, controle de réplicas e análise de desempenho.
+Código, logs e instruções: \repositorio.
 
 % -----------------------------------------------------------------------------
 \section{Arquitetura do sistema}
@@ -295,8 +295,8 @@ mandato atual, o worker lento voltava a receber janelas e o relógio podia andar
 novo, dois líderes no mesmo mandato, nós recusando o próprio anúncio e respostas ``sem líder''
 contadas como mandato; corrigidas as causas, o maior mandato passou a ser 3;
 (2)~o primeiro teste sem réplicas ainda recuperava o estado do ex-líder vivo pela anti-entropia, o
-que escondia a perda; a anti-entropia agora é desligada nesse modo; (3)~com só 2 núcleos, medir o
-cluster misturava o efeito da distribuição com o limite do hardware, daí as duas emulações.
+que escondia a perda; a anti-entropia agora é desligada nesse modo; (3)~com só 2 núcleos, o
+efeito da distribuição se misturava ao do hardware, daí as duas emulações.
 
 % -----------------------------------------------------------------------------
 \section{Conclusão e melhorias futuras}
